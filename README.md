@@ -3,7 +3,7 @@
 <a href="https://heyatu.com/market?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-hero"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="docs/readme/hero-narrow-still.jpg"><source media="(prefers-reduced-motion: reduce)" srcset="docs/readme/hero-still.jpg"><source media="(max-width: 600px)" srcset="docs/readme/hero-narrow.webp"><img src="docs/readme/hero.webp" alt="Hey Atu: Ideas your agent can build. A grid of nine tiles plays short excerpts of the credited source posts, with the author handle on each tile: @marmobs, @karenxcheng, @showheyohtaki, @MichaelFilipiuk, @adriankuleszo, @ClaudeDevs, @himanshubuildss, @Rubzem, @SolutionB2u. Below it: Ask Atu from the Mac app, Terminal, ChatGPT, Claude, Codex and Claude Code, with models from OpenAI, Anthropic, Gemini, DeepSeek, Qwen, Kimi, GLM and OpenRouter." width="100%"></picture></a>
 
 <p align="center">
-<a href="https://heyatu.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-heyatu"><img src="docs/readme/badges/heyatu.svg" alt="Hey Atu: heyatu.com"></a> <a href="https://heyatu.com/market?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-market"><img src="docs/readme/badges/market.svg" alt="Market: browse ideas"></a> <a href="https://heyatu.com/download/mac?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-download"><img src="docs/readme/badges/download-mac.svg" alt="Download Hey Atu for Mac"></a> <a href="https://heyatu.com/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-free-start"><img src="docs/readme/badges/free-start.svg" alt="Free start: 100 actions, no card"></a> <a href="https://github.com/heyatu/awesome-agent-showcase?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-licence#sources-and-rights"><img src="docs/readme/badges/licence.svg" alt="Licence: MIT and CC BY 4.0"></a>
+<a href="https://heyatu.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-heyatu"><img src="docs/readme/badges/heyatu.svg" alt="Hey Atu: heyatu.com"></a> <a href="https://heyatu.com/market?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-market"><img src="docs/readme/badges/market.svg" alt="Market: browse ideas"></a> <a href="https://heyatu.com/download/mac?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-download"><img src="docs/readme/badges/download-mac.svg" alt="Download Hey Atu for Mac"></a> <a href="https://heyatu.com/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-free-start"><img src="docs/readme/badges/free-start.svg" alt="Hey Atu is free: no card, no time limit"></a> <a href="https://github.com/heyatu/awesome-agent-showcase?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=badge-licence#sources-and-rights"><img src="docs/readme/badges/licence.svg" alt="Licence: MIT and CC BY 4.0"></a>
 </p>
 
 <p align="center">
@@ -25,9 +25,9 @@
 | [Mac app](https://heyatu.com/download/mac) | Download, open, done. macOS 13 or later, Apple silicon and Intel. |
 | Terminal (Mac or Linux) | `curl -fsSL https://heyatu.com/install \| sh` |
 | [ChatGPT, Claude, Codex, Claude Code](https://heyatu.com/ai-apps) | Add Hey Atu as a connector. The AI app does the task on your computer. |
-| iPhone, iPad, Apple Watch | Coming soon. |
+| [iPhone and iPad](https://heyatu.com/iphone) | On the App Store in the US, Canada and Australia. |
 
-Then open any idea below and press **Run the tested version in Hey Atu**, or **Try it in Hey Atu** for a prompt that we wrote and did not run. The prompt opens as a draft; nothing runs until you send it. [Free start: 100 actions, no card.](https://heyatu.com/pricing)
+Then open any idea below and press **Run the tested version in Hey Atu**, or **Try it in Hey Atu** for a prompt that we wrote and did not run. The prompt opens as a draft; nothing runs until you send it. [Hey Atu is free: no card, no time limit.](https://heyatu.com/pricing)
 
 ## Works with your AI
 
