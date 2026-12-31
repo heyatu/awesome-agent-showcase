@@ -2,4 +2,4 @@ A watercolour painting animation reveals each seaside charm in passes, from a pa
 
 The page draws eight small studies. A curved moving mask uncovers each prepared layer as if a brush were crossing the paper. A repeatable pattern of irregular marks breaks up the edges, so replaying a wash gives you the same flecks of pigment. You are watching a painting take shape rather than steering wet paint with a brush.
 
-What if the lighthouse beam swept across the next charm? Try that in Hey Atu, or turn the pigment dots below each caption into swatches you can change. See how the painted layers move in a [short kite rescue film](https://heyatu.com/market/hand-painted-animation-in-code).
+What if the lighthouse beam swept across the next charm? Try that in Hey Atu, or turn the row of pigment dots below the captions into swatches you can change. See how the painted layers move in a [short kite rescue film](https://heyatu.com/market/hand-painted-animation-in-code).

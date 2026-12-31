@@ -1,4 +1,4 @@
-A dither wave transition swaps the contents of a status card behind a moving crest of coloured dots. Tap the night train ticket to reveal a boarding stub, then try the audio mix card. Both waves rise from below. The narrower listening room sends its wave from right to left.
+A dither wave transition swaps the contents of a status card behind a moving crest of coloured dots. Tap the night train ticket to reveal a boarding stub, then try the audio mix card. Both waves rise from below. The shallower listening room sends its wave from right to left.
 
 ## Ordered dithering in code
 
