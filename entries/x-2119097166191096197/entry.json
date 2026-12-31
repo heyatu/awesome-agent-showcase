@@ -1,0 +1,82 @@
+{
+  "id": "x-2119097166191096197",
+  "title": "360° camera roll over a neon crossing",
+  "summary": "Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.",
+  "brief": "Take a camera from a rainy crossroads to an overhead view in one full roll. Let me drag back through the crowd on the same path.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/simranrambles/status/2119097166191096197",
+    "author": "simranrambles",
+    "credit": "via @simranrambles",
+    "publishedAt": "2026-11-07",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2119096557354295296/vid/avc1/1280x720/6odGVvlaGLZ_dUbB.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "simranrambles",
+        "sourceUrl": "https://x.com/simranrambles/status/2119097166191096197",
+        "excerpt": "0:01.5–0:06.5 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "simranrambles",
+        "sourceUrl": "https://x.com/simranrambles/status/2119097166191096197",
+        "excerpt": "Frame at about 0:05.7 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Pedestrians cross broad white stripes under blue and pink signs."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Pedestrians cross broad white stripes under blue and pink signs."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "afterimage",
+      "status": "proposed",
+      "text": "Make a neon crossroads that turns inside out in a single continuous camera move. Start close to the rain-slick street, facing glowing invented billboards, and push into a moving crowd. Change the field of view as the camera climbs, rolls and reveals the whole scramble crossing from above. Ease back to street level without a cut. Let me scrub the same move in either direction with the wheel or a touch drag, pause briefly after I let go, and tap to jump forward. Keep the pedestrians walking as I scrub. Give them coats, bags and umbrellas. Add taxis, signals, handrails and lights reflected in rippling puddles. Use deep blue shadows, pop colours and a slim progress indicator.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a camera roll in Atu",
+    "prompt": "afterimage"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Neon billboards and a crowd reflect in a wet intersection at street level.",
+      "caption": "Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:b6c1ac481e60c55adb6d3ef4f5a118690b270de5f40053315c658f8e63b91d0e"
+}

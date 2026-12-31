@@ -1,0 +1,74 @@
+{
+  "id": "x-2132155604730818839",
+  "title": "Sketchbook page flip animation",
+  "summary": "Pull a corner to curl an illustrated page, or stretch the red bookmark and let it spring back.",
+  "brief": "Make an open field journal with three illustrated spreads. Bend the turning sheet around my finger, show the reverse drawing and let the ribbon snap back.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/rpavlini/status/2132155604730818839",
+    "author": "rpavlini",
+    "credit": "Post by @rpavlini featuring @marijanapav’s sketchbook.",
+    "publishedAt": "2026-12-13",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2132154854063656960/vid/avc1/914x720/1jRqG_zjJAEUl-MK.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A curved sheet reveals a ginger cat and a page of bright flowers."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A curved sheet reveals a ginger cat and a page of bright flowers."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "field-sketchbook",
+      "status": "proposed",
+      "text": "Make a field sketchbook that lies open on a dark spruce desk. Draw three two-page studies in bright blue ink, pink marker and orange pencil: a kingfisher and dragonflies, a cat and dahlias, and a ridge with a refuge. Use dotted cream stock, a stitched cover, slim page edges and handwritten notes.\n\nLet me pull either corner and tilt the curl as I drag. Show the art on the back, a curved band of light, the thickness of the stack and a shadow on the sheet beneath. Settle forward or back when I release it. Add a scarlet bookmark that stretches sideways and springs back. Lift a corner and turn the page when idle. On a phone let me see the full spread or either page.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a curling sketchbook in Atu",
+    "prompt": "field-sketchbook"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A kingfisher and dragonflies fill an open cream notebook with a red ribbon.",
+      "caption": "Pull a corner to curl an illustrated page, or stretch the red bookmark and let it spring back.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:6c56293012b8c8ab482619a3c638f0ff78651c3cd1359189d8784d2d0fd7ed66"
+}

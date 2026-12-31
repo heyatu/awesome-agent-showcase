@@ -1,0 +1,80 @@
+{
+  "id": "x-2123072990359232690",
+  "title": "Pixel art off-road truck game",
+  "summary": "Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.",
+  "brief": "Build a canyon driving loop with a ramp, loose crates and a river crossing. Spring the truck body above its wheels and let me reverse out of the ford.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Lokastaz/status/2123072990359232690",
+    "author": "Lokastaz",
+    "credit": "via @Lokastaz",
+    "publishedAt": "2026-11-18",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123072932536541184/vid/avc1/720x900/92ipQZ1DSeAsJejK.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "Lokastaz",
+        "sourceUrl": "https://x.com/Lokastaz/status/2123072990359232690",
+        "excerpt": "0:02.9–0:06.9 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "Lokastaz",
+        "sourceUrl": "https://x.com/Lokastaz/status/2123072990359232690",
+        "excerpt": "Frame at about 0:05.1 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A red truck clears a wooden ramp between striped sandstone cliffs."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A red truck clears a wooden ramp between striped sandstone cliffs."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "canyon-run",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a playable pixel truck ride through a sunset canyon. Use a small raster, a tight palette, parallax cliffs, a sandstone arch, layered palms, a waterfall and a green river. Give an invented red and apricot off-roader a cream roof, chunky spinning tyres, glazed windows and highlights on the bonnet. Project its parts in 3D, swing the camera from the rear to the front and tilt it down on the bends and spring the body separately from the wheels. Let the truck cruise on its own, jump a ramp, splash down into a shallow ford, reverse up the wet slope, throw dust and knock wooden crates high into the air. Keep gravity and rebound visible. Let me hold the left or right side, use touch pedals or drive with the arrow keys or A and D. Resume cruising after I let go.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a pixel truck ride in Atu",
+    "prompt": "canyon-run"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A cream-roofed truck hangs above a turquoise ford below a rock arch.",
+      "caption": "Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:1776b7cc91cf756c1e9a1085f84d7f2897c6a54a20129a219621c0876172d0b1"
+}

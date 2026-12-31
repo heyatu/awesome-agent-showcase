@@ -1,0 +1,74 @@
+{
+  "id": "x-2130428803029574082",
+  "title": "ASCII art terminal startup animation",
+  "summary": "Type moth, orbit or peaks to gather loose characters into a picture above a blinking prompt.",
+  "brief": "Draw three terminal openings from loose characters. Let me type each scene name and sweep the picture back into a blinking command line.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/simonschubert/status/2130428803029574082",
+    "author": "simonschubert",
+    "credit": "Omalauncher opening sequence shared by @simonschubert.",
+    "publishedAt": "2026-12-08",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2130428725342683137/vid/avc1/720x1280/MJb_O2cmWFa4n2Bp.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Mint and amber characters form two patterned moth wings against black."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Mint and amber characters form two patterned moth wings against black."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "echo",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a dark, interactive terminal opener called Echo. Draw three original pictures from monospaced characters: a ringed planet in peach and blue, a mint moth with amber eyes, and violet mountain peaks reflected in water. Shade them with different glyph densities. Flood the characters in from loose clouds, settle them into readable pictures, then break them up and sweep them into a blinking prompt. Cycle when idle. Give each opening a numbered button, a replay action and a typed command. Let help list the commands. Never run shell code.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate an ASCII opener in Atu",
+    "prompt": "echo"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Peach and blue rows of type form a ringed planet over a command line.",
+      "caption": "Type moth, orbit or peaks to gather loose characters into a picture above a blinking prompt.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:ab2a459a73cf6d9bfa2511bf38dc4164028b0926c2f9396e456be4db1c95a96f"
+}

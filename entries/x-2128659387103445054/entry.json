@@ -1,0 +1,80 @@
+{
+  "id": "x-2128659387103445054",
+  "title": "Animated pixel art backgrounds",
+  "summary": "Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.",
+  "brief": "Make three living pixel backdrops. Send a sail through the harbour, shine a submarine light on a jellyfish and run a train through snow.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/xikhar/status/2128659387103445054",
+    "author": "xikhar",
+    "credit": "via @xikhar",
+    "publishedAt": "2026-12-04",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2128659171314978816/vid/avc1/1280x720/EFgHVlk3uSGJ8h1f.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "xikhar",
+        "sourceUrl": "https://x.com/xikhar/status/2128659387103445054",
+        "excerpt": "0:01.7–0:06.7 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "xikhar",
+        "sourceUrl": "https://x.com/xikhar/status/2128659387103445054",
+        "excerpt": "Frame at about 0:04.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Two lit cabins stand high in a blue-green wood above dark water."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Two lit cabins stand high in a blue-green wood above dark water."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "three-crossings",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate three full-screen living pixel scenes. At sunset, a sailboat passes a terracotta harbour with a bell tower, balcony gardens, a cat, overhead wires, hanging lanterns and gulls. In a deep blue reef canyon, put a giant luminous jellyfish high on the left and a little yellow submarine lower on the right. Pulse the cyan and pink bells and curl their trailing tentacles. Sweep the searchlight across them, spin the propeller and send bubbles past shoals of fish. Let shafts of light move over branching coral and glowing tube sponges. Keep both main subjects in view on a phone. In a snowy pass a red train crosses a trestle behind layered firs, with lit windows, a plume of steam, moving wheel rods and a broken reflection in the water. Use rich bands of colour, tiny window details, glints and rippled reflections. A tap changes scenes, as do three small diamond buttons and left and right keys. Keep the compositions strong in portrait.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make pixel backgrounds in Atu",
+    "prompt": "three-crossings"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A sailboat crosses a sunset harbour between terracotta buildings and hanging lanterns.",
+      "caption": "Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:a782742445cb3e7b863ffb06c623ae39ab2eacb711757a3c5ffe034f71b83d2f"
+}

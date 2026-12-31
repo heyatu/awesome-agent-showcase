@@ -1,0 +1,80 @@
+{
+  "id": "x-2135014938406191312",
+  "title": "Y2K commercial animation",
+  "summary": "Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.",
+  "brief": "Make a silent shopping-channel spot for a pocket CD player with bevelled type, four rapid cuts and a case that changes colour on tap.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/esrhengwu/status/2135014938406191312",
+    "author": "esrhengwu",
+    "credit": "via @esrhengwu",
+    "publishedAt": "2026-12-21",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2135014800187170816/vid/avc1/960x720/sep0CNsqshg4tUoX.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "esrhengwu",
+        "sourceUrl": "https://x.com/esrhengwu/status/2135014938406191312",
+        "excerpt": "0:01.7–0:05.7 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "esrhengwu",
+        "sourceUrl": "https://x.com/esrhengwu/status/2135014938406191312",
+        "excerpt": "Frame at about 0:02.8 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A beige desktop computer stands between gold wings on a red plinth."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A beige desktop computer stands between gold wings on a red plinth."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "bopzip",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake an interactive TV shopping spot for an imaginary pocket CD player called Bopzip. Give it a translucent coloured case, a rainbow disc that spins under glass, a track display, dancing level meters and chrome buttons. Build deep, bevelled gold letters with red sides, white glints and blue subheads on a folded scarlet ribbon. Use rotating blue and orange sunbursts, a receding neon grid, chase lights and confetti. Cut every 1.9 seconds through the product reveal, pumping speakers, a count up to 99 tracks and the price. Use expanding star wipes. Let me tilt the player with the pointer and tap anywhere to spring it into a new colour. Stack the type and player on phones.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a Y2K TV advert in Atu",
+    "prompt": "bopzip"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Gold Bopzip lettering and a blue pocket CD player sit above a neon grid.",
+      "caption": "Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:f4694500e5dd6539964ab26480dd8d7accc0f407b5035be40d74d2166e27caa8"
+}

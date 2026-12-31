@@ -1,0 +1,80 @@
+{
+  "id": "x-2124274671592042582",
+  "title": "Interactive musical flower",
+  "summary": "Brush twelve glowing petals to play bell tones or let a melody open the bloom note by note.",
+  "brief": "Give a luminous flower twelve playable outer petals. Light each one as its note rings and let a short original tune slowly open the bloom.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/gruffwashere/status/2124274671592042582",
+    "author": "gruffwashere",
+    "credit": "via @gruffwashere",
+    "publishedAt": "2026-11-21",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2124270728195321856/vid/avc1/720x900/jv4NKcrkzlflYEVh.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "gruffwashere",
+        "sourceUrl": "https://x.com/gruffwashere/status/2124274671592042582",
+        "excerpt": "0:27–0:33 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "gruffwashere",
+        "sourceUrl": "https://x.com/gruffwashere/status/2124274671592042582",
+        "excerpt": "Frame at about 0:31.5 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A blue and pink flower of light turns above a dotted green stem."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A blue and pink flower of light turns above a dotted green stem."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "noctiluca",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a playable night flower called Noctiluca. Use a black field and a curved green particle stem. Draw two whorls of gauzy, luminous blue and turquoise petals from thousands of specks and fine dotted veins. Give the flower a hot pink centre, translucent leaves and a few moving angle and pitch labels. Let it breathe and turn, then flare and shed light when played. Give each of twelve outer petals its own pitch. Let me tap or brush across them and switch an original melody on or off. Start the melody with a partly closed bloom and open the petals note by note. Pulse each corresponding petal in time and attach the pitch label to it. Keep an explicit mute active across petal taps. Synthesise soft, decaying bell tones locally. Start silently, only create audio on a gesture and include a mute control.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a musical flower in Atu",
+    "prompt": "noctiluca"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Two rings of translucent blue petals surround a pink centre on black.",
+      "caption": "Brush twelve glowing petals to play bell tones or let a melody open the bloom note by note.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:4f76e7e79ed4a904b0195e2987cd6b7bdde89f1e02ef4cfd91a0bb0fed0f663b"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "x-2123259795172212871",
+  "title": "Particle butterfly animation",
+  "summary": "Turn a glowing butterfly and send its wings through four forms in a stream of sparks.",
+  "brief": "Make a butterfly from points of light. Turn it by dragging and carry the sparks between silver, amber, split-colour and long-tailed wings.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/thtbee_/status/2123259795172212871",
+    "author": "thtbee_",
+    "credit": "via @thtbee_",
+    "publishedAt": "2026-11-19",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123229086801862656/vid/avc1/1280x720/zTV7j8Mm6EWF50Ko.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "thtbee_",
+        "sourceUrl": "https://x.com/thtbee_/status/2123259795172212871",
+        "excerpt": "0:14–0:20 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "thtbee_",
+        "sourceUrl": "https://x.com/thtbee_/status/2123259795172212871",
+        "excerpt": "Frame at about 0:17.6 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "One red wing and one white wing glow in a black field of sparks."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "One red wing and one white wing glow in a black field of sparks."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "lightwings",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a luminous butterfly hover in a dark field of drifting dust. Draw four original butterfly forms in light: a wintry silver one, a scalloped amber one, a half-crimson half-white one with pointed wings, and a long-tailed orchid one. Put delicate veins, bright beads and translucent specks inside each pair of wings. Let the wings flex towards me and breathe, with one half unravelling into sparks while the other stays legible.\n\nCarry the same particles along a wide curved stream into the next shape rather than cutting between pictures. Cycle automatically, let me tap for the next form, drag to turn it and choose any of the four by name along the bottom. Keep the motion silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a particle butterfly in Atu",
+    "prompt": "lightwings"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A silver butterfly spreads four translucent wings traced with bright beads.",
+      "caption": "Turn a glowing butterfly and send its wings through four forms in a stream of sparks.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:f2304690ef4176e362df821a31b85d52b0d6317480084e97c76d5c560586ca5b"
+}

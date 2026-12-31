@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kite · Turn the fox and slide to compare</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080910;color:#fff;overflow:hidden;touch-action:none;user-select:none}canvas{display:block;width:100vw;height:100vh;image-rendering:pixelated}canvas{cursor:grab;image-rendering:auto}canvas:active{cursor:grabbing}label{position:absolute;bottom:6.7vh;left:50%;transform:translateX(-50%);display:flex;gap:18px;align-items:center;font:600 11px ui-monospace,monospace;color:#d9d7d5;letter-spacing:.13em;white-space:nowrap}input{appearance:none;width:min(42vw,330px);height:44px;cursor:ew-resize;background:linear-gradient(#564e53,#564e53) center/100% 2px no-repeat}input::-webkit-slider-thumb{appearance:none;border:3px solid #06060a;outline:1px solid #ffb328;background:#ffb328;width:15px;height:15px;transform:rotate(45deg)}@media(max-aspect-ratio:1/1){label{bottom:2vh}}
+</style>
+<canvas aria-label="Kite · Turn the fox and slide to compare"></canvas><label>PIXEL<input aria-label="Compare pixel and smooth" type="range" value="50">SMOOTH</label>
+<script>
+"use strict";
+const canvas=document.querySelector("canvas"),ctx=canvas.getContext("2d",{alpha:false}),slow=matchMedia("(prefers-reduced-motion:reduce)");
+const {floor,round,ceil,sin,cos,sqrt,pow,abs,min,max,PI,exp}=Math,clamp=(n,a,b)=>max(a,min(n,b));
+let W,H,t=0,last=0;
+
+const N=440,grid=32,depth=new Float32Array(N*N),surface=document.createElement('canvas'),low=document.createElement('canvas');
+surface.width=surface.height=N;low.width=low.height=grid;
+const hi=surface.getContext('2d'),lo=low.getContext('2d'),film=hi.createImageData(N,N),image=new Uint32Array(film.data.buffer),cells=lo.createImageData(grid,grid),pixel=new Uint32Array(cells.data.buffer);
+function ink(h){let n=parseInt(h,16);return (0xff000000|(n&255)<<16|(n&65280)|n>>16)>>>0}
+const [fur,silk,navy,coal,inner,gold,teal,light,eye,scarlet]=[
+ '661532 9f2030 d83425 fa5220 ff8232 ffc67c fff6d3','996564 d99066 f2be83 ffe6b0 fff7de fffff3 ffffff','070a19 10152b 171f38 263252 3c567b 6490ac b8e4ea','080717 0f0b20 151329 1f1f37 343358 59627e 8797b3','592033 8d2831 c14439 f57257 ff9f68 ffc184 fff0ca','8d341d c65717 f48815 ffbe21 ffdf58 fff198 fffff5','124668 147491 06b9be 24eee0 8ffff2 bffffb ffffff','fff4c4 fff8d8 fff8d8 fffade ffffe8 fffff0 ffffff','d45313 ff9a14 ffc121 ffe349 fff688 fff8bf fffff3','430d23 760e21 ba1421 e02b22 ff4729 ff7b53 fff3bc'].map(row=>row.split(' ').map(ink));
+const swatch=new Map();
+for(let row of [fur,silk,navy,coal,inner,gold,teal,light,eye,scarlet]){let ramp=row===scarlet||row===inner?fur:row===coal?navy:row===eye?gold:row===light?silk:row;row.forEach((v,i)=>swatch.set(v,ramp[[0,1,1,3,4,5,5][i]]))}
+let yaw=-.12,pitch=-.05,vx=0,vy=0,drag=null,auto=0,ratio,extent,vertical,slider=document.querySelector('input');
+function resize(){ratio=min(1.5,devicePixelRatio);canvas.width=round(W*ratio);canvas.height=round(H*ratio);ctx.scale(ratio,ratio);vertical=H>W*1.16;extent=vertical?min(W*.98,(H-82)*.5):min(W*.5,H*.895);ctx.imageSmoothingEnabled=true}
+let A,B,C,D;
+function oval(x,y,z,rx,ry,rz,pal,roll=0,brow=0){
+ let s=sin(roll),c=cos(roll),L=N*.326,X=N/2+L*(A*x+B*z),Y=N/2+L*(C*y+D*(B*x-A*z)),Z=C*(A*z-B*x)+D*y;
+ let ux=c*A,uy=c*D*B+s*C,uz=-c*C*B+s*D,xx=-s*A,xy=-s*D*B+c*C,xz=s*C*B+c*D,zx=B,zy=-A*D,zz=A*C;
+ let ia=1/(rx*rx),ib=1/(ry*ry),ic=1/(rz*rz);
+ let a=ux*ux*ia+xx*xx*ib+zx*zx*ic,b=ux*uy*ia+xx*xy*ib+zx*zy*ic,d=uy*uy*ia+xy*xy*ib+zy*zy*ic,
+ e=ux*uz*ia+xx*xz*ib+zx*zz*ic,f=uy*uz*ia+xy*xz*ib+zy*zz*ic,g=uz*uz*ia+xz*xz*ib+zz*zz*ic;
+ let h=L*sqrt(uy*uy/ia+xy*xy/ib+zy*zy/ic),aa=a-e*e/g,bb=b-e*f/g,dd=d-f*f/g;
+ for(let j=max(0,ceil(Y-h));j<=min(N-1,Y+h);j++){
+ let v=(j-Y)/L,mid=-bb*v/aa,r=sqrt(max(0,(1-dd*v*v)/aa+mid*mid)),end=min(N-1,floor(X+(mid+r)*L));
+ for(let i=max(0,ceil(X+(mid-r)*L));i<=end;i++){
+ let k=i+N*j,u=(i-X)/L,nz=sqrt(max(0,(1-aa*(u-mid)*(u-mid)-(dd-bb*bb/aa)*v*v)*g)),w=(nz-e*u-f*v)/g;
+ if(Z+w<=depth[k])continue;
+ let nx=a*u+b*v+e*w,ny=b*u+d*v+f*w,inv=1/sqrt(nx*nx+ny*ny+nz*nz);nx*=inv;ny*=inv;nz*=inv;
+ let l=-.49*nx-.74*ny+.45*nz,spec=-.38*nx-.44*ny+.813*nz;
+ let band=l<-.54?0:l<-.15?1:l<.18?2:l<.67?3:4;
+ if(nz<.27&&nx>.15&&ny<.4)band=max(band,4);
+ if(!brow&&spec>.933)band=spec>.987?6:5;
+ if(brow===2)band=clamp(band+1,2,5);
+ image[k]=pal[band];depth[k]=Z+w;
+ }}
+}
+const samples=new Uint32Array(9);
+function head(){
+ A=cos(yaw);B=sin(yaw);C=cos(pitch);D=sin(pitch);depth.fill(-5);image.fill(0);
+ let blink=slow.matches?1:clamp(abs((t+.22)%3.8-1.9)*12,.065,1);
+ oval(0,.05,-.04,.889,.798,.792,fur);
+ oval(0,.05,-.736,.23,.23,.115,scarlet);oval(0,.05,-.797,.168,.168,.09,gold);oval(0,.05,-.85,.111,.111,.055,navy);oval(0,.05,-.88,.062,.062,.036,teal);
+ oval(0,.742,-.07,.563,.185,.499,scarlet);oval(0,.666,.012,.639,.166,.563,gold);
+ for(let i of [-1,1]){
+ oval(i*.61,-.562,-.13,.284,.637,.213,scarlet,i*.337);
+ oval(i*.616,-.591,-.068,.254,.598,.223,fur,i*.337);
+ oval(i*.62,-.655,.028,.169,.43,.17,navy,i*.337);
+ oval(i*.615,-.617,.074,.128,.315,.145,inner,i*.337);
+ oval(i*.72,.225,.06,.315,.227,.388,fur,-i*.44);
+ oval(i*.64,.375,.158,.343,.222,.422,silk,-i*.37,1);
+ oval(i*.833,.047,-.117,.19,.373,.382,navy);
+ oval(i*.945,.047,-.117,.14,.295,.299,gold);
+ oval(i*.991,.047,-.117,.122,.217,.219,navy);
+ oval(i*1.071,.047,-.117,.061,.115,.114,teal);
+ }
+ oval(0,.333,.329,.735,.418,.511,silk,0,1);
+ oval(0,.004,.508,.742,.497,.379,scarlet);
+ oval(0,.04,.543,.727,.469,.399,navy);
+ oval(0,.067,.568,.698,.411,.399,coal,0,1);
+ for(let i of [-1,1]){
+ oval(i*.304,.075,.905,.113,.211*blink,.078,eye,i*.045,2);
+ if(blink>.7)oval(i*.307,.005,.978,.042,.081,.014,light);
+ oval(i*.464,.238,.814,.087,.026,.054,inner,-i*.18,1);
+ oval(i*.231,.435,.751,.271,.181,.213,silk,i*-.235,1);
+ oval(i*.149,.494,.855,.149,.126,.16,light,0,1);
+ }
+ oval(0,.419,.992,.111,.072,.082,navy);
+ oval(0,-.39,.797,.11,.073,.061,gold);
+ oval(0,.761,.535,.164,.13,.123,navy);oval(0,.755,.613,.116,.091,.083,teal);
+ hi.putImageData(film,0,0);pixel.fill(0);
+ for(let y=1;y<grid-1;y++)for(let x=1;x<grid-1;x++){
+ let k=x+y*grid,x0=floor((x+.5)*N/grid),y0=floor((y+.5)*N/grid),p=x0+y0*N,c=image[p];
+ let best=0;
+ for(let i=0;i<9;i++){
+ const v=image[p+(i%3-1)*4+(floor(i/3)-1)*4*N];
+ samples[i]=swatch.get(v)??v;
+ }
+ for(let i=0;i<9;i++){
+ let votes=i===4?.5:0;for(let j=0;j<9;j++)if(samples[i]===samples[j])votes++;
+ if(votes>best){best=votes;c=samples[i]}
+ }
+ pixel[k]=c;
+ }
+ for(let k=grid;k<pixel.length-grid;k++)if(!pixel[k]&&[k+1,k-1,k+grid,k-grid].some(m=>pixel[m]&&pixel[m]!==navy[1]))pixel[k]=navy[1];
+ lo.putImageData(cells,0,0);
+}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY];auto=1;vx=.012;vy=0;yaw+=.09};
+canvas.onpointermove=e=>{if(!drag)return;vx=clamp((e.clientX-drag[0])/extent*5,-.45,.45);vy=clamp((drag[1]-e.clientY)/extent*3,-.28,.28);yaw+=vx;pitch=clamp(pitch+vy,-1.25,1.25);drag=[e.clientX,e.clientY]};
+canvas.onpointerup=canvas.onpointercancel=()=>drag=null;
+function frame(dt){
+ if(!drag){let k=1-exp(-6*dt);yaw+=vx*k*4+dt*(slow.matches?.05:.78+sin(t*1.6)*.48)*(1-auto);vx*=1-k;auto=max(0,auto-dt*.55);pitch+=k*(.11*sin(t*1.7)-pitch)*.47;pitch=clamp(pitch+vy*k,-1.25,1.25);vy*=1-k}
+ head();ctx.fillStyle='#06060a';ctx.fillRect(0,0,W,H);
+ const cy=(H-(vertical?70:52))/2,cut=abs(slider.value-50)<3?1:.26+.74*slider.value/50;
+ for(let i=0;i<2;i++){
+ let size=round(extent),x=round(W/2+(vertical?0:(i-.5)*W*.48)-size/2),y=round(cy+(vertical?(i-.5)*size:0)-size/2),f=clamp(cut-i,0,1);
+ ctx.save();ctx.beginPath();ctx.rect(x,y,size*f,size);ctx.clip();ctx.imageSmoothingEnabled=true;ctx.drawImage(surface,x,y,size,size);ctx.restore();
+ ctx.save();ctx.beginPath();ctx.rect(x+size*f,y,size*(1-f),size);ctx.clip();ctx.imageSmoothingEnabled=false;ctx.drawImage(low,x,y,size,size);ctx.restore();
+ if(f>0&&f<1){ctx.fillStyle='#fff9d888';ctx.fillRect(x+size*f,y+size*.08,1,size*.84)}
+ }
+}
+
+function loop(ms){
+  requestAnimationFrame(loop);
+  if(document.hidden||!innerWidth||!innerHeight){last=0;return}
+  if(W!==innerWidth||H!==innerHeight){W=innerWidth;H=innerHeight;resize()}
+  let dt=last?min(.06,(ms-last)/1000):0;last=ms;
+  t+=dt*(slow.matches?.09:1);frame(dt);
+}
+requestAnimationFrame(loop);
+</script></html>

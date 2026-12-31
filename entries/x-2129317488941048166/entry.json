@@ -1,0 +1,80 @@
+{
+  "id": "x-2129317488941048166",
+  "title": "Paper cut animation of the Odyssey",
+  "summary": "Move through three paper scenes as waves curl, a siren spreads a wing and Scylla strikes.",
+  "brief": "Stage three sea encounters from the Odyssey with thick paper edges, sideways shadows and separate moving joints for each monster’s jaw.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/xikhar/status/2129317488941048166",
+    "author": "xikhar",
+    "credit": "via @xikhar",
+    "publishedAt": "2026-12-05",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2129313580361437184/vid/avc1/1280x720/sCo4fR-we8eInYZ1.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "xikhar",
+        "sourceUrl": "https://x.com/xikhar/status/2129317488941048166",
+        "excerpt": "0:31–0:37 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "xikhar",
+        "sourceUrl": "https://x.com/xikhar/status/2129317488941048166",
+        "excerpt": "Frame at about 0:34.8 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A ship with a striped sail passes beneath a many-headed monster in a paper sea."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A ship with a striped sail passes beneath a many-headed monster in a paper sea."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "long-crossing",
+      "status": "proposed",
+      "text": "Make a moving paper theatre for three episodes of the Odyssey: the keeper of winds, the sirens and Scylla. Use an eye on a billowing sail, a row of shield-bearing sailors, a crowned wind god, a winged singer and snapping sea monsters. Draw every shape yourself in code. Do not use AI pictures.\n\nMake the cut edges thick and textured. Light the layers from one side and project their silhouettes as soft shadows. Curl the waves into spirals with gold trim. Give the foreground a shallow focus. Let the scenery fold upright in stages. Open the siren’s wing and move each of Scylla’s jaws separately. Rock the boat, sweep the camera through the layers and let flecks of light drift past. Play the chapters in sequence. Let me sail between them by scrolling, dragging or tapping.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a paper theatre in Atu",
+    "prompt": "long-crossing"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A crowned wind god faces an eye painted on a sail above spirals of blue paper.",
+      "caption": "Move through three paper scenes as waves curl, a siren spreads a wing and Scylla strikes.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:634e12c0a697d7fea2c1154bd502bc1413dcf517853f50371d61ee3a8e85dd8d"
+}

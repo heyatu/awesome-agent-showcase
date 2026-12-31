@@ -1,0 +1,80 @@
+{
+  "id": "x-2122545121447047292",
+  "title": "Day and night toggle switch animation",
+  "summary": "Rock a switch to send violet moonlight or golden sunlight across a tabletop in tiny letters.",
+  "brief": "Make a thick rocker switch pivot between moon and sun. Scatter tiny letters through the glow and reverse the direction of light on each press.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/MarceloDesignX/status/2122545121447047292",
+    "author": "MarceloDesignX",
+    "credit": "via @MarceloDesignX",
+    "publishedAt": "2026-11-17",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122544743791955968/vid/avc1/960x720/Y6apiYrr9x9kX5DX.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "MarceloDesignX",
+        "sourceUrl": "https://x.com/MarceloDesignX/status/2122545121447047292",
+        "excerpt": "0:00.8–0:05.8 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "MarceloDesignX",
+        "sourceUrl": "https://x.com/MarceloDesignX/status/2122545121447047292",
+        "excerpt": "Frame at about 0:03.3 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A white rocker throws a warm fan of dotted light onto a cream surface."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A white rocker throws a warm fan of dotted light onto a cream surface."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "sol-luna",
+      "status": "proposed",
+      "text": "Create a single thick, pill-shaped rocker switch floating just above a tabletop. Show the bevel, contact shadow, central grip, perforated surface and fine luminous rim from a low diagonal angle. Build both the crescent and the sun out of characters. Project a moving field of ASCII light on the table. At night the light should pool in violet-blue on the left. In daylight it should turn warm gold on the right and brighten the entire room. Let a click, swipe or keyboard action rock the switch with a spring and send a ripple through the letters. Let the perspective follow the pointer slightly. Keep the view otherwise empty.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a day and night switch in Atu",
+    "prompt": "sol-luna"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A crescent glows on a dark rounded switch above a violet pool of characters.",
+      "caption": "Rock a switch to send violet moonlight or golden sunlight across a tabletop in tiny letters.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:6c0cb72300683b5185841246eb399f172250646fc0a0e0230b80083f9543264c"
+}

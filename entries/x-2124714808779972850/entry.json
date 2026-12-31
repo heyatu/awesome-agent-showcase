@@ -1,0 +1,80 @@
+{
+  "id": "x-2124714808779972850",
+  "title": "Animated UI icons with playback controls",
+  "summary": "Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.",
+  "brief": "Build a grid of 24 monochrome icons with individual replay and shared speed controls. Offset the loops so each movement is easy to follow.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/guanmo_ai/status/2124714808779972850",
+    "author": "guanmo_ai",
+    "credit": "via @guanmo_ai",
+    "publishedAt": "2026-11-23",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2124527917980065792/vid/avc1/720x900/49RnTd3fm0dExg_L.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "guanmo_ai",
+        "sourceUrl": "https://x.com/guanmo_ai/status/2124714808779972850",
+        "excerpt": "0:04–0:08 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "guanmo_ai",
+        "sourceUrl": "https://x.com/guanmo_ai/status/2124714808779972850",
+        "excerpt": "Frame at about 0:05 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Rows of small white controls move on black tiles."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Rows of small white controls move on black tiles."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "loop-lab",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a monochrome playground of 24 tiny UI animations in a dark six-column grid. Switch to four columns on a phone. Give every tile a short name, index and its own hand-drawn symbol. Make a dial sweep, a shutter close, a lock pop open, an outbox lift, a ribbon ripple and a passcode fill. Include a spring slider, orbit, stacking layers, a star and a matrix of moving pixels. Stagger the loops and vary their timing, with clear holds and elastic landings. Hover or tap any tile to invert it and replay that motion immediately. Add pause and three speeds for the group. Let people step through poses instead of autoplay if they prefer reduced motion.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make an animated icon grid in Atu",
+    "prompt": "loop-lab"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A dark six-column grid shows a dial, shutter, padlock and other white line symbols.",
+      "caption": "Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:0637a8ded6c7d8cec5e2c14ce3277d00ef3cf368c2f47ebeb85e5e045963c8c8"
+}

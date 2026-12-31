@@ -1,0 +1,82 @@
+{
+  "id": "x-2131720868820656458",
+  "title": "Ice cream landing page with a 3D ice bar",
+  "summary": "Switch flavours, take a bite and fill a sample box as the fruit and lettering change together.",
+  "brief": "Design a four-flavour ice bar shop. Split the bar with a spray of fruit, let me bite the coating and keep a running total for a sample box.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/petergostev/status/2131720868820656458",
+    "author": "petergostev",
+    "credit": "via @petergostev",
+    "publishedAt": "2026-12-12",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2131718597865041920/vid/avc1/1280x720/E9P_rOXxU5fBLG5a.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "petergostev",
+        "sourceUrl": "https://x.com/petergostev/status/2131720868820656458",
+        "excerpt": "0:01–0:07 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "petergostev",
+        "sourceUrl": "https://x.com/petergostev/status/2131720868820656458",
+        "excerpt": "Frame at about 0:04.3 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A green ice bar breaks apart beside lime slices and large purple type."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A green ice bar breaks apart beside lime slices and large purple type."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "flik",
+      "status": "proposed",
+      "text": "Design a vivid ice bar shop with a fictional brand. Split huge slanted flavour names around a floating 3D ice bar. Separate the two halves with a burst of glossy juice, droplets, fruit and shell fragments. Show frost, a broken edge and a wooden stick. Make a bite button cut a scalloped notch and restore it. Let me switch between four flavours with the arrows, keys or miniature bars. Change the lettering, palette, filling, fruit and coating together. Include a local box where I can add and remove bars and see the total, with no checkout.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build an ice bar shop in Atu",
+    "prompt": "flik"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A chocolate-coated fruit bar splits between two purple words on a yellow background.",
+      "caption": "Switch flavours, take a bite and fill a sample box as the fruit and lettering change together.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:f99bd53f07e726dac35113cbf9429f54acbdda643d55122d36104121c7ed4fe6"
+}

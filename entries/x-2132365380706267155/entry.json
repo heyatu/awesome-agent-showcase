@@ -1,0 +1,80 @@
+{
+  "id": "x-2132365380706267155",
+  "title": "Watercolour painting animation",
+  "summary": "Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.",
+  "brief": "Paint eight tiny seaside studies in stages. Sweep colour across the paper, pool pigment at the edges and let me slide another study into the centre.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/x1kron/status/2132365380706267155",
+    "author": "x1kron",
+    "credit": "via @x1kron",
+    "publishedAt": "2026-12-14",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2132365323080798208/vid/avc1/1280x720/L7Z3SytC9UWZBJeh.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "x1kron",
+        "sourceUrl": "https://x.com/x1kron/status/2132365380706267155",
+        "excerpt": "0:03–0:08 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "x1kron",
+        "sourceUrl": "https://x.com/x1kron/status/2132365380706267155",
+        "excerpt": "Frame at about 0:06.7 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Two cherries tied with a bow sit next to a yellow mango on white paper."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Two cherries tied with a bow sit next to a yellow mango on white paper."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "tidepool",
+      "status": "proposed",
+      "text": "Make a little travelling exhibition of eight hand-painted seaside charms on ivory paper. Give a golden wish fish a red fan tail and pale scales. Add a scallop shell, a striped beacon, a jellyfish, a red crab, a bottle with a note, a sailboat and a sea star. Keep the current painting large, with its smaller neighbours visible.\n\nPaint each motif in passes. Sweep a wet brush across each wash, pool pigment at the edges and let the fibres break up the pencil marks. Finish with glints and flecks of crayon. Slide the finished charm along the row as the next painting starts. Let me drag, choose a colour dot, tap a charm to repaint it, or wait for the next one.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Paint seaside charms in Atu",
+    "prompt": "tidepool"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A gold fish with a red tail sits between a lighthouse and a jellyfish on ivory paper.",
+      "caption": "Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:f6176977a165e0e881ff6ac5c74873e0262140b819b7c17fb90a394aac989610"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "x-2132510402399400357",
+  "title": "3D cat avatar maker",
+  "summary": "Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.",
+  "brief": "Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, swap its scarf and choose a setting behind it.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/lovishotherdays/status/2132510402399400357",
+    "author": "lovishotherdays",
+    "credit": "via @lovishotherdays",
+    "publishedAt": "2026-12-14",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2132510331897278464/vid/avc1/958x720/A9NL_bJqOfqOqcAh.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "lovishotherdays",
+        "sourceUrl": "https://x.com/lovishotherdays/status/2132510402399400357",
+        "excerpt": "0:02–0:07 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "lovishotherdays",
+        "sourceUrl": "https://x.com/lovishotherdays/status/2132510402399400357",
+        "excerpt": "Frame at about 0:04.5 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A small blue cat head floats above a row of coat choices."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A small blue cat head floats above a row of coat choices."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "miso",
+      "status": "proposed",
+      "text": "Make a playful, soft 3D cat companion with a round ginger head, velvet fur, striped tail, creamy paws, scarf and gold bell. Give it glassy eyes that blink, a bobbing body and a head that tracks my pointer. Let me spin it all the way around by dragging, tap it for a bounce, switch scarves and choose six distinct coats. Offer four illustrated, softly blurred places with tiny motes of light. Put the coat and place choices on opposite sides on desktop and in two rows below on mobile.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a 3D cat in Atu",
+    "prompt": "miso"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A round ginger kitten with a red scarf and gold bell sits in a sunlit grove.",
+      "caption": "Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:d5a40e00530a81739218db4a1a1ce940460bca30106f76817fadf6317708ef80"
+}

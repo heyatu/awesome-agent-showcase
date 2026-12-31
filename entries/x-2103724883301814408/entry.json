@@ -1,0 +1,80 @@
+{
+  "id": "x-2103724883301814408",
+  "title": "Treasure chest opening animation",
+  "summary": "Open three chests in order and watch the reward cards, rays and confetti build with rarity.",
+  "brief": "Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and count each collected prize.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/op7418/status/2103724883301814408",
+    "author": "op7418",
+    "credit": "via @op7418",
+    "publishedAt": "2026-09-26",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2103724604456140800/vid/avc1/1280x720/GrjD9c70VQUt8QkZ.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "op7418",
+        "sourceUrl": "https://x.com/op7418/status/2103724883301814408",
+        "excerpt": "0:07–0:12 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "op7418",
+        "sourceUrl": "https://x.com/op7418/status/2103724883301814408",
+        "excerpt": "Frame at about 0:10.1 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A legendary chest glows gold above three rewards against a red starburst."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A legendary chest glows gold above three rewards against a red starburst."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "starwake",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate a full-screen series of three treasure chests: common in cyan and copper, epic in orchid and ice blue, then legendary in vermilion and gold. Build a real 3D model with a tapered, eight-sided body, a faceted flat-topped lid on a rear hinge and a round pearl clasp with metal wings. Give it an ink outline and a slow turn above a glowing ring in a matching star field. Let me tap anywhere or press Enter to charge the lock and spring the lid open. Increase the shake, light rays, shock rings, flying pearls and confetti with each tier. Toss out one, two, then three enamel reward cards with clipped corners. Draw a pearl, a glass bottle of sea light and a sun compass. Show Collect once the cards land. On collection, send the cards up to the counters. Count the pearls and bottles as they arrive. Swing the next chest into view. Loop after legendary.\n\nUse only original procedural art. Deliver a single silent, self-contained HTML file that runs offline. Do not fetch or store anything. Adapt the composition for desktop and portrait phones. Support mouse and touch, animate while idle, pause when hidden and give me a still view with responsive controls if I prefer reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate treasure chests in Atu",
+    "prompt": "starwake"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "An open gold chest throws light across three enamel reward cards and a Collect button.",
+      "caption": "Open three chests in order and watch the reward cards, rays and confetti build with rarity.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:3cf2c3a65f7a3e779043d81f034df628ba2359acbfcc68d2b42d8110cc7ae73a"
+}

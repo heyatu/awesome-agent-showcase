@@ -1,0 +1,74 @@
+{
+  "id": "x-2130301247358116017",
+  "title": "Jigsaw puzzle gallery wall animation",
+  "summary": "Fit the last piece, hang the picture and move a spotlight across five framed puzzles.",
+  "brief": "Animate a final jigsaw piece sliding home. Fly the puzzle to a gallery wall and let me move the frames or aim a spotlight at each one.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/aliszu/status/2130301247358116017",
+    "author": "aliszu",
+    "credit": "Puzzle gallery concept by @aliszu for Patch.",
+    "publishedAt": "2026-12-08",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2130301165090836480/vid/avc1/720x720/riJfW7efzi4uFoE0.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A spotlight frames a cable car puzzle above a small duck on a stool."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A spotlight frames a cable car puzzle above a small duck on a stool."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "small-museum",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nIllustrate five framed jigsaws of a teal duck in goggles and a pink scarf. Draw a lighthouse, balloon, cable car, mushroom forest and pond. Add jigsaw seams and distinct mouldings on a cream wall. Place the same duck on a purple pouffe above a yellow checked floor.\n\nFit the last cable car piece in close-up, fly the finished puzzle to the wall, dim the room and bring a spotlight to the frame. Let the duck bob and show a heart when the light settles. Let me drag frames, tap to light one, tap the wall to restore daylight and replay the hanging. Rearrange the wall on a tall phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a puzzle gallery in Atu",
+    "prompt": "small-museum"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A teal duck looks up at a brightly lit jigsaw while nearby frames fall into shadow.",
+      "caption": "Fit the last piece, hang the picture and move a spotlight across five framed puzzles.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:9121108e95f61b7702e0c6b5e661a186a0018119c38e47806299f44248d89234"
+}

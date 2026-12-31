@@ -1,0 +1,74 @@
+{
+  "id": "x-2130292910633738611",
+  "title": "Card stack shuffle animation",
+  "summary": "Swipe to reshuffle twelve studio cards, switch layouts and tap a design for a closer look.",
+  "brief": "Animate twelve illustrated business cards between a stack, wave, index, ring and scatter. Let me shuffle them with a swipe or inspect a single print.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/ZaynHao/status/2130292910633738611",
+    "author": "ZaynHao",
+    "credit": "Card layout reference shared by @ZaynHao.",
+    "publishedAt": "2026-12-08",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2130246773113344000/vid/avc1/720x1556/ULiOR34etuD_x_F9.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Colourful business cards bend into a wave around a pink Odd Jobs card."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Colourful business cards bend into a wave around a pink Odd Jobs card."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "riffle",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nDesign twelve vivid business cards for invented studios. Use bold type, geometric patterns, a shell, abstract flowers and a striped-beak toucan. Add fine print grain, rounded corners and soft contact shadows on pale grey.\n\nKeep the same twelve cards throughout. Give each card springs for position, angle, width and size. Use five icon buttons to switch among a stack, shaded perspective wave, index, ring and scatter. Swipe to shuffle, tap to inspect a print and cycle through the layouts while idle. Give the phone its own vertical wave and two-column index.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a card shuffle in Atu",
+    "prompt": "riffle"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A dozen patterned studio cards overlap in a loose fan on pale grey.",
+      "caption": "Swipe to reshuffle twelve studio cards, switch layouts and tap a design for a closer look.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:e69e1a67275e572e92b5cdccd40a7bfb77db2605c81cd5a8070c5a9bab5924f3"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "x-2122163779471569261",
+  "title": "Coffee motion graphics advert",
+  "summary": "Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.",
+  "brief": "Roast a close-up bean, drop small groups into a folding mailer and cut to coffee pouring into a cup. Give the silent spot a draggable beat ruler.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Toarukanshiin/status/2122163779471569261",
+    "author": "Toarukanshiin",
+    "credit": "via @Toarukanshiin",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122163472419151872/vid/avc1/1280x720/ovWdMRedbSoHb6NA.mp4?tag=14"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "Toarukanshiin",
+        "sourceUrl": "https://x.com/Toarukanshiin/status/2122163779471569261",
+        "excerpt": "0:07–0:13 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "Toarukanshiin",
+        "sourceUrl": "https://x.com/Toarukanshiin/status/2122163779471569261",
+        "excerpt": "Frame at about 0:11.7 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A filter pours into a glass brewer beside white Japanese lettering on green."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A filter pours into a glass brewer beside white Japanese lettering on green."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "noonloom",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate an interactive eight-second coffee advert for an imaginary roaster called Noonloom. Time it to a silent 120 BPM pulse. Make a macro bean with a rippled seam, granular skin, cast shadow and oily highlight, then change it from golden to dark. Drop the beans in precise groups into an open, printed kraft mailer. Let the piles settle and fold the lid. Cut to a filter pouring into a glazed cup, with crema, ripples, a saucer and drifting steam. Use 2.5D layers, saturated pine green, orange, parchment, a setting sun, grainy print texture and big solid and outlined type that assembles letter by letter. Let me tap ahead or drag across a beat ruler to scrub. Recompose vertically on a phone.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a coffee advert in Atu",
+    "prompt": "noonloom"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A glazed cup sits under a filter beside the words Slow Pour on a green backdrop.",
+      "caption": "Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:a07dc280bd7b67e11d3822b45aa00459ff23e9e2ac8c6738d6e1fe5f272fda2b"
+}

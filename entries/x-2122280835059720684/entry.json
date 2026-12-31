@@ -1,0 +1,80 @@
+{
+  "id": "x-2122280835059720684",
+  "title": "Sprite stacking sailing game",
+  "summary": "Steer a two-sailed boat between islands and switch on the lighthouse at nightfall.",
+  "brief": "Stack thin horizontal drawings into a turning sailboat. Let me steer around wooded islands and follow a lighthouse beam after dark.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/cfenghub/status/2122280835059720684",
+    "author": "cfenghub",
+    "credit": "via @cfenghub",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122264072754479104/vid/avc1/1280x720/Q5Sy-jIuRKIY03O6.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "cfenghub",
+        "sourceUrl": "https://x.com/cfenghub/status/2122280835059720684",
+        "excerpt": "0:36–0:42 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "cfenghub",
+        "sourceUrl": "https://x.com/cfenghub/status/2122280835059720684",
+        "excerpt": "Frame at about 0:40.6 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Small boats and their amber lights cross dark blue swells at night."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Small boats and their amber lights cross dark blue swells at night."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "far-lantern",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a playable overhead sailing scene with a little wooden cutter, a striped lighthouse, cottages, terraced forest islands, small docks, buoys and gliding gulls. Make the boat from dozens of thin horizontal pixel sprites. Rotate every layer together and draw them from keel to pennant with a small vertical offset so the hull, mast, canvas and rigging keep their shape through a full turn. Give the sea deep blue moving swells, translucent shallows, curling white surf and twin wakes that remember my course. Let me hold or drag to steer or use WASD or arrows, and coast automatically. Include a night switch with a sweeping beacon and lights reflected in the waves.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a sailing game in Atu",
+    "prompt": "far-lantern"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A wooden sailboat trails white foam off a wooded island with a striped lighthouse.",
+      "caption": "Steer a two-sailed boat between islands and switch on the lighthouse at nightfall.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:129231edc867965683751253d83d8cec31aef37defbacf47ac3bd580c68ca692"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "x-2123198696867373386",
+  "title": "Pixel art wizard portal animation",
+  "summary": "Steer a wizard across dark water and leave a glowing wake on the way to a violet gate.",
+  "brief": "Guide a small wizard over black water. Reveal the surface only in the wake, then pull the wizard through a lantern-lit gate in a spray of stars.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/JungleSilicon/status/2123198696867373386",
+    "author": "JungleSilicon",
+    "credit": "via @JungleSilicon",
+    "publishedAt": "2026-11-18",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123198332441075712/vid/avc1/1152x720/AMnuM8pvtaKAV51K.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "JungleSilicon",
+        "sourceUrl": "https://x.com/JungleSilicon/status/2123198696867373386",
+        "excerpt": "0:04.5–0:09.5 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "JungleSilicon",
+        "sourceUrl": "https://x.com/JungleSilicon/status/2123198696867373386",
+        "excerpt": "Frame at about 0:06.6 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A tiny figure approaches a purple arch at the end of a turquoise trail."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A tiny figure approaches a purple arch at the end of a turquoise trail."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "silt-star",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a wordless loop in a black void. A tiny tide wizard in a lilac pointed hat, with a coral scarf and a glowing staff, skims water towards a stone gate. Reveal the water in a turquoise and blue wake that spreads, ripples and decays into ordered dots. Keep most of the screen black. Build a star gate from violet stones, golden moving rings and two lanterns. Land the wizard, draw them into the gate and scatter a burst of icy stars. Tap to leap and light up ripples, or drag to steer and speed up the crossing. Ease towards my pointer and keep the wake connected, even if I change direction suddenly. Use a vertical route on a phone.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a wizard crossing in Atu",
+    "prompt": "silt-star"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A wizard in a lilac hat skims towards a star inside a ring of violet stones.",
+      "caption": "Steer a wizard across dark water and leave a glowing wake on the way to a violet gate.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:290cc201bb01a59c34e10a24bfec57195d38fd322ffad9afd99c0e62bfc450fe"
+}

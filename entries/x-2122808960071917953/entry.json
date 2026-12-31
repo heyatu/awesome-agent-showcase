@@ -1,0 +1,82 @@
+{
+  "id": "x-2122808960071917953",
+  "title": "Interactive particle sheep",
+  "summary": "Brush a path through curled wool, hold it open and release to watch the fibres spring back.",
+  "brief": "Shape a sheep from coiled strings of light. Let a brush part the wool and push beads up on either side before the curls close over the gap.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/klausbrave/status/2122808960071917953",
+    "author": "klausbrave",
+    "credit": "Particle sheep by @klausbrave, inspired by @thomasauros.",
+    "publishedAt": "2026-11-17",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122808071135330304/vid/avc1/720x720/2RzAgR0U1UbADmdL.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "klausbrave",
+        "sourceUrl": "https://x.com/klausbrave/status/2122808960071917953",
+        "excerpt": "0:01.2–0:06.2 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "klausbrave",
+        "sourceUrl": "https://x.com/klausbrave/status/2122808960071917953",
+        "excerpt": "Frame at about 0:03.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A grey sheep’s head emerges from thousands of tiny points against black."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A grey sheep’s head emerges from thousands of tiny points against black."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "fleece",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nGive me a 3D sheep made from tiny beads of light against near-black. Open on a front portrait with a broad woolly forehead, warm grey cheeks, dark ears, bright eyes and a split dark nose. Build the fleece out of thousands of little coils. Shade every bead so I can see the direction and depth of the curls.\n\nMake the sheep breathe and turn its head a little. When I run a finger or the pointer through the wool, part the curls along the stroke, show a shadow underneath and keep the channel open while I press. Let the curls spring back over about a second when I lift my finger. Use a small two-column tool shelf at the lower left, centred on narrow screens. Give me Head and Full body views, with the particles scattering and gathering between them. Let me switch between Brush and Orbit to turn the sheep all the way around and scroll to zoom. Keep it silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a particle sheep in Atu",
+    "prompt": "fleece"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A sheep with dark ears and a pale curly forehead faces the viewer above brush controls.",
+      "caption": "Brush a path through curled wool, hold it open and release to watch the fibres spring back.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:24c1abd0b5ad6cbd4a36a78c36a94a1ae0f8201a940e0b0317ba873ce5d2e93a"
+}

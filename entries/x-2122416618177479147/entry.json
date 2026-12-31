@@ -1,0 +1,80 @@
+{
+  "id": "x-2122416618177479147",
+  "title": "A pixel art farm through four seasons",
+  "summary": "Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.",
+  "brief": "Turn a small farm on a square of earth. Sweep each new season across the barn, trees and stream while the farmer crosses a curved bridge.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/gamemangaanime/status/2122416618177479147",
+    "author": "gamemangaanime",
+    "credit": "via @gamemangaanime",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122415559174475776/vid/avc1/1280x720/ATC22nhaaRgkONIc.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "gamemangaanime",
+        "sourceUrl": "https://x.com/gamemangaanime/status/2122416618177479147",
+        "excerpt": "0:11–0:17 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "gamemangaanime",
+        "sourceUrl": "https://x.com/gamemangaanime/status/2122416618177479147",
+        "excerpt": "Frame at about 0:13.4 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A red barn and windmill rise from a rotating square of autumn trees."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A red barn and windmill rise from a rotating square of autumn trees."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "orchard-hill",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a rotating miniature pixel farm on a thick square of earth with rounded corners. Give it a red barn and orchard on one side of a stream, with a tall working windmill and fenced sheep on the other. Add a little farmer in a teal cap on a curved footbridge, grazing sheep that sometimes jump, pecking chickens and vegetable rows. Project coloured points with depth tests so the details hide each other correctly as the scene turns. Use chunky tree highlights, dark edge pixels and a striped sky. Cycle from pink blossom to summer apples, gold foliage and winter snow. Sweep each season across the ground, roofs, trees and stream in just under a second. Match the sky and falling particles to it. Let me drag to turn the farm with inertia and tap to change season. Include a selector with names and keyboard controls.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a seasonal farm in Atu",
+    "prompt": "orchard-hill"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A stream divides a bright green farm with an orchard, barn, windmill and sheep.",
+      "caption": "Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:ae510c899d56bbaa053a3821d62cc8d16014b8e9470c1aabc904ae5a3f271d49"
+}

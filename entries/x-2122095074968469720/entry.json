@@ -1,0 +1,80 @@
+{
+  "id": "x-2122095074968469720",
+  "title": "Hand-painted animation in code",
+  "summary": "Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.",
+  "brief": "Animate a wordless rescue in three painted shots. Follow a kite string from a child’s hand over the roofs to a cat, then bring them together at dusk.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/chetaslua/status/2122095074968469720",
+    "author": "chetaslua",
+    "credit": "via @chetaslua",
+    "publishedAt": "2026-11-15",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122093610007134208/vid/avc1/1280x720/--Itc9CwDCqVAP1k.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "chetaslua",
+        "sourceUrl": "https://x.com/chetaslua/status/2122095074968469720",
+        "excerpt": "0:21–0:27 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "chetaslua",
+        "sourceUrl": "https://x.com/chetaslua/status/2122095074968469720",
+        "excerpt": "Frame at about 0:25 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A bright yellow building rises above a painted street with pastel houses."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A bright yellow building rises above a painted street with pastel houses."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "little-tug",
+      "status": "proposed",
+      "text": "Make an original eighteen-second silent picture-book film. In a meadow a girl in a yellow cap loses the string of a fish kite. A black and white cat leaps across the village roofs to catch it. In the warm evening light the girl hugs the cat.\n\nUse brush streaks, broken pencil edges, paper grain and vivid gouache. Make the eyes follow the kite and blink. Change the girl’s smile to surprise, move her arm and flutter her scarf. Animate the cat’s paws, leap, landing and tail, then close both characters’ eyes as they settle together. Let the film loop. Include a pause control, tap to change shots and drag to scrub. Reframe the action for portrait screens.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a picture-book film in Atu",
+    "prompt": "little-tug"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A child in a yellow cap holds a red fish kite above a windswept meadow.",
+      "caption": "Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:477ec9690563f280b0de337a5ae4ecda65c4531e9ec24ea176770b4624189cec"
+}

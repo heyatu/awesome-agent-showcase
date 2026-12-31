@@ -1,0 +1,74 @@
+{
+  "id": "x-2129857500765671640",
+  "title": "Pixel menu transition with a cartoon face",
+  "summary": "Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.",
+  "brief": "Open an expression menu in a flurry of square blocks. Shift a cartoon rabbit aside and let its ears and nose follow the pointer at different speeds.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Abmankendrick/status/2129857500765671640",
+    "author": "Abmankendrick",
+    "credit": "Site by Adrien Lamy, shared by @Abmankendrick.",
+    "publishedAt": "2026-12-07",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2129857436370583552/vid/avc1/1280x704/y6a1FIJahY6CfGWr.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A black panel of expression names pushes a waving cartoon rabbit to the right."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A black panel of expression names pushes a waving cartoon rabbit to the right."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "rascal",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a lilac, black and warm-white cartoon menu. Draw an original rubber-hose rabbit in bold ink with flexible long ears, pie eyes, whiskers, a shiny nose and a toothy smile. Turn the head towards the pointer by moving the ears, muzzle, face, eyes and tilt at different rates. Let it bob, blink and look around when idle. Reveal a second star-eyed face through a short trail of square pixels. A pointing glove invites a tap. Open the menu in a rush of black blocks, shift the rabbit aside and let me pick Grin, Dizzy or Howl. Give each expression its own acting. Tap the face when closed to cycle them. On a phone open the menu upwards from below.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a pixel menu in Atu",
+    "prompt": "rascal"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A long-eared rabbit faces Grin, Dizzy and Howl on a lilac and black menu.",
+      "caption": "Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:36207e6d8b41c0bc5d4d3dba9942df268862b137adcd121fecaff3d04667595b"
+}

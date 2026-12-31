@@ -1,0 +1,82 @@
+{
+  "id": "x-2122475647293665369",
+  "title": "Overgrown ruins in 3D",
+  "summary": "Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.",
+  "brief": "Build a ruined chapel from separate stone blocks. Wind roots over the steps, hang vines from the arches and let me orbit a traveller in the water.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/eddietree/status/2122475647293665369",
+    "author": "eddietree",
+    "credit": "via @eddietree",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122473906531614720/vid/avc1/842x720/TGp47qovmYkOq2er.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "eddietree",
+        "sourceUrl": "https://x.com/eddietree/status/2122475647293665369",
+        "excerpt": "0:02–0:07 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "eddietree",
+        "sourceUrl": "https://x.com/eddietree/status/2122475647293665369",
+        "excerpt": "Frame at about 0:03.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Green vines cover stone arches on a floating patch of ruins."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Green vines cover stone arches on a floating patch of ruins."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "submerged-chapel",
+      "status": "proposed",
+      "text": "Create a floating, overgrown stone chapel above dark empty space, entirely in code. Build broken pointed arches from individual carved blocks, with clustered pillars, gold trim, a turquoise rose window and worn stairs that descend into a shallow green pool. Let roots curl over the rocks. Pack the ruins with trailing vines, tiny leaves, flowers, lilies and old trees. Use shafts of warm light, dappled shadows, flickering motes, a reflected ripple surface and a tiny traveller for scale. Begin with a slow orbit. Give me immediate horizontal and vertical drag control, smooth changes in camera angle, tap zoom and wheel zoom. Keep the view clear of panels and explanatory text.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a ruined chapel in Atu",
+    "prompt": "submerged-chapel"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Light falls through a turquoise rose window onto steps descending into green water.",
+      "caption": "Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:1954a2fc592c04fad27e62e7f639e24e166a3f9a09a3f35e981fcbc448b99ed3"
+}

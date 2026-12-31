@@ -1,0 +1,80 @@
+{
+  "id": "x-2123123459215724551",
+  "title": "Line drawing on scroll for a portfolio",
+  "summary": "Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.",
+  "brief": "Connect a portrait, lighthouse, tram map and garden print with one unbroken blue stroke. Tie the pen tip to scrolling in both directions.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/gregskril/status/2123123459215724551",
+    "author": "gregskril",
+    "credit": "via @gregskril",
+    "publishedAt": "2026-11-18",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123123363044343808/vid/avc1/1280x720/yTjdZg13fDp5dZnp.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "gregskril",
+        "sourceUrl": "https://x.com/gregskril/status/2123123459215724551",
+        "excerpt": "0:01.3–0:07.3 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "gregskril",
+        "sourceUrl": "https://x.com/gregskril/status/2123123459215724551",
+        "excerpt": "Frame at about 0:03.7 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A fine blue line makes a profile beside an introduction on cream paper."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A fine blue line makes a profile beside an introduction on cream paper."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "field-notes",
+      "status": "proposed",
+      "text": "Build a scrolling illustrator’s portfolio in cobalt ink on warm cream. Introduce Mira Peck with large rounded lettering and a curly-haired profile. Give her three small commissions: a seaside cover, a tram map and a garden print. Finish with a looping flourish.\n\nUse one uninterrupted line for every drawing, including the curves between sections. Move a blunt blue pen tip along it as I scroll, and undo the trace if I scroll back. Add a subtle hand tremor and let the portrait glance at the pointer. Let me tap the drawings to retrace them, tap the empty paper to move ahead and return from the last panel. Stack each drawing above its title on a phone.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a line art portfolio in Atu",
+    "prompt": "field-notes"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A cobalt stroke runs from Mira Peck’s name into a drawing of a curly-haired face.",
+      "caption": "Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:06f666a3c8654b506fc849dd27a8f99cc6d54c082701d314fd20722d7baef616"
+}

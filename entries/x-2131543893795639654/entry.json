@@ -1,0 +1,76 @@
+{
+  "id": "x-2131543893795639654",
+  "title": "3D packaging mockup: wrap a photo label",
+  "summary": "Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.",
+  "brief": "Wrap a local image around a preset bottle, can or carton. Give the viewer flat facets, a dithered backdrop and a way to pause the spin.",
+  "purposes": [
+    "images"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/ghosttyped/status/2131543893795639654",
+    "author": "ghosttyped",
+    "credit": "via @ghosttyped",
+    "publishedAt": "2026-12-12",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/tweet_video/HZTD3aXWkAE5ka2.mp4"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "An orange and cream sunburst wraps around a spinning drinks can."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "An orange and cream sunburst wraps around a spinning drinks can."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "object-spin",
+      "status": "proposed",
+      "text": "Make a retro 3D product viewer. Rotate an angular cocoa bottle with a ridged cream cap, a pinched waist, a wraparound moon illustration, fine print and a barcode. Float it over a soft shadow against a navy, cyan and pale mint dithered gradient. Use deliberately chunky pixels and flat faces. Let me drag, pause or resume rotation, choose a bottle, can or carton, and wrap a photo from a local image picker around that mesh. Include a reset. Decode the photo in memory only and never send it off the page.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a 3D packaging mockup in Atu",
+    "prompt": "object-spin"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "An angular brown cocoa bottle with a cream cap floats against a blue gradient.",
+      "caption": "Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:98ca7d40ea3b2fe6e92cf5aad6c4a61fe047f38a94844621283dbeae22473020"
+}

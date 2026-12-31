@@ -1,0 +1,80 @@
+{
+  "id": "x-2123628651623120901",
+  "title": "Dada collage animation",
+  "summary": "Tap to cut a flying fish into scraps and watch the same letters land in a new poem.",
+  "brief": "Make a flying fish from torn type, gears and one large eye. Cut through it with scissors and toss the scraps into a short poem.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/guanmo_ai/status/2123628651623120901",
+    "author": "guanmo_ai",
+    "credit": "via @guanmo_ai",
+    "publishedAt": "2026-11-20",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123412323830566912/vid/avc1/1280x720/CJv-p0sx62_e3t-9.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "guanmo_ai",
+        "sourceUrl": "https://x.com/guanmo_ai/status/2123628651623120901",
+        "excerpt": "0:00–0:04 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "guanmo_ai",
+        "sourceUrl": "https://x.com/guanmo_ai/status/2123628651623120901",
+        "excerpt": "Frame at about 0:01 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A large printed eye sits among newspaper scraps, scissors and the letters DADA."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A large printed eye sits among newspaper scraps, scissors and the letters DADA."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "air-mail",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild an interactive Dada poster called Air Mail. Make one set of about sixty paper cut-outs with ragged edges, newspaper type, ink grain and letterpress colours. Invent a flying fish with a giant human eye in coarse black halftone, two gear wheels and a striped fin. Cut the fish across the middle. Set FISH in four different type treatments.\n\nOn tap, animate scissors and throw the pieces into the air. Spin the slips at different speeds, enlarge them in flight and let their shadows soften and fall farther away. Use the same pieces in all three arrangements: a red fish montage, an accidental scatter on mustard and a cut-up poem on black. Let the poem read “The sea sends a red letter to the moon”. Show the next action on a little paper tab. Cycle the scenes when idle. Recompose the pictures and poem for a tall phone.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a Dada collage in Atu",
+    "prompt": "air-mail"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A halftone eye forms the head of a flying fish beside mismatched letters on red paper.",
+      "caption": "Tap to cut a flying fish into scraps and watch the same letters land in a new poem.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:3a70724032a5f47d9f001c0f86025dcf81a1c6995f7e9e2fe8f343239ce53ec6"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "x-2124602363612950907",
+  "title": "Boids flocking simulation at sunset",
+  "summary": "Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.",
+  "brief": "Guide a flock of swallows with local steering rules. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/asynkimo/status/2124602363612950907",
+    "author": "asynkimo",
+    "credit": "via @asynkimo",
+    "publishedAt": "2026-11-22",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2124600619633709056/vid/avc1/1280x720/yNhzKytsGfUpKPrE.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "asynkimo",
+        "sourceUrl": "https://x.com/asynkimo/status/2124602363612950907",
+        "excerpt": "0:03–0:09 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "asynkimo",
+        "sourceUrl": "https://x.com/asynkimo/status/2124602363612950907",
+        "excerpt": "Frame at about 0:05.8 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Birds sweep over a lakeshore beneath a peach sky and a tall pine."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Birds sweep over a lakeshore beneath a peach sky and a tall pine."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "evening-crossing",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nPaint a full-screen pixel landscape at dusk. Frame the right shore with a golden weeping willow and fireflies. Add a small arched bridge to the left. Layer peach clouds and mauve wooded hills behind a bright sunset. Reflect the hills in the lake. Break the golden path of sunlight into ripples, with reeds and flowering lily pads in front. Send about 28 swallows across the sky. Each should steer with its neighbours, avoid crowding, glide between wing beats and bank as it turns. Show each bird with a compact body and clear triangular wing poses. Vary the rhythm of each bird. Let groups split, trail and join again around the willow. A moving pointer or a tap should push nearby birds apart, with a brief dotted circle and lines that show its reach. Let them find their way back to the flock.\n\nUse only original procedural art. Deliver a single silent, self-contained HTML file that runs offline. Do not fetch or store anything. Adapt the composition for desktop and portrait phones. Support mouse and touch, animate while idle, pause when hidden and give me a still view with responsive controls if I prefer reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a boids simulation in Atu",
+    "prompt": "evening-crossing"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Dark swallows cross a golden lake between an arched bridge and a willow.",
+      "caption": "Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:5e312e769999c330def6b89658eff3a0424c0ae38fa75ee3333ebb858d087087"
+}

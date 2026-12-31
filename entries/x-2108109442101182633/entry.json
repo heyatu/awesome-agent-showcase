@@ -1,0 +1,80 @@
+{
+  "id": "x-2108109442101182633",
+  "title": "Interactive envelope opening animation",
+  "summary": "Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.",
+  "brief": "Fill a drawer with eleven fictional letters. Snap the middle envelope flat, turn it over on tap and slide a creased note out from under the flap.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/raffiki_art/status/2108109442101182633",
+    "author": "raffiki_art",
+    "credit": "Letter drawer by @raffiki_art for @PlatenPaperInk.",
+    "publishedAt": "2026-10-08",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2108109276086517760/vid/avc1/720x1564/362lfb8jcf7W9qsV.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "raffiki_art",
+        "sourceUrl": "https://x.com/raffiki_art/status/2108109442101182633",
+        "excerpt": "0:00.4–0:05.4 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "raffiki_art",
+        "sourceUrl": "https://x.com/raffiki_art/status/2108109442101182633",
+        "excerpt": "Frame at about 0:03.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A column of pale envelopes slides past a flat central letter on black."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A column of pale envelopes slides past a flat central letter on black."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "letters-kept",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a drawer of eleven letters from 1982 and 1983. Write each letter with a different place, date and signature. Draw off-white paper with fibres, folded edges, faint insert shadows, ink postmarks and perforated stamps of boats, flowers, mountains or butterflies. Add a brass drawer label on wide screens.\n\nStack envelopes above and below a flat central one. Narrow the slanted envelopes in perspective. Drag vertically, scroll or use arrows to flip with momentum and a gentle snap. Advance occasionally while idle. Tap the middle envelope to turn it over, lift the flap and slide out a creased letter. Tap again to put it back. Keep the type readable on a phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a letter drawer in Atu",
+    "prompt": "letters-kept"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A cream envelope with an orange stamp sits between angled letters in a grey drawer.",
+      "caption": "Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:21bb617b56f0e46e519f69f8319daefc469c7356b64f389759cbf53b9b01ddea"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "x-2100290836915171470",
+  "title": "Monochrome pixel art: a wizard’s journey",
+  "summary": "Guide a wizard past pines, a village well and a river bridge in a grainy printed world.",
+  "brief": "Draw a grey valley with halftone grass, pine shadows and a timber village. Follow a wandering wizard along the trail and let the footprints fade.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Aurelien_Gz/status/2100290836915171470",
+    "author": "Aurelien_Gz",
+    "credit": "Game footage of wizard shared by @Aurelien_Gz.",
+    "publishedAt": "2026-09-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2100290794871488512/vid/avc1/720x728/ZGefWGD5ARx8_bLD.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Dark pines frame a grey hillside village and a winding path."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Dark pines frame a grey hillside village and a winding path."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "salt-pass",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a small travelling wizard cross a grey world that looks like a grainy print. Use an oblique view of a long winding trail through close pine forest, a village of timber houses with a steeple and a stone well, a river bridge and a valley between faceted cliffs. Use long diagonal shadows, crosshatched grass, regular halftone dots, soft ink grain and subtly tinted corners. Keep the middle sharp and soften the edges like a miniature. Animate the scarf, feet, chimney smoke, snow, water and fading footprints. Follow the traveller with a smooth camera. Let me tap, hold, drag or use arrows and WASD to walk along the path. Resume walking after inactivity.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a monochrome walk in Atu",
+    "prompt": "salt-pass"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A small cloaked traveller stands among timber houses and long diagonal shadows.",
+      "caption": "Guide a wizard past pines, a village well and a river bridge in a grainy printed world.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:ded25d3db2e30cc1973c1a663d5bca343b1461e0294cf18a14bfccea4d81a9cf"
+}

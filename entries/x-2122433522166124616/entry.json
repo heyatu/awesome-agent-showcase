@@ -1,0 +1,80 @@
+{
+  "id": "x-2122433522166124616",
+  "title": "Rubber hose UI animations",
+  "summary": "Switch on a cartoon clock, fly a tiny plane and try four more controls on a worn playbill.",
+  "brief": "Turn six controls into bendy cartoon performers. Let me change the tempo, move a plane vertically and pop an illustrated print out of the camera.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/crtvTeknologist/status/2122433522166124616",
+    "author": "crtvTeknologist",
+    "credit": "via @crtvTeknologist",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122433368767807488/vid/avc1/1280x720/IzFY63MePF119ivh.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "crtvTeknologist",
+        "sourceUrl": "https://x.com/crtvTeknologist/status/2122433522166124616",
+        "excerpt": "0:02–0:07 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "crtvTeknologist",
+        "sourceUrl": "https://x.com/crtvTeknologist/status/2122433522166124616",
+        "excerpt": "Frame at about 0:04 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Drawn characters act out switches and sliders on a yellowed sheet."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Drawn characters act out switches and sliders on a yellowed sheet."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "nickel-revue",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate The Nickel Revue, an interactive page of six original 1930s cartoon controls. Make it look like a worn playbill with warm fibrous paper, uneven ink, red, gold and teal. Hand-draw expressive faces, pie-cut pupils, bendy limbs, gloves and shoes. Use three columns on a wide screen and two on a phone.\n\nGive each performer a working control. Switch the alarm clock between silent poses and ringing gestures. Change the metronome speed. Drag the little plane up or down to set its altitude. Add or remove popcorn with plus and minus. Pick the ink colour from the three swatches. Tap the camera to make or eject an illustrated snapshot. Animate anticipation, squash, stretch, follow-through and short comic sound words without audio. Let the performers blink, sway and take turns when idle.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build cartoon controls in Atu",
+    "prompt": "nickel-revue"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "An alarm clock, metronome, plane, popcorn tub, ink pot and camera pose on old paper.",
+      "caption": "Switch on a cartoon clock, fly a tiny plane and try four more controls on a worn playbill.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:b4f81ec6f426a05951795a2c2a4d1425825d6e18ced958ea3ce5a11fbda757ca"
+}

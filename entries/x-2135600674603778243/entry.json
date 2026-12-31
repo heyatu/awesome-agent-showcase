@@ -1,0 +1,80 @@
+{
+  "id": "x-2135600674603778243",
+  "title": "Animated pixel art potions",
+  "summary": "Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.",
+  "brief": "Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the glass a cool rim and let my finger stir a row of bottles.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/peko1487584/status/2135600674603778243",
+    "author": "peko1487584",
+    "credit": "via @peko1487584",
+    "publishedAt": "2026-12-23",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2135597696937578496/vid/avc1/1280x720/kjbe7n-HwMl988S9.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "peko1487584",
+        "sourceUrl": "https://x.com/peko1487584/status/2135600674603778243",
+        "excerpt": "0:02–0:06 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "peko1487584",
+        "sourceUrl": "https://x.com/peko1487584/status/2135600674603778243",
+        "excerpt": "Frame at about 0:04 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Rows of tiny flasks in many colours glow against black."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Rows of tiny flasks in many colours glow against black."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "potion-shelf",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a midnight apothecary cabinet with sixty live pixel potions. Arrange the glass on five dark shelves with brass studs, then reflow it to ten shelves on a phone. Draw a dozen vessel profiles, including flasks with long necks, diamond bottles, stemmed cups and vials in wooden stands. Use bright cool glass rims, corks, seals, a dark liquid base and thin white menisci. Give each liquid its own fill level, little waves, fizz, soft light and glints. Pour a thread of light into some open vessels. Let me tap a bottle or brush a whole row to rock the glass, whip up the liquid and scatter sparks. Make the motion settle like a spring.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a potion shelf in Atu",
+    "prompt": "potion-shelf"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Five wooden shelves hold coloured vials, corked bottles and round flasks.",
+      "caption": "Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:7a8e214a19902c46f0fb7c533ebeef34c86f9d99eb0e0a1ef15d94c9199d7c5f"
+}

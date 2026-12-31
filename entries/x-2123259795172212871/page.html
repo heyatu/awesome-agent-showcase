@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lightwings</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f6f2e7;font:13px Arial,sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
+main{height:100dvh;display:grid;place-items:center}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+button{cursor:pointer;font:inherit;color:inherit;background:none;border:none;padding:0 15px;min-height:40px;border-radius:24px;transition:background .2s}
+button:hover{background:#ffffff15}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+@property --hue{syntax:'<color>';inherits:true;initial-value:#365f88}
+body{transition:--hue 1s;--hue:#365f88;background:#020204}
+main:before{content:'';position:absolute;width:min(100vw,135vh);height:min(120vw,100vh);background:radial-gradient(ellipse closest-side, var(--hue),transparent);opacity:.38}
+canvas{mix-blend-mode:screen}
+nav{position:absolute;display:flex;justify-content:center;gap:6px;bottom:4%;align-items:center}
+button{color:#a49fa9;font:italic 16px Georgia,serif;letter-spacing:.3px}
+button[aria-pressed=true]{color:white;text-shadow:0 0 9px white;box-shadow:inset 0 -1px #fff6;border-radius:0}
+@media(max-width:520px){button{padding:0 11px;font-size:15px}nav{bottom:9%}}
+</style>
+<main>
+<canvas aria-label="Lightwings"></canvas>
+<nav aria-label="Form"><button aria-pressed="true">Rime</button><button>Solstice</button><button>Eclipse</button><button>Orchid</button></nav>
+</main>
+<script>
+const canvas=document.querySelector('canvas');
+const gl=canvas.getContext('webgl2',{alpha:true,antialias:false,premultipliedAlpha:true});
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let seed=419;
+function rand(){ seed=(Math.imul(seed,1664525)+1013904223)>>>0; return seed/4294967296 }
+const noise=()=>rand()+rand()+rand()-1.5;
+const {sin,cos,sqrt,PI,pow,abs,max,min}=Math, tau=2*PI;
+const clamp=(x,a=0,b=1)=>max(a,min(b,x));
+function program(vertex,fragment){
+  const p=gl.createProgram();
+  for(const [kind,code] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]]){
+    const s=gl.createShader(kind);
+    gl.shaderSource(s,'#version 300 es\nprecision highp float;\n'+code);
+    gl.compileShader(s);
+    if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s));
+    gl.attachShader(p,s);
+  }
+  gl.linkProgram(p);
+  if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+  gl.useProgram(p);
+  return p;
+}
+function buffer(p,data,attributes){
+  const b=gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER,b);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STATIC_DRAW);
+  let stride=Object.values(attributes).reduce((a,b)=>a+b),offset=0;
+  for(const [name,n] of Object.entries(attributes)){
+    const i=gl.getAttribLocation(p,name);
+    gl.enableVertexAttribArray(i);
+    gl.vertexAttribPointer(i,n,gl.FLOAT,false,stride*4,offset*4);
+    offset+=n;
+  }
+  return data.length/stride;
+}
+function start(draw){
+  function resize(){
+    const ratio=min(devicePixelRatio,1.65);
+    canvas.width=Math.round(innerWidth*ratio);canvas.height=Math.round(innerHeight*ratio);
+    gl.viewport(0,0,canvas.width,canvas.height);
+  }
+  resize();addEventListener('resize',resize);
+  let last=null;
+  function frame(now){
+    if(!document.hidden)draw(last===null?0:min(.07,(now-last)*.001));
+    last=document.hidden?null:now;
+    requestAnimationFrame(frame);
+  }
+  document.addEventListener('visibilitychange',()=>last=null);
+  requestAnimationFrame(frame);
+}
+if(!gl){document.querySelector('main').textContent='This study needs WebGL 2. Try a browser with hardware acceleration.'}
+else main();
+function main(){
+const p=program(`
+in vec2 ice,amber,thorn,violet;
+in vec4 particle;
+in vec2 mist;
+uniform vec4 screen,turn;
+uniform float clock,glow;
+out vec4 tint;
+vec2 shape(float n){return n<.5?ice:n<1.5?amber:n<2.5?thorn:violet;}
+vec3 paint(float form,float side,vec2 v){
+  float u=length(v);
+  if(form<.5)return mix(vec3(.63,.79,1.),vec3(.9,1.,1.),u*.8);
+  if(form<1.5)return mix(vec3(.92,.085,.008),vec3(1.,.7,.19),smoothstep(.12,1.14,u));
+  if(form<2.5)return side<0.?mix(vec3(.79,.012,.046),vec3(1.,.205,.125),u):vec3(.68,.84,1.);
+  return mix(vec3(.4,.055,1.),vec3(1.,.39,.72),smoothstep(-.3,.94,v.y));
+}
+void main(){
+  if(glow>0. && gl_VertexID%7!=0){gl_Position=vec4(3.,0.,0.,1.);gl_PointSize=1.;return;}
+  float s=particle.x,r=particle.y,kind=particle.z,b=particle.w;
+  float t=clock;
+  float f=turn.z;
+  float blend=smoothstep(.06,.93,f+.17*mist.y);
+  vec2 v=mix(shape(turn.x),shape(turn.y),blend);
+  vec3 col=mix(paint(turn.x,s,v),paint(turn.y,s,v),blend);
+  float w=screen.z;
+  float intensity=b;
+  float size=1.;
+  float fog=0.;
+  if(kind<0.){
+    float fade=.45+.38*sin(t*.97+78.*r);
+    float big=pow(r,15.);
+    size=1.3+r*2.+big*23.;
+    v=vec2(mist.x*screen.x/w,mist.y*screen.y/w)*.61+vec2(.074*sin(36.*r+t*.35),.18*cos(t*.29+92.*r));
+    intensity=(.13+.51*fade)*(.85-.55*big);
+    col=mix(col,vec3(.98,.79,.71),.28);
+  }else{
+    float flare=sin(3.141593*f);
+    float rate=sin(.96*t-.45);
+    float halfWave=smoothstep(.34,.985,-s*rate);
+    float ash=smoothstep(.34,.99,r)*halfWave*(.73+.21*sin(t*2.1));
+    float root=smoothstep(.045,.51,length(v));
+    float wake=sin(3.141593*smoothstep(.02,.98,f+.155*mist.y*sin(f*3.141593)));
+    fog=ash+.62*wake;
+    float bend=.175+.15*sin(t*2.3+v.y*.64)+.4*pow(.5+.5*sin(t*1.18),6.)+.19*flare;
+    float angle=bend+s*(turn.w+.12*sin(t*.94));
+    float z=v.x*sin(angle);
+    v.x*=1.085*s*cos(angle);
+    v.y+=z*.06+.024*sin(t*1.46)+.042*v.x*sin(t*.85);
+    v*=5.6/(5.6-z);
+    float shimmer=pow(.5+.5*cos(v.x*11.+v.y*7.-t*3.6),7.)*(1.-wake);
+    v+=ash*vec2(s*(.75+.25*sin(t+mist.y*4.))+.7*mist.x,.49*sin(t+mist.x*2.)+.67*mist.y);
+    v+=.135*ash*vec2(sin(6.*mist.y+t*2.),cos(8.*mist.x+t));
+    float lane=floor(5.*r)/4.-.5;
+    float reach=min(1.86,.42*screen.x/w);
+    float x=reach*(.96*mist.x+.41*s*abs(v.x)+.52*(f-.5)+.19*sin(7.*f+lane*3.));
+    float y=.41*sin(2.55*x-5.9*f+1.1*lane)+lane*.47+.17*mist.y+.08*sin(7.*x+t+lane);
+    v=mix(v,vec2(x,y),wake*wake);
+    intensity*=mix(kind>2.5?.42:mix(.125,1.,root),.74,wake);
+    float twinkle=.65+.35*sin(157.*r+t*(1.6+r*2.));
+    intensity*=mix(.7,1.2,twinkle)*(1.+.41*shimmer);
+    intensity*=2.35-.46*clamp(fog,0.,1.);
+    size=(1.86+1.34*r+1.1*shimmer*twinkle)*(.94+.28*z);
+    if(kind==2.)size*=1.32;
+    if(kind==1.)col=mix(col,vec3(1.),.135);
+    if(kind>2.5)intensity*=1.-.48*wake;
+  }
+  gl_Position=vec4(v*2.*w/screen.xy,0.,1.);
+  if(glow>0.){
+    size*=kind<0.?2.:6.;intensity*=kind<0.?.25:.208;
+  }
+  gl_PointSize=max(1.25,size*screen.w);
+  tint=vec4(col,intensity);
+}`,`
+in vec4 tint;
+out vec4 pixel;
+void main(){
+  vec2 d=2.*gl_PointCoord-1.;float a=max(0.,1.-dot(d,d));
+  pixel=vec4(tint.rgb,tint.a*a*a);
+}`);
+const forms=[
+  [[.35,.69,1.04,1.21,.99,.76,.93,.31,.74,.065,.046,.045],[.6,.2,1.05,-.35,.56,-.74,.23,-1.02,.06,-.52,.025,-.052]],
+  [[.29,.59,.92,.97,1.02,.53,1.12,.15,.63,-.09,.04,.016],[.62,.14,.93,-.47,.42,-.82,.14,-1.,.01,-.43,.02,-.034]],
+  [[.24,.4,.56,1.04,.83,1.04,.61,.59,.81,.14,.027,.018],[.51,.08,.51,-.51,.72,-.98,.39,-.68,.06,-.37,.022,-.02]],
+  [[.2,.76,.74,.86,1.07,.82,.94,.33,.54,.08,.02,.034],[.82,.12,.89,-.38,.37,-.52,.19,-.65,.04,-.51,.02,-.04]]
+];
+function rim(index,lobe,t){
+  let a=forms[index][lobe],j=t>.5?6:0,q=2*t-(j?1:0),u=1-q;
+  let coord=k=>u*u*u*(j?a[4+k]:.025)+3*u*u*q*a[j+k]+3*u*q*q*a[j+2+k]+q*q*q*a[j+4+k];
+  let x=coord(0),y=coord(1);
+  if(index===1){let frill=.013*sin(83*t);x+=frill;y+=frill*(lobe?-1:1)}
+  if(index===2){let cut=.15*abs(sin(7*PI*t));x*=1-cut;y*=1-cut}
+  if(index===3&&lobe){let tail=Math.exp(-((t-.46)**2)*630);y-=.51*tail;x+=.18*tail}
+  return [x,y];
+}
+const data=[];
+function dot(points,side,type,intensity){
+  for(const [x,y] of points)data.push(x,y);
+  data.push(side,rand(),type,intensity,noise(),noise());
+}
+function same(x,y,s,type,intensity){dot(Array(4).fill([x,y]),s,type,intensity)}
+for(let side of [-1,1]){
+  for(let lobe of [0,1]){
+    for(let j=0;j<13500;j++){
+      const vein=j<3200,edge=j>=3200&&j<4900,arc=j>=4900&&j<5600,pearl=j>=5600&&j<5860;
+      let t=rand(),r=sqrt(rand());
+      if(vein){t=(1+Math.floor(10*rand()))/11;r=.08+.92*rand()}
+      if(edge)r=1;
+      if(arc)r=.61+.05*sin(8*t+.61);
+      if(pearl){t=(.5+Math.floor(11*rand()))/11;r=.887}
+      let jitter=vein||edge||arc?.005:pearl?.011:.019;
+      let u=noise()*jitter,v=noise()*jitter;
+      let samples=forms.map((_,k)=>{
+        let [x,y]=rim(k,lobe,t);
+        let curve=.115*sin(PI*r)*sin(PI*t);
+        return [r*x+u+curve*.27,r*y+v+(lobe?1:-1)*curve];
+      });
+      dot(samples,side,pearl?2:vein||edge||arc?1:0,pearl?.36:vein?.23:edge?.139:arc?.174:.166);
+    }
+  }
+  for(let j=0;j<480;j++){
+    let q=rand();same(.017+.15*q*q+.002*noise(),.175+q*.31+.003*noise(),side,1,.22);
+  }
+  for(let j=0;j<840;j++){
+    let a=rand()*tau;let q=rand();
+    same(.028*abs(cos(a))*sin(q*PI),.13-.53*q,side,3,.17);
+  }
+  for(let j=0;j<400;j++){
+    let a=rand()*tau,q=sqrt(rand());same(.04*q*abs(cos(a)),.154+.048*q*sin(a),side,3,.145);
+  }
+}
+for(let j=0;j<1340;j++)same(0,0,rand()<.5?-1:1,-1,1);
+const count=buffer(p,data,{ice:2,amber:2,thorn:2,violet:2,particle:4,mist:2});data.length=0;
+gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE,gl.ONE,gl.ONE);
+const loc=name=>gl.getUniformLocation(p,name),screen=loc('screen'),turn=loc('turn'),clock=loc('clock'),glow=loc('glow');
+const buttons=Array.from(document.querySelectorAll('button'));
+const hues=['#365f88','#b64e18','#a62244','#8838b2'];
+let form=0,target=0,phase=0,age=0,t=.61,drag,twist=0,yaw=0,queued=null;
+function change(i){
+  if(target!==form){queued=i;return}
+  age=0;
+  if(i===form){twist=.55;return}
+  target=i;
+  buttons.forEach((b,k)=>b.setAttribute('aria-pressed',i===k));
+  document.body.style.setProperty('--hue',hues[i]);
+}
+buttons.forEach((b,i)=>b.onclick=()=>change(i));
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e;twist=.11};
+canvas.onpointermove=e=>{if(drag)twist=clamp((e.clientX-drag.clientX)*.005,-.96,.96)};
+canvas.onpointerup=e=>{if(drag&&Math.hypot(e.clientX-drag.clientX,e.clientY-drag.clientY)<6)change((target+1)%4)};
+canvas.onlostpointercapture=()=>drag=null;
+start(dt=>{
+  if(!reduced.matches){t+=dt;age+=dt}
+  if(age>5.25)change((form+1)%4);
+  if(target!==form){
+    phase+=dt*(reduced.matches?6:.88);
+    if(phase>=1){form=target;phase=0;if(queued!==null){let i=queued;queued=null;change(i)}}
+  }
+  if(!drag)twist*=Math.exp(-4.7*dt);
+  yaw+=(twist-yaw)*(1-Math.exp(-13*dt));
+  gl.clear(gl.COLOR_BUFFER_BIT);
+  let w=canvas.width,h=canvas.height,k=min(w*.365,h*.346);
+  gl.uniform4f(screen,w,h,k,max(.58,k/270));gl.uniform4f(turn,form,target,phase,yaw);gl.uniform1f(clock,t);
+  for(const halo of [1,0]){gl.uniform1f(glow,halo);gl.drawArrays(gl.POINTS,0,count)}
+});
+}
+</script>
+</html>

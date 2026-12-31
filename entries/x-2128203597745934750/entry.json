@@ -1,0 +1,80 @@
+{
+  "id": "x-2128203597745934750",
+  "title": "Dither wave transition for status cards",
+  "summary": "Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.",
+  "brief": "Use expanding arches of coloured dots to change a ticket and an export panel. Sweep a smaller wave sideways through a listening room.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/_crisjav/status/2128203597745934750",
+    "author": "_crisjav",
+    "credit": "via @_crisjav",
+    "publishedAt": "2026-12-02",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2128203443776978946/vid/avc1/1276x720/vKzkCYLfFiN6E_bv.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "_crisjav",
+        "sourceUrl": "https://x.com/_crisjav/status/2128203597745934750",
+        "excerpt": "0:00–0:02.8 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "_crisjav",
+        "sourceUrl": "https://x.com/_crisjav/status/2128203597745934750",
+        "excerpt": "Frame at about 0:00.8 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Bands of red, gold and violet dots sweep over dark interface panels."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Bands of red, gold and violet dots sweep over dark interface panels."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "midnight-express",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a dark, interactive panel with a night train ticket on the left, a stereo mix export card on the right and a compact listening room below that. Design original icons, tiny portraits, a printed ticket code and dot-matrix time displays. Use quiet charcoal surfaces, white pill buttons and a green success mark.\n\nA tap on any card or its button should switch its state and let me switch it back. The seat becomes a boarding stub, the export becomes a file summary and the room changes from Join to Leave. Simulate all three locally. Write an original pixel effect. Send an expanding arch of ordered dither up through the first two cards, and a sideways wave through the room. Stagger the waves during the idle demonstration. Use rose and violet, fire and gold, then turquoise and blue. Split the colour channels during each sweep and resolve the new content behind the crest. Stack all three on a phone.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a dither transition in Atu",
+    "prompt": "midnight-express"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A violet arch rises through a train ticket beside an amber wave on an audio card.",
+      "caption": "Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:0f97f382978402b74f000f8e81aebe76fe71218db0915503dd461eb5b16a43f3"
+}

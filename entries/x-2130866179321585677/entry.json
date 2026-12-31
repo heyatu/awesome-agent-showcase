@@ -1,0 +1,74 @@
+{
+  "id": "x-2130866179321585677",
+  "title": "Pixel stretch effect for photos",
+  "summary": "Pull an orange into strips, shuffle the slices or open your own image and inspect the PNG.",
+  "brief": "Build an image slicer with an orange as the sample. Stretch and shuffle uneven rectangles, switch their direction and show a full PNG.",
+  "purposes": [
+    "images"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/gwamoleipstop/status/2130866179321585677",
+    "author": "gwamoleipstop",
+    "credit": "Original work by @yhhydesign on Instagram, shared by @gwamoleipstop.",
+    "publishedAt": "2026-12-10",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2129462390211444736/vid/avc1/720x720/IcwEEvri_4F3RXhN.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A green leaf sits above strips of orange pulp pulled across white."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A green leaf sits above strips of orange pulp pulled across white."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "rift",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nDesign a white, full-width image slicer called Rift. Start with a vivid, original cut orange with a green leaf, isolated on white. Make its texture detailed enough for tiny sampled strips to show streaks of pulp. Break the image into uneven banks of long, sharp rectangular streaks while keeping some of the fruit recognisable. Add a few small coordinate tags. Animate the stretch gently until I take control. Put four live sliders below the picture for grid count, stretch, reordering and the share of vertical cuts. Let me drag the canvas, shuffle, show the grid and reset. Let me open my own image locally without sending it anywhere. Export the composition as PNG.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a pixel stretch editor in Atu",
+    "prompt": "rift"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A sliced orange breaks into staggered horizontal streaks above four adjustment sliders.",
+      "caption": "Pull an orange into strips, shuffle the slices or open your own image and inspect the PNG.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:64c248135211a2c4ddc92ce2779932a5ca90a35e776c018187ae489f837c3982"
+}

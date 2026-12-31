@@ -1,0 +1,5 @@
+Make a coffee motion graphics advert that takes a bean from a golden roast to a steaming cup in eight seconds. Drag along the ruler to slow the action down. Look for the moment the beans settle in the paper mailer and the lid starts to fold over them.
+
+The page times the drawings to a silent pulse of 120 beats per minute. Highlights and a rippled seam give the close-up bean a rounded surface. Separate layers carry the falling beans, the folds of the box and the large letters that assemble behind them. Tap ahead to the filter and watch rings spread across the cup. There is no backing track.
+
+Ask Atu to match the mailer to your own bag design or give the final pour two extra beats before the loop repeats. Compare the steady beat with the star wipes in a [Y2K TV advert](https://heyatu.com/market/y2k-commercial-animation).

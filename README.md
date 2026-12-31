@@ -94,7 +94,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 </tr>
 </table>
 
-### Images (1)
+### Images (5)
 
 <table>
 <tr>
@@ -120,11 +120,81 @@ Turn my portrait into a travel print with the colour photograph above a close-up
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129301464396763185/media/cover-still.webp"><img src="entries/x-2129301464396763185/media/cover.webp" alt="Illustrated conference badge maker" width="100%"></picture>
+
+<p><strong>Illustrated conference badge maker</strong><br>Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.</p>
+
+<p>via <a href="https://x.com/Defacedstudio/status/2129301464396763185">@Defacedstudio</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Hang an illustrated camp badge from a twisting clip. Let me mix four portraits with stickers and colours, then show the pass without its strap.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130038396227858484/media/cover-still.webp"><img src="entries/x-2130038396227858484/media/cover.webp" alt="Live 3D to pixel art preview" width="100%"></picture>
+
+<p><strong>Live 3D to pixel art preview</strong><br>Turn a fox in a visor and compare its smooth face with a live 32 by 32 pixel sprite.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Render a fox courier twice from one turning model. Reduce one view to a 32 by 32 sprite and add a slider to compare the two finishes.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130866179321585677/media/cover-still.webp"><img src="entries/x-2130866179321585677/media/cover.webp" alt="Pixel stretch effect for photos" width="100%"></picture>
+
+<p><strong>Pixel stretch effect for photos</strong><br>Pull an orange into strips, shuffle the slices or open your own image and inspect the PNG.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build an image slicer with an orange as the sample. Stretch and shuffle uneven rectangles, switch their direction and show a full PNG.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131543893795639654/media/cover-still.webp"><img src="entries/x-2131543893795639654/media/cover.webp" alt="3D packaging mockup: wrap a photo label" width="100%"></picture>
+
+<p><strong>3D packaging mockup: wrap a photo label</strong><br>Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Wrap a local image around a preset bottle, can or carton. Give the viewer flat facets, a dithered backdrop and a way to pause the spin.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
 </td>
 </tr>
 </table>
 
-### Animation and video (13)
+### Animation and video (34)
 
 <table>
 <tr>
@@ -150,6 +220,26 @@ Draw a swimming koi from ten thousand white points on a dark canvas. Let its tai
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103189256277815504/media/cover-still.webp"><img src="entries/x-2103189256277815504/media/cover.webp" alt="Voice sculpture: turn sound into stone" width="100%"></picture>
+
+<p><strong>Voice sculpture: turn sound into stone</strong><br>Play a sample and watch dust form a stone. A local build can ask to use your microphone.</p>
+
+<p>via <a href="https://x.com/neversitdull/status/2103189256277815504">@neversitdull</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Shape a rotating mineral from the level and length of a sound. Pulse the dust, fold it into a disc and let me inspect the finished stone.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2103473953868063151?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103473953868063151/media/badge-still.webp"><img src="entries/x-2103473953868063151/media/badge-unlock.webp" alt="A badge unlock animation" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2103473953868063151?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">A badge unlock animation</a></strong><br>A trophy badge pops in, bursts with light rays and confetti, and settles with a glow, all on a web page.</p>
@@ -166,6 +256,24 @@ A web page for an achievement unlocked: a trophy badge springs onto the screen, 
 </details>
 
 <p><a href="https://heyatu.com/market/x-2103473953868063151?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103724883301814408/media/cover-still.webp"><img src="entries/x-2103724883301814408/media/cover.webp" alt="Treasure chest opening animation" width="100%"></picture>
+
+<p><strong>Treasure chest opening animation</strong><br>Open three chests in order and watch the reward cards, rays and confetti build with rarity.</p>
+
+<p>via <a href="https://x.com/op7418/status/2103724883301814408">@op7418</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and count each collected prize.
+```
+
+</details>
 
 </td>
 </tr>
@@ -192,6 +300,26 @@ A ten-second product promo that plays in the browser, built from three named cam
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119097166191096197/media/cover-still.webp"><img src="entries/x-2119097166191096197/media/cover.webp" alt="360° camera roll over a neon crossing" width="100%"></picture>
+
+<p><strong>360° camera roll over a neon crossing</strong><br>Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.</p>
+
+<p>via <a href="https://x.com/simranrambles/status/2119097166191096197">@simranrambles</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Take a camera from a rainy crossroads to an overhead view in one full roll. Let me drag back through the crowd on the same path.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2119458988165370270?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119458988165370270/media/wind-cover-still.webp"><img src="entries/x-2119458988165370270/media/wind-cover.webp" alt="Pixel Play Wind Garden" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2119458988165370270?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pixel Play Wind Garden</a></strong><br>Bend the wind and send pixel leaves tumbling.</p>
@@ -210,8 +338,6 @@ An original pixel garden in the browser where the wind moves the leaves: chunky 
 <p><a href="https://heyatu.com/market/x-2119458988165370270?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2119622784729096453?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119622784729096453/media/volume-bar-cover-still.webp"><img src="entries/x-2119622784729096453/media/volume-bar-cover.webp" alt="A volume bar with a resident" width="100%"></picture></a>
@@ -230,6 +356,102 @@ Make a wide pill-shaped volume slider in the browser whose knob is a glass bead 
 </details>
 
 <p><a href="https://heyatu.com/market/x-2119622784729096453?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122095074968469720/media/cover-still.webp"><img src="entries/x-2122095074968469720/media/cover.webp" alt="Hand-painted animation in code" width="100%"></picture>
+
+<p><strong>Hand-painted animation in code</strong><br>Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.</p>
+
+<p>via <a href="https://x.com/chetaslua/status/2122095074968469720">@chetaslua</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Animate a wordless rescue in three painted shots. Follow a kite string from a child’s hand over the roofs to a cat, then bring them together at dusk.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122163779471569261/media/cover-still.webp"><img src="entries/x-2122163779471569261/media/cover.webp" alt="Coffee motion graphics advert" width="100%"></picture>
+
+<p><strong>Coffee motion graphics advert</strong><br>Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.</p>
+
+<p>via <a href="https://x.com/Toarukanshiin/status/2122163779471569261">@Toarukanshiin</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Roast a close-up bean, drop small groups into a folding mailer and cut to coffee pouring into a cup. Give the silent spot a draggable beat ruler.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122416618177479147/media/cover-still.webp"><img src="entries/x-2122416618177479147/media/cover.webp" alt="A pixel art farm through four seasons" width="100%"></picture>
+
+<p><strong>A pixel art farm through four seasons</strong><br>Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.</p>
+
+<p>via <a href="https://x.com/gamemangaanime/status/2122416618177479147">@gamemangaanime</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Turn a small farm on a square of earth. Sweep each new season across the barn, trees and stream while the farmer crosses a curved bridge.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122475647293665369/media/cover-still.webp"><img src="entries/x-2122475647293665369/media/cover.webp" alt="Overgrown ruins in 3D" width="100%"></picture>
+
+<p><strong>Overgrown ruins in 3D</strong><br>Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.</p>
+
+<p>via <a href="https://x.com/eddietree/status/2122475647293665369">@eddietree</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build a ruined chapel from separate stone blocks. Wind roots over the steps, hang vines from the arches and let me orbit a traveller in the water.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122808960071917953/media/cover-still.webp"><img src="entries/x-2122808960071917953/media/cover.webp" alt="Interactive particle sheep" width="100%"></picture>
+
+<p><strong>Interactive particle sheep</strong><br>Brush a path through curled wool, hold it open and release to watch the fibres spring back.</p>
+
+<p>via <a href="https://x.com/klausbrave/status/2122808960071917953">@klausbrave</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Shape a sheep from coiled strings of light. Let a brush part the wool and push beads up on either side before the curls close over the gap.
+```
+
+</details>
 
 </td>
 <td width="50%" valign="top">
@@ -360,6 +582,26 @@ Build a 14-second, 13-cut Swiss-editorial kinetic motion reel in a single web pa
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123198696867373386/media/cover-still.webp"><img src="entries/x-2123198696867373386/media/cover.webp" alt="Pixel art wizard portal animation" width="100%"></picture>
+
+<p><strong>Pixel art wizard portal animation</strong><br>Steer a wizard across dark water and leave a glowing wake on the way to a violet gate.</p>
+
+<p>via <a href="https://x.com/JungleSilicon/status/2123198696867373386">@JungleSilicon</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Guide a small wizard over black water. Reveal the surface only in the wake, then pull the wizard through a lantern-lit gate in a spray of stars.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2123240616012226628?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123240616012226628/media/jelly-scan-cover-still.webp"><img src="entries/x-2123240616012226628/media/jelly-scan-cover.webp" alt="Glowing jellyfish scan render" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2123240616012226628?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Glowing jellyfish scan render</a></strong><br>A glowing sea-creature scan that glitches between a honeycomb shell, a blue jellyfish, an ASCII silhouette and violet shards, with HUD labels.</p>
@@ -378,8 +620,82 @@ Make a looping Three.js render of a deep-sea creature built from glowing particl
 <p><a href="https://heyatu.com/market/x-2123240616012226628?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
 
 </td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123259795172212871/media/cover-still.webp"><img src="entries/x-2123259795172212871/media/cover.webp" alt="Particle butterfly animation" width="100%"></picture>
+
+<p><strong>Particle butterfly animation</strong><br>Turn a glowing butterfly and send its wings through four forms in a stream of sparks.</p>
+
+<p>via <a href="https://x.com/thtbee_/status/2123259795172212871">@thtbee_</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a butterfly from points of light. Turn it by dragging and carry the sparks between silver, amber, split-colour and long-tailed wings.
+```
+
+</details>
+
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123628651623120901/media/cover-still.webp"><img src="entries/x-2123628651623120901/media/cover.webp" alt="Dada collage animation" width="100%"></picture>
+
+<p><strong>Dada collage animation</strong><br>Tap to cut a flying fish into scraps and watch the same letters land in a new poem.</p>
+
+<p>via <a href="https://x.com/guanmo_ai/status/2123628651623120901">@guanmo_ai</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a flying fish from torn type, gears and one large eye. Cut through it with scissors and toss the scraps into a short poem.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124205976039641381/media/cover-still.webp"><img src="entries/x-2124205976039641381/media/cover.webp" alt="Pixel art surfing wave" width="100%"></picture>
+
+<p><strong>Pixel art surfing wave</strong><br>Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.</p>
+
+<p>via <a href="https://x.com/nocanwin/status/2124205976039641381">@nocanwin</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw a side view of a pixel wave with a hollow curl. Let a drag change its height and let the surfer bend at the knees as the lip breaks.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124274671592042582/media/cover-still.webp"><img src="entries/x-2124274671592042582/media/cover.webp" alt="Interactive musical flower" width="100%"></picture>
+
+<p><strong>Interactive musical flower</strong><br>Brush twelve glowing petals to play bell tones or let a melody open the bloom note by note.</p>
+
+<p>via <a href="https://x.com/gruffwashere/status/2124274671592042582">@gruffwashere</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Give a luminous flower twelve playable outer petals. Light each one as its note rings and let a short original tune slowly open the bloom.
+```
+
+</details>
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2124758346498715671?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124758346498715671/media/pixel-trees-cover-still.webp"><img src="entries/x-2124758346498715671/media/pixel-trees-cover.webp" alt="Pixel trees that feel the wind" width="100%"></picture></a>
@@ -400,13 +716,160 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 <p><a href="https://heyatu.com/market/x-2124758346498715671?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128659387103445054/media/cover-still.webp"><img src="entries/x-2128659387103445054/media/cover.webp" alt="Animated pixel art backgrounds" width="100%"></picture>
+
+<p><strong>Animated pixel art backgrounds</strong><br>Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.</p>
+
+<p>via <a href="https://x.com/xikhar/status/2128659387103445054">@xikhar</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make three living pixel backdrops. Send a sail through the harbour, shine a submarine light on a jellyfish and run a train through snow.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129317488941048166/media/cover-still.webp"><img src="entries/x-2129317488941048166/media/cover.webp" alt="Paper cut animation of the Odyssey" width="100%"></picture>
+
+<p><strong>Paper cut animation of the Odyssey</strong><br>Move through three paper scenes as waves curl, a siren spreads a wing and Scylla strikes.</p>
+
+<p>via <a href="https://x.com/xikhar/status/2129317488941048166">@xikhar</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Stage three sea encounters from the Odyssey with thick paper edges, sideways shadows and separate moving joints for each monster’s jaw.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130428803029574082/media/cover-still.webp"><img src="entries/x-2130428803029574082/media/cover.webp" alt="ASCII art terminal startup animation" width="100%"></picture>
+
+<p><strong>ASCII art terminal startup animation</strong><br>Type moth, orbit or peaks to gather loose characters into a picture above a blinking prompt.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw three terminal openings from loose characters. Let me type each scene name and sweep the picture back into a blinking command line.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132365380706267155/media/cover-still.webp"><img src="entries/x-2132365380706267155/media/cover.webp" alt="Watercolour painting animation" width="100%"></picture>
+
+<p><strong>Watercolour painting animation</strong><br>Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.</p>
+
+<p>via <a href="https://x.com/x1kron/status/2132365380706267155">@x1kron</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Paint eight tiny seaside studies in stages. Sweep colour across the paper, pool pigment at the edges and let me slide another study into the centre.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2133091227579159012/media/cover-still.webp"><img src="entries/x-2133091227579159012/media/cover.webp" alt="Tilt-to-share photo animation" width="100%"></picture>
+
+<p><strong>Tilt-to-share photo animation</strong><br>Drag one illustrated phone down and watch eight tiny pictures tumble into the next.</p>
+
+<p>via <a href="https://x.com/Samritha22/status/2133091227579159012">@Samritha22</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw two paws holding phones and let a downward pull pour tiny prints from one to the other. Bounce the prints on landing and count each arrival.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135014938406191312/media/cover-still.webp"><img src="entries/x-2135014938406191312/media/cover.webp" alt="Y2K commercial animation" width="100%"></picture>
+
+<p><strong>Y2K commercial animation</strong><br>Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.</p>
+
+<p>via <a href="https://x.com/esrhengwu/status/2135014938406191312">@esrhengwu</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a silent shopping-channel spot for a pocket CD player with bevelled type, four rapid cuts and a case that changes colour on tap.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135600674603778243/media/cover-still.webp"><img src="entries/x-2135600674603778243/media/cover.webp" alt="Animated pixel art potions" width="100%"></picture>
+
+<p><strong>Animated pixel art potions</strong><br>Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.</p>
+
+<p>via <a href="https://x.com/peko1487584/status/2135600674603778243">@peko1487584</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the glass a cool rim and let my finger stir a row of bottles.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137832156403818792/media/cover-still.webp"><img src="entries/x-2137832156403818792/media/cover.webp" alt="Point cloud animation of a riverside park" width="100%"></picture>
+
+<p><strong>Point cloud animation of a riverside park</strong><br>Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.</p>
+
+<p>via <a href="https://x.com/simonxxoo/status/2137832156403818792">@simonxxoo</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a river island out of coloured specks. Sweep them into place in bands, let me turn the view and lift the whole park back into the air.
+```
+
+</details>
 
 </td>
 </tr>
 </table>
 
-### Coding (11)
+### Coding (34)
 
 <table>
 <tr>
@@ -496,6 +959,22 @@ Build a beige boarding pass scanner that reads a pass as I drag it through the s
 <tr>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2100290836915171470/media/cover-still.webp"><img src="entries/x-2100290836915171470/media/cover.webp" alt="Monochrome pixel art: a wizard’s journey" width="100%"></picture>
+
+<p><strong>Monochrome pixel art: a wizard’s journey</strong><br>Guide a wizard past pines, a village well and a river bridge in a grainy printed world.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw a grey valley with halftone grass, pine shadows and a timber village. Follow a wandering wizard along the trail and let the footprints fade.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2103770889116627075?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103770889116627075/media/dog-still.webp"><img src="entries/x-2103770889116627075/media/dog-turns.webp" alt="A character that follows your cursor" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2103770889116627075?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">A character that follows your cursor</a></strong><br>Move the mouse and a cute character on a web page turns its eyes and head to follow it.</p>
@@ -512,6 +991,26 @@ A web page with a friendly flat cartoon character whose eyes and head turn smoot
 </details>
 
 <p><a href="https://heyatu.com/market/x-2103770889116627075?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2108109442101182633/media/cover-still.webp"><img src="entries/x-2108109442101182633/media/cover.webp" alt="Interactive envelope opening animation" width="100%"></picture>
+
+<p><strong>Interactive envelope opening animation</strong><br>Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.</p>
+
+<p>via <a href="https://x.com/raffiki_art/status/2108109442101182633">@raffiki_art</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Fill a drawer with eleven fictional letters. Snap the middle envelope flat, turn it over on tap and slide a creased note out from under the flap.
+```
+
+</details>
 
 </td>
 <td width="50%" valign="top">
@@ -538,6 +1037,44 @@ Fix the spacing of an existing app and change nothing else. Set the sidebar widt
 <tr>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2117307304395636772/media/cover-still.webp"><img src="entries/x-2117307304395636772/media/cover.webp" alt="Animated AI agent avatars" width="100%"></picture>
+
+<p><strong>Animated AI agent avatars</strong><br>Pick one of eighteen characters, change its colour and see how it thinks, talks or sleeps.</p>
+
+<p>via <a href="https://x.com/dom_scholz/status/2117307304395636772">@dom_scholz</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Design eighteen little characters with distinct silhouettes. Give each a speaking mouth, a thinking pose and a sleep state I can preview in different colours.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2121982812660379844/media/cover-still.webp"><img src="entries/x-2121982812660379844/media/cover.webp" alt="Slicing game: cut five equal pieces" width="100%"></picture>
+
+<p><strong>Slicing game: cut five equal pieces</strong><br>Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.</p>
+
+<p>via <a href="https://x.com/mudassar6969/status/2121982812660379844">@mudassar6969</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a game of cutting a roll into fifths without guides. Accept a swipe or timed chop and show the length of each piece beside the score.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2122013352755126431?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122013352755126431/media/whale-cove-still.webp"><img src="entries/x-2122013352755126431/media/whale-cove-reveal.webp" alt="A calm storybook game with a hand-painted feel" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2122013352755126431?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">A calm storybook game with a hand-painted feel</a></strong><br>A kid, a dog and a long way home: a gentle game that you play in your browser.</p>
@@ -558,6 +1095,140 @@ A gentle browser game where a child and a dog walk home across several scenes. N
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122157218875220289/media/cover-still.webp"><img src="entries/x-2122157218875220289/media/cover.webp" alt="Interactive particle hero section" width="100%"></picture>
+
+<p><strong>Interactive particle hero section</strong><br>Scroll through a shell, knot and helix suspended in a beam above a lone explorer.</p>
+
+<p>via <a href="https://x.com/MarceloDesignX/status/2122157218875220289">@MarceloDesignX</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Design a studio opening screen with a beam in an icy valley. Morph a particle cloud above the explorer and give each shape its own headline.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122280835059720684/media/cover-still.webp"><img src="entries/x-2122280835059720684/media/cover.webp" alt="Sprite stacking sailing game" width="100%"></picture>
+
+<p><strong>Sprite stacking sailing game</strong><br>Steer a two-sailed boat between islands and switch on the lighthouse at nightfall.</p>
+
+<p>via <a href="https://x.com/cfenghub/status/2122280835059720684">@cfenghub</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Stack thin horizontal drawings into a turning sailboat. Let me steer around wooded islands and follow a lighthouse beam after dark.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122433522166124616/media/cover-still.webp"><img src="entries/x-2122433522166124616/media/cover.webp" alt="Rubber hose UI animations" width="100%"></picture>
+
+<p><strong>Rubber hose UI animations</strong><br>Switch on a cartoon clock, fly a tiny plane and try four more controls on a worn playbill.</p>
+
+<p>via <a href="https://x.com/crtvTeknologist/status/2122433522166124616">@crtvTeknologist</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Turn six controls into bendy cartoon performers. Let me change the tempo, move a plane vertically and pop an illustrated print out of the camera.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122545121447047292/media/cover-still.webp"><img src="entries/x-2122545121447047292/media/cover.webp" alt="Day and night toggle switch animation" width="100%"></picture>
+
+<p><strong>Day and night toggle switch animation</strong><br>Rock a switch to send violet moonlight or golden sunlight across a tabletop in tiny letters.</p>
+
+<p>via <a href="https://x.com/MarceloDesignX/status/2122545121447047292">@MarceloDesignX</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make a thick rocker switch pivot between moon and sun. Scatter tiny letters through the glow and reverse the direction of light on each press.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122798311279108476/media/cover-still.webp"><img src="entries/x-2122798311279108476/media/cover.webp" alt="2D water effects for a pixel art pond" width="100%"></picture>
+
+<p><strong>2D water effects for a pixel art pond</strong><br>Drag a divider over one pond to compare flat teal water with foam, ripples and duck wakes.</p>
+
+<p>via <a href="https://x.com/daniildesigns/status/2122798311279108476">@daniildesigns</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Give one forest pond two finishes on a sliding divider. Keep the ducks in place while the water gains depth, foam and rings of rain.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123072990359232690/media/cover-still.webp"><img src="entries/x-2123072990359232690/media/cover.webp" alt="Pixel art off-road truck game" width="100%"></picture>
+
+<p><strong>Pixel art off-road truck game</strong><br>Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.</p>
+
+<p>via <a href="https://x.com/Lokastaz/status/2123072990359232690">@Lokastaz</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build a canyon driving loop with a ramp, loose crates and a river crossing. Spring the truck body above its wheels and let me reverse out of the ford.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123075963965898864/media/cover-still.webp"><img src="entries/x-2123075963965898864/media/cover.webp" alt="Ink wash sword fighting game" width="100%"></picture>
+
+<p><strong>Ink wash sword fighting game</strong><br>Steer a lone fighter through a crowd on a misty summit and time a sweeping sword cut.</p>
+
+<p>via <a href="https://x.com/coldmountainlab/status/2123075963965898864">@coldmountainlab</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Stage a sword fight on a misty summit. Let me steer through approaching guards and time a single sweeping attack beneath drifting red leaves.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2123106462096654599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123106462096654599/media/fold-box-cover-still.webp"><img src="entries/x-2123106462096654599/media/fold-box-cover.webp" alt="Fold a design into a box" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2123106462096654599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Fold a design into a box</a></strong><br>Put a picture on a flat box template, fold it into 3D, spin it and open the lid.</p>
@@ -574,6 +1245,24 @@ A browser tool for packaging mockups: choose a box shape and size, put a picture
 </details>
 
 <p><a href="https://heyatu.com/market/x-2123106462096654599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123123459215724551/media/cover-still.webp"><img src="entries/x-2123123459215724551/media/cover.webp" alt="Line drawing on scroll for a portfolio" width="100%"></picture>
+
+<p><strong>Line drawing on scroll for a portfolio</strong><br>Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.</p>
+
+<p>via <a href="https://x.com/gregskril/status/2123123459215724551">@gregskril</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Connect a portrait, lighthouse, tram map and garden print with one unbroken blue stroke. Tie the pen tip to scrolling in both directions.
+```
+
+</details>
 
 </td>
 </tr>
@@ -642,11 +1331,208 @@ Make a dark phone wallet in the browser whose graphite card freezes under needle
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124602363612950907/media/cover-still.webp"><img src="entries/x-2124602363612950907/media/cover.webp" alt="Boids flocking simulation at sunset" width="100%"></picture>
+
+<p><strong>Boids flocking simulation at sunset</strong><br>Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.</p>
+
+<p>via <a href="https://x.com/asynkimo/status/2124602363612950907">@asynkimo</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Guide a flock of swallows with local steering rules. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124714808779972850/media/cover-still.webp"><img src="entries/x-2124714808779972850/media/cover.webp" alt="Animated UI icons with playback controls" width="100%"></picture>
+
+<p><strong>Animated UI icons with playback controls</strong><br>Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.</p>
+
+<p>via <a href="https://x.com/guanmo_ai/status/2124714808779972850">@guanmo_ai</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build a grid of 24 monochrome icons with individual replay and shared speed controls. Offset the loops so each movement is easy to follow.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2125888104347410794/media/cover-still.webp"><img src="entries/x-2125888104347410794/media/cover.webp" alt="Rainy 3D city diorama" width="100%"></picture>
+
+<p><strong>Rainy 3D city diorama</strong><br>Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.</p>
+
+<p>via <a href="https://x.com/FiniYang/status/2125888104347410794">@FiniYang</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Model a hillside street with two railways, lanterns and wet reflections. Let me orbit the blocks, change the weather and separate the levels.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128203597745934750/media/cover-still.webp"><img src="entries/x-2128203597745934750/media/cover.webp" alt="Dither wave transition for status cards" width="100%"></picture>
+
+<p><strong>Dither wave transition for status cards</strong><br>Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.</p>
+
+<p>via <a href="https://x.com/_crisjav/status/2128203597745934750">@_crisjav</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Use expanding arches of coloured dots to change a ticket and an export panel. Sweep a smaller wave sideways through a listening room.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129857500765671640/media/cover-still.webp"><img src="entries/x-2129857500765671640/media/cover.webp" alt="Pixel menu transition with a cartoon face" width="100%"></picture>
+
+<p><strong>Pixel menu transition with a cartoon face</strong><br>Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Open an expression menu in a flurry of square blocks. Shift a cartoon rabbit aside and let its ears and nose follow the pointer at different speeds.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130292910633738611/media/cover-still.webp"><img src="entries/x-2130292910633738611/media/cover.webp" alt="Card stack shuffle animation" width="100%"></picture>
+
+<p><strong>Card stack shuffle animation</strong><br>Swipe to reshuffle twelve studio cards, switch layouts and tap a design for a closer look.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Animate twelve illustrated business cards between a stack, wave, index, ring and scatter. Let me shuffle them with a swipe or inspect a single print.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130301247358116017/media/cover-still.webp"><img src="entries/x-2130301247358116017/media/cover.webp" alt="Jigsaw puzzle gallery wall animation" width="100%"></picture>
+
+<p><strong>Jigsaw puzzle gallery wall animation</strong><br>Fit the last piece, hang the picture and move a spotlight across five framed puzzles.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Animate a final jigsaw piece sliding home. Fly the puzzle to a gallery wall and let me move the frames or aim a spotlight at each one.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131334752519258532/media/cover-still.webp"><img src="entries/x-2131334752519258532/media/cover.webp" alt="Frosted glass folder animation" width="100%"></picture>
+
+<p><strong>Frosted glass folder animation</strong><br>Tilt three translucent folders and tap to fan their miniature prints across the desk.</p>
+
+<p>via <a href="https://x.com/himanshubuildss/status/2131334752519258532">@himanshubuildss</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Draw three tinted folders that lean towards the pointer. Soften the colours through each glass lip and spring the prints into a fan on tap.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131720868820656458/media/cover-still.webp"><img src="entries/x-2131720868820656458/media/cover.webp" alt="Ice cream landing page with a 3D ice bar" width="100%"></picture>
+
+<p><strong>Ice cream landing page with a 3D ice bar</strong><br>Switch flavours, take a bite and fill a sample box as the fruit and lettering change together.</p>
+
+<p>via <a href="https://x.com/petergostev/status/2131720868820656458">@petergostev</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Design a four-flavour ice bar shop. Split the bar with a spray of fruit, let me bite the coating and keep a running total for a sample box.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132155604730818839/media/cover-still.webp"><img src="entries/x-2132155604730818839/media/cover.webp" alt="Sketchbook page flip animation" width="100%"></picture>
+
+<p><strong>Sketchbook page flip animation</strong><br>Pull a corner to curl an illustrated page, or stretch the red bookmark and let it spring back.</p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Make an open field journal with three illustrated spreads. Bend the turning sheet around my finger, show the reverse drawing and let the ribbon snap back.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132510402399400357/media/cover-still.webp"><img src="entries/x-2132510402399400357/media/cover.webp" alt="3D cat avatar maker" width="100%"></picture>
+
+<p><strong>3D cat avatar maker</strong><br>Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.</p>
+
+<p>via <a href="https://x.com/lovishotherdays/status/2132510402399400357">@lovishotherdays</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, swap its scarf and choose a setting behind it.
+```
+
+</details>
+
 </td>
 </tr>
 </table>
 
-### Personal workflows (2)
+### Personal workflows (3)
 
 <table>
 <tr>
@@ -672,6 +1558,26 @@ A printable front page of my day, styled as a vintage newspaper with a dated mas
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122313569375072527/media/cover-still.webp"><img src="entries/x-2122313569375072527/media/cover.webp" alt="Time zone meeting planner with a globe" width="100%"></picture>
+
+<p><strong>Time zone meeting planner with a globe</strong><br>Compare three cities and slide a one-hour meeting through their local working days.</p>
+
+<p>via <a href="https://x.com/Duygu_tpcu/status/2122313569375072527">@Duygu_tpcu</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Compare three cities on a globe and a UTC timeline. Move a one-hour slot in quarter-hour steps and flag dates with no shared work hour.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2122943582156034441?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122943582156034441/media/footage-sorter-cover-still.webp"><img src="entries/x-2122943582156034441/media/footage-sorter-cover.webp" alt="Sort creator footage with a flying 3D ball" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2122943582156034441?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Sort creator footage with a flying 3D ball</a></strong><br>Aesthetic Remake EP01: a viral camera-roll sorter rebuilt for video footage. Clips fly from a spinning ball of thumbnails into category cards.</p>
@@ -688,6 +1594,9 @@ A local web tool that sorts a folder of video clips by what is in them: thumbnai
 </details>
 
 <p><a href="https://heyatu.com/market/x-2122943582156034441?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Run the tested version in Hey Atu →</a></p>
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>

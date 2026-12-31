@@ -1,0 +1,82 @@
+{
+  "id": "x-2137832156403818792",
+  "title": "Point cloud animation of a riverside park",
+  "summary": "Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.",
+  "brief": "Make a river island out of coloured specks. Sweep them into place in bands, let me turn the view and lift the whole park back into the air.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/simonxxoo/status/2137832156403818792",
+    "author": "simonxxoo",
+    "credit": "via @simonxxoo",
+    "publishedAt": "2026-12-29",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2137831420341157888/vid/avc1/720x720/zuFQ-L-2XWo4NeJE.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "simonxxoo",
+        "sourceUrl": "https://x.com/simonxxoo/status/2137832156403818792",
+        "excerpt": "0:09–0:14 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "simonxxoo",
+        "sourceUrl": "https://x.com/simonxxoo/status/2137832156403818792",
+        "excerpt": "Frame at about 0:13 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Trees and figures rise in flecks of colour from a square patch of water."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Trees and figures rise in flecks of colour from a square patch of water."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "riverbank",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a pointillist park that prints itself in mid-air. Use Georges Seurat’s public-domain A Sunday on La Grande Jatte as inspiration, but invent a new island, people and boats. At first I want to catch the last shower of paint falling into place. On deep midnight blue, show a pale rippling river around a yellow-green bank with blue shadows. Give the trees distinct crowns, the walkers hats and parasols and the dog tiny legs. Make every fleck a point in real 3D so I can drag around the island and scroll in to see the dots.\n\nLet the finished view turn slowly. Lift it back into floating clouds and print it again in strips. Give me a Reprint button and an optional soft rustle made from filtered noise. Start silent; only enable sound when I ask.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a point cloud in Atu",
+    "prompt": "riverbank"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A bright green island with parasols and tall trees floats on a dark blue field.",
+      "caption": "Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:ed928a4c3d9bbdfda1343f4d096d0309b01bad4828d83c04ef84de07c21b9ce2"
+}

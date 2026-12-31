@@ -1,0 +1,80 @@
+{
+  "id": "x-2121982812660379844",
+  "title": "Slicing game: cut five equal pieces",
+  "summary": "Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.",
+  "brief": "Make a game of cutting a roll into fifths without guides. Accept a swipe or timed chop and show the length of each piece beside the score.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/mudassar6969/status/2121982812660379844",
+    "author": "mudassar6969",
+    "credit": "Perfect Slices by @mudassar6969 and team. The post also credits @expo, @swmansion and @wcandillon.",
+    "publishedAt": "2026-11-15",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2121982772877410304/vid/avc1/720x900/5zqOi-LKhX94X_67.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "mudassar6969",
+        "sourceUrl": "https://x.com/mudassar6969/status/2121982812660379844",
+        "excerpt": "0:00.1–0:05.1 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "mudassar6969",
+        "sourceUrl": "https://x.com/mudassar6969/status/2121982812660379844",
+        "excerpt": "Frame at about 0:03.4 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A phone shows a green roll and a knife above a small cutting board."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A phone shows a green roll and a knife above a small cutting board."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "fair-shares",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nDraw a kitchen game with a broad steel cleaver gliding over a sesame salmon roll. Offer a baguette and a berry roll too. Use ink outlines, soft grain, a rounded hardwood board with inlays, gingham, a green handle with a brass star, visible cut faces and crumbs.\n\nAsk me to cut five equal lengths without guidelines. Accept a swipe across the food or a timed tap on Chop. Make the pieces spring apart and settle. Do not count cuts in gaps. Keep the original drawing continuous between slices. Show each length as a percentage. For each of the five lengths, take the absolute difference between its percentage and 20. Subtract the sum of these five differences from 100, then round to the nearest integer with a minimum of zero. Fit the exposed filling to the height of the food at each cut and add a brief verdict. Add retry and food controls.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a slicing game in Atu",
+    "prompt": "fair-shares"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A steel cleaver with a green handle rests over a sesame roll on a wooden board.",
+      "caption": "Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:8cba8dca927a7926449630636d835b79e54661648991577ff0d8614ad519efb5"
+}

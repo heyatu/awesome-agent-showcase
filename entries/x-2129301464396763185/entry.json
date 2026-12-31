@@ -1,0 +1,79 @@
+{
+  "id": "x-2129301464396763185",
+  "title": "Illustrated conference badge maker",
+  "summary": "Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.",
+  "brief": "Hang an illustrated camp badge from a twisting clip. Let me mix four portraits with stickers and colours, then show the pass without its strap.",
+  "purposes": [
+    "images"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Defacedstudio/status/2129301464396763185",
+    "author": "Defacedstudio",
+    "credit": "via @Defacedstudio",
+    "publishedAt": "2026-12-05",
+    "capturedAt": "2026-12-31"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "Defacedstudio",
+        "sourceUrl": "https://x.com/Defacedstudio/status/2129301464396763185",
+        "excerpt": "0:00–0:02.3 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "Defacedstudio",
+        "sourceUrl": "https://x.com/Defacedstudio/status/2129301464396763185",
+        "excerpt": "Frame at about 0:01.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A small illustrated pass hangs from a clip against pale patterned paper."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A small illustrated pass hangs from a clip against pale patterned paper."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "offbeat",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate a playful, illustrated conference pass for an invented design camp called Offbeat. Hang a vertical striped badge from a woven lanyard and shiny metal swivel. Draw four new attendees, each with a different expression or hairstyle, a name and a creative role. Add tiny print grain, an ID barcode, white-edged die-cut stickers and a faint patterned wall. Let me tug the badge and release it into a damped swing with a second, smaller twist at the clip. Show new combinations while idle. Once I interact, let me change the portrait, stickers and colours independently. Save a clean PNG of the pass.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make a conference badge in Atu",
+    "prompt": "offbeat"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A striped Offbeat pass with a portrait, stickers and barcode hangs from a woven strap.",
+      "caption": "Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:3fb46b72d230c0bf61ee2b39c6cb2f23970e12ad57f5ee889586720db7c9311b"
+}

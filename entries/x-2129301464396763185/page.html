@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offbeat · Design Camp</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 40% 40%,#fffaf1,#efe5df);color:#392941;font:15px Arial,sans-serif}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}nav{display:flex;position:fixed;bottom:4vh;left:50%;transform:translateX(-50%);gap:10px}button{font:800 15px 'Arial Rounded MT Bold',Arial,sans-serif;display:flex;gap:10px;align-items:center;justify-content:center;color:inherit;background:#fffdf6;border:2px solid;border-radius:32px;box-shadow:0 4px #392941,0 8px 12px #39294121;height:54px;padding:0 21px;cursor:pointer}button:hover{background:#fff3c7;transform:translateY(-2px)}button:active{transform:translateY(4px);box-shadow:none}svg{width:27px;height:27px;stroke:#392941;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none}#save{background:#392941;color:white;border-color:#392941;box-shadow:0 4px #1f1325}#save svg{stroke:white;width:20px}#save:hover{background:#59436a}aside{position:fixed;top:50%;left:calc(50% + min(39vh,30vw));transform:rotate(8deg);font:bold italic 18px Georgia;color:#866e76;pointer-events:none}aside svg{position:absolute;right:90%;top:52%;width:70px;height:auto;stroke:#866e76}dialog{border:2px solid;border-radius:22px;color:inherit;background:#fff8ec;padding:20px;width:min(460px,94vw)}dialog::backdrop{background:#322236b3}dialog img{display:block;max-width:100%;max-height:62dvh;margin:auto}dialog div{display:flex;align-items:center;gap:10px;line-height:1.45}dialog button{height:44px}
+@media(max-width:760px){aside{left:unset;right:9%;top:12%;font-size:15px;transform:rotate(-8deg)}aside svg{transform:rotate(-45deg);top:160%;right:64%;width:36px}nav{gap:7px;bottom:5vh}button{font-size:11px;gap:3px;padding:0;width:clamp(68px,21vw,105px);height:69px;flex-direction:column;border-radius:19px}#save svg{height:27px}dialog button{min-width:64px}}
+</style>
+<canvas aria-label="Swing your Design Camp badge"></canvas><aside>Pull me<svg viewBox="0 0 72 40"><path d="M70 2Q55 34 5 21l11-5M5 21l6 11"/></svg></aside>
+<nav><button id="face"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="11" fill="#ffb499"/><path d="M9 10v2m8-2v2m-8 3q4 6 8 0"/></svg>Portrait</button><button id="decals"><svg viewBox="0 0 26 26"><path fill="#ffca4e" d="M13 1l4 8 8 1-6 6 2 8-8-4-8 4 2-8-6-6 8-1z"/></svg>Stickers</button><button id="color"><svg viewBox="0 0 26 26"><circle cx="9" cy="16" r="8" fill="#ff90a7"/><circle cx="17" cy="9" r="8" fill="#84d5cb"/></svg>Colours</button><button id="save"><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>Save PNG</button></nav>
+<dialog><img alt="Your finished badge"><div><p id="hint"></p><button id="closeBtn">Close</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d'),dialog=$('dialog'),reduce=matchMedia('(prefers-reduced-motion: reduce)'),ink='#38263e',paper='#fff9e9',yellow='#ffca50',mint='#7cd5c4',pink='#ff8499',blue='#86aaf7';
+const themes=[['#9070de','#ffb745','#ffc6cb'],['#2f9189','#ffd062','#b2ebe0'],['#ea6675','#98dcf5','#ffe0a9'],['#4775d5','#fea7b7','#b5d3ff']];
+const people=[['Mika Lin','Illustrator'],['Otis Ray','Animator'],['Aya June','Designer'],['Leo Moss','Letterer']];
+let auto=0,who=0,skin=0,stick=0,g,primary,accent,back,card,strap,tile,ring,w,h,k,arm,t=0,last=0,angle=.17,speed=-.14,tilt=-.16,spin=0,drag=null,dirty=true;
+function surface(w,h,d=2){const b=document.createElement('canvas');b.width=w*d;b.height=h*d;g=b.getContext('2d');g.scale(d,d);g.lineCap=g.lineJoin='round';return b}
+function draw(p,f,s=ink,l=3){if(f){g.fillStyle=f;g.fill(p)}if(s){g.strokeStyle=s;g.lineWidth=l;g.stroke(p)}return p}
+function path(p,...a){return draw(new Path2D(p),...a)}
+function oval(x,y,a,b,...paint){let p=new Path2D;p.ellipse(x,y,a,b,0,0,Math.PI*2);return draw(p,...paint)}
+function box(x,y,w,h,r,...paint){let p=new Path2D;p.roundRect(x,y,w,h,r);return draw(p,...paint)}
+function at(x,y,r,scale,fn){g.save();g.translate(x,y);g.rotate(r);g.scale(scale,scale);fn();g.restore()}
+function type(txt,x,y,size,col=ink,font='Arial Rounded MT Bold, Arial',weight=900){g.textAlign='center';g.font=`${weight} ${size}px ${font}`;g.fillStyle=col;g.fillText(txt,x,y)}
+function grad(x,y,a,b,colors){let m=g.createLinearGradient(x,y,a,b);colors.forEach((v,i)=>m.addColorStop(i/(colors.length-1),v));return m}
+function flower(color){for(let j=0;j<7;j++)at(0,0,j*6.283/7,1,()=>oval(0,-19,12,15,color,ink,2.6));oval(0,0,16,16,yellow);oval(-5,-2,1.8,3.5,ink,null);oval(5,-2,1.8,3.5,ink,null);path('M-6 4Q0 11 6 4',null,ink,2)}
+function sparkle(x,y,r,f){at(x,y,0,r/20,()=>path('M0 -23Q3 -2 18 0Q2 3 0 23Q-3 2 -18 0Q-2 -3 0 -23Z',f,ink,2.1))}
+function portrait(){
+ const flesh=['#ffc39a','#b86849','#875044','#f7ac75'][who],hair=['#ec5f67','#38253a','#39273d','#874433'][who],dress=[mint,yellow,pink,blue][who];
+ if(who===2)for(let i=0;i<12;i++)oval(101*Math.cos(i*6.28/12),-43+86*Math.sin(i*6.28/12),49,51,hair);
+ if(!who){for(let sign of [-1,1])at(sign*87,-73,sign*.27,1,()=>{oval(0,2,50,49,hair);path('M-32 4Q-34 -25 -4 -32M-21 16Q-19 -8 6 -18',null,'#ff9a89',6);box(-32,23,65,17,8,yellow)})}
+ if(who===3)oval(0,-130,52,31,hair);
+ oval(0,-27,107,110,hair);
+ path('M-116 143Q-104 80 -49 74L-30 69V40H30V69L49 74Q111 81 116 143Z',dress);
+ path('M-38 70Q-33 113 0 127Q34 104 38 70L0 81Z',paper);
+ path('M-34 47V81Q0 105 34 81V47',flesh);
+ path('M-43 71L-66 87L-49 99L-61 108L-28 141M43 71L66 87L49 99L61 108L28 141',null,ink,3);
+ for(let s of [-1,1]){oval(96*s,1,23,27,flesh);oval(101*s,2,10,13,'#b3413e77',null);if(who!==1)oval(108*s,26,6,9,yellow,ink,2.5)}
+ path('M-95 -37Q-91 -111 0 -106Q89 -111 95 -37L96 10Q103 72 0 75Q-103 72 -96 10Z',flesh);
+ if(who===3)path('M-93 -14Q-76 54 -43 34Q0 19 43 34Q76 54 93 -14L94 29Q90 95 0 92Q-90 95 -94 29Z',hair);
+ if(!who)path('M-98 -28Q-110 -129 -2 -132Q101 -132 101 -20L87 -36Q62 -39 50 -73L46 -40Q9 -33 -18 -40L-32 -72L-36 -40Q-75 -34 -98 -28Z',hair);
+ if(who===1){path('M-105 -53Q-120 -153 -16 -154Q88 -161 100 -62Z',mint);path('M-12 -152Q-63 -140 -67 -63',null,ink,3);path('M99 -69Q54 -88 -77 -69Q-166 -58 -115 -36Q-102 -26 -65 -36Q18 -56 99 -49Z',yellow);at(6,-109,0,.59,()=>flower(paper))}
+ if(who===2){for(let j=-2;j<3;j++)oval(j*38,-86+Math.abs(j)*10,34,35,hair,null);at(-78,-78,.2,1.1,()=>flower(mint))}
+ if(who===3)path('M-97 -32Q-63 -47 -32 -94Q1 -40 96 -56Q84 -136 -7 -129Q-92 -121 -97 -32Z',hair);
+ for(let sign of [-1,1]){let x=sign*43;oval(sign*70,24,17,9,who===2?'#ca6a61':'#f37863',null);oval(x,-3,7,13,ink,null);oval(x-2,-8,2.6,3.5,paper,null);at(x,-27,sign*.09,1,()=>path('M-10 1Q0 -6 11 1',null,ink,5));if(who===0||who===3){oval(x,-2,34,31,'#fff8d522',ink,5);path(`M${x-25} -10l10 -12`,null,'#fff9ebac',4)}if(who===0||who===1)for(let i=0;i<3;i++)oval(sign*(26+i*8),19+i%2*5,1.7,1.7,ink,null)}
+ if(who===0||who===3)path('M-9 -6Q0 -10 9 -6',null,ink,5);
+ path('M0 1L-5 12L4 13',null,ink,2.5);path('M-18 32Q0 36 18 32Q13 53 0 51Q-13 52 -18 32Z',ink);oval(1,45,9,4,pink,null);
+ if(!who){path('M-81 -62L-73 -81M-68 -63L-62 -78',null,paper,5);at(84,-71,-.2,.7,()=>flower(yellow))}
+}
+function decal(j){
+ let p=['M0 -45L13 -19L45 -14L23 9L27 41L0 27L-29 41L-24 8L-46 -14L-13 -19Z','M-40 -27Q-19 -44 0 -20Q24 -48 42 -23Q62 3 0 44Q-62 2 -40 -27Z','M-42 6Q-43 -38 0 -38Q43 -38 43 6L43 37L23 27L2 39L-20 26L-42 37Z','M-43 -37L-15 -26Q0 -30 15 -26L43 -37L40 -9Q57 36 0 38Q-57 36 -40 -9Z'][j];
+ path(p,paper,paper,14);path(p,[yellow,pink,mint,'#ff9661'][j],ink,3.5);oval(-10,-3,3,7,ink,null);oval(10,-3,3,7,ink,null);path('M-8 9Q0 17 8 9',null,ink,3);if(j===3)path('M-21 6l-15 -4M-20 12l-14 4M21 6l15 -4M20 12l14 4',null,ink,2.3)
+}
+function build(){
+ [primary,accent,back]=themes[skin];card=surface(514,632,2);g.translate(257,62);
+ const shell=box(-213,0,426,544,39,primary,ink,4);g.save();g.clip(shell);
+ for(let i=-4;i<10;i++)at(i*104-183,0,.44,1,()=>box(-18,-248,36,960,4,accent,null));
+ box(-209,5,418,535,36,null,'#fff9e586',5);box(-206,12,412,528,35,null,'#49224b48',6);
+ box(-191,43,382,480,25,ink);box(-191,38,382,480,25,paper,ink,3.5);
+ box(-68,10,136,16,8,ink,null);box(-62,11,124,6,3,'#100e1f',null);
+ path('M-188 109H188',null,ink,3);type('OFFBEAT',-58,88,44,ink,'Arial Black, Arial');type('DESIGN',113,70,17);type('CAMP 26',113,89,17);
+ let frame=box(-168,129,336,240,15,back,ink,3);g.save();g.clip(frame);
+ for(let j=-9;j<10;j++)at(0,275,j*Math.PI/9,1,()=>path('M0 0L-17 -215H18Z','#fff7e746',null));
+ at(0,258,0,1,portrait);g.restore();draw(frame,null,ink,3);sparkle(129,174,16,paper);sparkle(-131,310,13,yellow);
+ type(people[who][0],0,421,53);box(-79,435,158,33,17,ink,null);type(people[who][1].toUpperCase(),0,458,17,paper);
+ let x=-157;while(x<34){let a=2+Math.abs(Math.round(Math.cos(x*3)*4));box(x,479,a,23,0,ink,null);x+=a+2+(x%3===0?2:0)}type('AC / 0'+(who+1)+'7',101,497,16,ink,'Menlo,monospace');
+ g.fillStyle=grad(-173,0,172,525,['#fff8fd36','#ffffff00','#fff0','#eac6fd17']);g.fillRect(-215,0,430,550);g.restore();
+ for(let i=0;i<3;i++){
+  const [x,y,r,s]=[[-181,133,-.39,.88],[177,359,.24,.97],[-168,452,-.31,.83]][(i+stick)%3];
+  g.save();g.shadowColor='#37193862';g.shadowBlur=6;g.shadowOffsetY=6;
+  if(i<2)at(x,y,r,s,()=>decal((stick+i*2)%4));else at(x,y,r,s,()=>{box(-65,-26,130,52,12,paper,paper,6);g.shadowColor='transparent';box(-64,-25,128,50,11,accent,ink,3);type(['OH YES!','HELLO!','WHY NOT','YIPPEE!'][stick],0,8,22,ink,'Arial Black, Arial')});g.restore()
+ }
+ const data=g.getImageData(0,0,card.width,card.height);let seed=23;for(let i=0;i<data.data.length;i+=4){let v=((seed=seed*16807%2147483647)/2147483647-.5)*16;for(let j=0;j<3;j++)data.data[i+j]+=v}g.putImageData(data,0,0);
+ strap=surface(90,530);g.translate(45,0);box(-34,-10,68,518,13,primary);for(let i=-1;i<9;i++)at(0,i*60,-.41,1,()=>box(-27,0,54,20,6,accent,null));for(let x of [-26,26]){g.setLineDash([5,4]);path(`M${x} 0v493`,null,paper,1.5)}g.setLineDash([]);for(let i=0;i<490;i+=3)box(-32,i,64,1,0,'#220f3326',null);
+ const steel=grad(-38,0,35,0,['#706585','#f5eef6','#b0a7ba','#fff9ea','#8d839e']);box(-36,474,72,33,10,steel);box(-28,482,56,6,3,'#fffafd97',null);at(0,435,-.15,.55,()=>decal((stick+3)%4));
+ ring=surface(112,133);g.translate(56,0);oval(0,45,32,33,null,ink,19);oval(0,45,32,33,null,steel,13);box(-12,67,24,58,10,steel);path('M-5 73V110',null,'#fff8faab',4);
+ tile=surface(218,194,1);for(let j=0;j<2;j++)at(54+109*j,49+96*j,j?-.33:.29,.84,()=>decal(j?3:0));dirty=true
+}
+function resize(){w=c.clientWidth;h=c.clientHeight;if(!w||!h)return;let d=Math.min(2,devicePixelRatio);c.width=w*d;c.height=h*d;ctx.setTransform(d,0,0,d,0,0);k=Math.min((h-(w<760?125:92))/752,w/578);arm=(h-(w<760?119:86))/k-567;dirty=true}
+function paint(){if(!w||!h)return;g=ctx;g.clearRect(0,0,w,h);g.save();g.globalAlpha=.058;for(let x=-72;x<w;x+=218)for(let y=-80;y<h;y+=194)g.drawImage(tile,x,y);g.restore();
+ g.save();g.translate(w/2,0);g.scale(k,k);g.rotate(w<600?angle*.46:angle);g.translate(0,arm);g.shadowColor='#49233d30';g.shadowBlur=23*k;g.shadowOffsetX=9*k;g.shadowOffsetY=21*k;
+ g.save();g.rotate(tilt);g.scale(1-.058*Math.abs(Math.sin(tilt*6)),1);g.drawImage(card,-257,-62,514,632);g.restore();g.shadowBlur=9*k;g.shadowOffsetY=5*k;g.shadowOffsetX=2*k;
+ g.drawImage(ring,-56,-104,112,133);g.shadowColor='transparent';g.drawImage(strap,-45,-596,90,530);g.restore();dirty=false
+}
+function frame(now){let dt=Math.min(.035,(now-last)/1000);last=now;if(!dialog.open&&!document.hidden){if(!reduce.matches||dirty){if(reduce.matches){angle=drag?angle:.026;tilt=-.04}else{t+=dt;auto+=dt;if(auto>4.5){auto=0;who=(who+1)%4;stick=(stick+1)%4;skin=(skin+1)%4;build();speed+=.65}if(!drag){speed+=(-angle*19-speed*1.7+1.03*Math.sin(t*2.34))*dt;angle+=speed*dt}spin+=(-tilt*41-spin*3-angle*13-speed*2.5)*dt;tilt+=spin*dt}paint()}}requestAnimationFrame(frame)}
+document.addEventListener('pointerdown',()=>auto=-Infinity);c.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,start:angle};c.setPointerCapture(e.pointerId);spin+=.9;speed+=.5;dirty=true;$('aside').hidden=true};c.onpointermove=e=>{if(!drag)return;let a=Math.max(-.6,Math.min(.6,drag.start-(e.clientX-drag.x)*(w<600?2:1)/Math.max(200,drag.y)));speed=Math.max(-2,Math.min(2,(a-angle)*33));angle=a;dirty=true};c.onlostpointercapture=()=>{drag=null;dirty=true};
+function change(){auto=-Infinity;speed+=angle>0?-.86:.86;spin=1.5;build()}
+$('#face').onclick=()=>{who=(who+1)%4;change()};$('#decals').onclick=()=>{stick=(stick+1)%4;change()};$('#color').onclick=()=>{skin=(skin+1)%4;change()};
+$('#save').onclick=()=>{const data=card.toDataURL(),embedded=self!==top;$('dialog img').setAttribute('src',data);$('#hint').textContent=embedded?'Downloads are blocked in this preview. Right-click or press and hold the PNG to copy or save it.':'Right-click or press and hold the PNG to copy or save it.';dialog.showModal();if(!embedded){const a=document.createElement('a');a.download='offbeat.png';a.setAttribute('href',data);a.click()}};$('#closeBtn').onclick=()=>dialog.close();
+new ResizeObserver(resize).observe(c);build();resize();requestAnimationFrame(frame)
+</script></html>

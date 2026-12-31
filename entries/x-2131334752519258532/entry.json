@@ -1,0 +1,80 @@
+{
+  "id": "x-2131334752519258532",
+  "title": "Frosted glass folder animation",
+  "summary": "Tilt three translucent folders and tap to fan their miniature prints across the desk.",
+  "brief": "Draw three tinted folders that lean towards the pointer. Soften the colours through each glass lip and spring the prints into a fan on tap.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/himanshubuildss/status/2131334752519258532",
+    "author": "himanshubuildss",
+    "credit": "via @himanshubuildss",
+    "publishedAt": "2026-12-11",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2131334622428753920/vid/avc1/1152x720/jpPiA2toCKmiOTTj.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "himanshubuildss",
+        "sourceUrl": "https://x.com/himanshubuildss/status/2131334752519258532",
+        "excerpt": "0:10.5–0:14.5 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "himanshubuildss",
+        "sourceUrl": "https://x.com/himanshubuildss/status/2131334752519258532",
+        "excerpt": "Frame at about 0:13 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "White notes fan out of a translucent folder between pink and dark folders."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "White notes fan out of a translucent folder between pink and dark folders."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "pocket-atlas",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a little archive of three tactile, frosted folders. Centre them on a warm off-white desk. Make the first rose glass, the second milky clear glass and the last smoked plum. Draw original miniature prints of sunlit ridges, leafy plants and city lights, plus typeset notes. Offset the stacks so that the file names peek out. Bend and soften the actual colours behind each curved glass lip. Add fine grain, a bright rim, soft contact shadows and a reflection that follows the pointer.\n\nMake each folder lean towards the pointer. A tap should spring its contents up like a hand of cards and close the previous folder. Tap again to tuck the stack away. Let me move a print to the front, cycle covers with the plus and seal or release the middle folder with the lock. Give the folders a gentle idle demonstration and stack them vertically on a phone.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Make glass folders in Atu",
+    "prompt": "pocket-atlas"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Three glass pockets hold ridges, green leaves and a night skyline on a pale desk.",
+      "caption": "Tilt three translucent folders and tap to fan their miniature prints across the desk.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:5edf2753c081a1f1cbe37821a122b34ce605d4842708acde047e702ea7801375"
+}

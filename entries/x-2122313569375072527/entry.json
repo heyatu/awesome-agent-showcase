@@ -1,0 +1,80 @@
+{
+  "id": "x-2122313569375072527",
+  "title": "Time zone meeting planner with a globe",
+  "summary": "Compare three cities and slide a one-hour meeting through their local working days.",
+  "brief": "Compare three cities on a globe and a UTC timeline. Move a one-hour slot in quarter-hour steps and flag dates with no shared work hour.",
+  "purposes": [
+    "personal-workflows"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/Duygu_tpcu/status/2122313569375072527",
+    "author": "Duygu_tpcu",
+    "credit": "via @Duygu_tpcu",
+    "publishedAt": "2026-11-16",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2122313065861386241/vid/avc1/1034x720/jR8vSgn7XDSKGiVo.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "Duygu_tpcu",
+        "sourceUrl": "https://x.com/Duygu_tpcu/status/2122313569375072527",
+        "excerpt": "0:06–0:11 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "Duygu_tpcu",
+        "sourceUrl": "https://x.com/Duygu_tpcu/status/2122313569375072527",
+        "excerpt": "Frame at about 0:09 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A tall scheduling panel with a globe stands over a pale landscape."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A tall scheduling panel with a globe stands over a pale landscape."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "common-hour",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a shared-hour finder called Common Hour. Set an ivory two-page planner over a calm landscape of wooded hills and water. Paint it in code with layers of short, broken brushstrokes. Put a draggable, softly shaded globe with stippled land, graticules, illustrated people and connecting arcs on the left. Put three changeable cities, a date stepper, local clocks and aligned pastel workday bars on the right. Drag a one-hour window in 15-minute steps along a UTC day. Update all clocks, day offsets, pins and availability together. Find an hour wholly within 09:00 to 18:00 for everyone or report no overlap. Use IANA time zones, including daylight saving and fractional offsets. Stack the layout on mobile.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build a meeting planner in Atu",
+    "prompt": "common-hour"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "An ivory planner pairs a globe with three clocks and coloured workday bars above a wooded lake.",
+      "caption": "Compare three cities and slide a one-hour meeting through their local working days.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:3a3206c295b04da1e54d4b034b9ab9d6e4115afe32e1fe1e9fffca9308a2081c"
+}

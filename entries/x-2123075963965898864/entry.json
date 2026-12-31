@@ -1,0 +1,82 @@
+{
+  "id": "x-2123075963965898864",
+  "title": "Ink wash sword fighting game",
+  "summary": "Steer a lone fighter through a crowd on a misty summit and time a sweeping sword cut.",
+  "brief": "Stage a sword fight on a misty summit. Let me steer through approaching guards and time a single sweeping attack beneath drifting red leaves.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/coldmountainlab/status/2123075963965898864",
+    "author": "coldmountainlab",
+    "credit": "via @coldmountainlab",
+    "publishedAt": "2026-11-18",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2123074871051816960/vid/avc1/1280x720/2oaMR9nGUuhYsFY4.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "coldmountainlab",
+        "sourceUrl": "https://x.com/coldmountainlab/status/2123075963965898864",
+        "excerpt": "0:04–0:09 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "coldmountainlab",
+        "sourceUrl": "https://x.com/coldmountainlab/status/2123075963965898864",
+        "excerpt": "Frame at about 0:07 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Ranks of dark fighters approach a red figure on a paper-coloured battlefield."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Ranks of dark fighters approach a red figure on a paper-coloured battlefield."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "red-reed",
+      "status": "proposed",
+      "text": "Make one playable 3D ink-wash battle on a misty mountaintop. Follow a lone sword fighter in scarlet as ranks of blue guards close in. Surround the arena with distant rock faces, a weathered gate, flags, stone lanterns and windblown red leaves. Render soft pools of ink on warm paper, jitter the ink edges, and fade far ridges into the haze. Show the hero moving and cutting through the crowd automatically until I take over. Let me drag or use WASD to move, tap or press Space to sweep the sword, and see a brush arc, knockback, falling guards and fading stains. Keep a small health gauge, kill count and restart action. Use original characters and scenery.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build an ink wash battle in Atu",
+    "prompt": "red-reed"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A scarlet swordsman faces blue guards below a mountain gate and autumn trees.",
+      "caption": "Steer a lone fighter through a crowd on a misty summit and time a sweeping sword cut.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:cc2573943ff37980df2324c2abf3b89882395a6a0595713ccf2388f7ed9fbb59"
+}

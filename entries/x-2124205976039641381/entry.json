@@ -1,0 +1,80 @@
+{
+  "id": "x-2124205976039641381",
+  "title": "Pixel art surfing wave",
+  "summary": "Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.",
+  "brief": "Draw a side view of a pixel wave with a hollow curl. Let a drag change its height and let the surfer bend at the knees as the lip breaks.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/nocanwin/status/2124205976039641381",
+    "author": "nocanwin",
+    "credit": "via @nocanwin",
+    "publishedAt": "2026-11-21",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2124205811102785537/vid/avc1/1280x720/hxVghRmWvZt2iDcB.mp4?tag=14"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "nocanwin",
+        "sourceUrl": "https://x.com/nocanwin/status/2124205976039641381",
+        "excerpt": "0:03–0:08 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "nocanwin",
+        "sourceUrl": "https://x.com/nocanwin/status/2124205976039641381",
+        "excerpt": "Frame at about 0:05.2 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A turquoise wave rolls above dark water with a tiny rider under its lip."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A turquoise wave rolls above dark water with a tiny rider under its lip."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "saltglass",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a full-screen pixel-art study of a curling wave, not a game. Fill the lower half with stacked bands of dark blue, jade and sea glass above a diagonal section of ochre beach. Draw a little lighthouse on a basalt cape, gulls and a pale sun in the hazy sky. Give the tiny surfer a coral shirt, bending knees and a cream board. Make the lip grow, roll forward over empty space, then break into irregular spray. Let that foam drift left as the next swell arrives from the right. Do not reverse the motion. Bend rows of pale pixels round the inside of the tube. Tilt the board with each climb and leave a wake. Let me drag sideways to move the wave or up to lift it. A tap should kick up spray. Ease back into the natural swell on release.\n\nUse only original procedural art. Deliver a single silent, self-contained HTML file that runs offline. Do not fetch or store anything. Adapt the composition for desktop and portrait phones. Support mouse and touch, animate while idle, pause when hidden and give me a still view with responsive controls if I prefer reduced motion.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Animate a surfing wave in Atu",
+    "prompt": "saltglass"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A surfer in coral crouches beneath a bright sea-green curl near a lighthouse.",
+      "caption": "Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:aab2935a141dcbe9cf393beca58e47505adbcfb56bd53f33be853568fef4bf8c"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "x-2117307304395636772",
+  "title": "Animated AI agent avatars",
+  "summary": "Pick one of eighteen characters, change its colour and see how it thinks, talks or sleeps.",
+  "brief": "Design eighteen little characters with distinct silhouettes. Give each a speaking mouth, a thinking pose and a sleep state I can preview in different colours.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/dom_scholz/status/2117307304395636772",
+    "author": "dom_scholz",
+    "credit": "via @dom_scholz",
+    "publishedAt": "2026-11-02",
+    "capturedAt": "2026-12-31",
+    "video": "https://video.twimg.com/amplify_video/2117293323899543552/vid/avc1/950x720/kVnNe-uIsUJmv1il.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "dom_scholz",
+        "sourceUrl": "https://x.com/dom_scholz/status/2117307304395636772",
+        "excerpt": "0:02–0:07 of the post video"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "dom_scholz",
+        "sourceUrl": "https://x.com/dom_scholz/status/2117307304395636772",
+        "excerpt": "Frame at about 0:04.1 of the post video"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A green sprout-like face sits beside a grid of small colourful creatures."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A green sprout-like face sits beside a grid of small colourful creatures."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "pip-parade",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake an interactive studio for 18 animated AI agent avatars. Use one inline JSON description for the original silhouettes, names, colours, appendages and expression choices. Put a large golden sprout character in the centre of a charcoal stage, with a small animated cast on both sides. Use simple glowing colours and bold cut-out eyes. Give the cast independent breathing, blinks and state timing. Show thinking dots, speaking bars with a moving mouth, sleeping z marks, and a joyful bounce. Let me pick an avatar, change its colour, choose a state, tap the hero to cycle states or shuffle the cast selection. Keep each avatar’s chosen colour until reload. Put the cast under the controls on phones.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+    }
+  ],
+  "action": {
+    "label": "Build an avatar picker in Atu",
+    "prompt": "pip-parade"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "An enlarged golden creature with two leaves sits between rows of glowing faces.",
+      "caption": "Pick one of eighteen characters, change its colour and see how it thinks, talks or sleeps.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:f3b3f343d7a384391f59fc21f235bc97ac852336b49be72942d57ec015316b2e"
+}

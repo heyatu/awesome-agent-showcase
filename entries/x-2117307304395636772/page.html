@@ -1,0 +1,237 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pip Parade • Agent avatars</title><style>*{margin:0}body{overflow:hidden;background:#111113}canvas{display:block;touch-action:none;width:100vw;height:100vh;cursor:pointer;-webkit-tap-highlight-color:transparent}</style><canvas aria-label="Choose a little agent, an expression and a colour. Tap the large avatar to cycle expressions."></canvas><script type="application/json" id="cast">{
+ "palette": [
+  "#ffa52d",
+  "#ff6941",
+  "#ff4360",
+  "#fa54b3",
+  "#a37aff",
+  "#5289ff",
+  "#39ddd1",
+  "#42db80",
+  "#ffdf53",
+  "#f1eee7"
+ ],
+ "modes": [
+  "Idle",
+  "Think",
+  "Talk",
+  "Sleep",
+  "Joy"
+ ],
+ "agents": [
+  {
+   "name": "Pip",
+   "color": 0,
+   "path": "M-77 31Q-77 -40 -28 -53Q0 -60 28 -53Q77 -40 77 31Q77 54 57 55H-57Q-77 54 -77 31",
+   "y": 0,
+   "feet": 4,
+   "trim": "leaf"
+  },
+  {
+   "name": "Nimbus",
+   "color": 6,
+   "path": "M-57 49C-102 47 -99 -21 -61 -19C-58 -62 -18 -74 8 -45C40 -71 69 -40 65 -11C107 5 87 51 58 49Z",
+   "y": 4,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Mallow",
+   "color": 3,
+   "path": "M-72 39Q-80 0 -68 -33Q-60 -48 -53 -62Q-39 -85 -21 -55Q0 -66 21 -55Q39 -85 53 -62Q60 -48 68 -33Q80 0 72 39Q62 62 0 62T-72 39",
+   "y": -2,
+   "feet": 2,
+   "trim": ""
+  },
+  {
+   "name": "Kite",
+   "color": 8,
+   "path": "M-86 -16Q-115 -67 -71 -51L-44 -40Q0 -61 44 -40L71 -51Q115 -67 86 -16L65 17Q19 58 0 70Q-19 58 -65 17Z",
+   "y": -2,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Drift",
+   "color": 5,
+   "path": "M-19 -65Q5 -98 23 -64Q45 -26 72 19Q99 67 44 66L-48 66Q-99 65 -72 17Z",
+   "y": 14,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Bongo",
+   "color": 2,
+   "path": "M-52 -28Q-81 -66 -41 -59Q-13 -56 0 -45Q13 -56 41 -59Q81 -66 52 -28Q98 9 59 51Q0 78 -59 51Q-98 9 -52 -28",
+   "y": 10,
+   "feet": 0,
+   "trim": "claws"
+  },
+  {
+   "name": "Otto",
+   "color": 4,
+   "path": "M-76 16Q-72 -52 0 -52Q72 -52 76 16Q81 60 0 60Q-81 60 -76 16",
+   "y": 7,
+   "feet": 0,
+   "trim": "orbit"
+  },
+  {
+   "name": "Zip",
+   "color": 7,
+   "path": "M-65 -50Q-20 -58 0 -51L50 -62Q68 -66 62 -46L53 -29L83 -21Q101 -16 82 0L44 28Q29 45 2 58L-35 76Q-62 86 -53 52L-48 33Q-92 32 -74 -2L-65 -20Q-82 -46 -65 -50",
+   "y": -5,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Muse",
+   "color": 1,
+   "path": "M-62 -20Q-43 -58 -24 -22Q1 -57 20 -30C69 -110 83 -59 64 11Q47 62 -14 62Q-103 61 -62 -20",
+   "y": 14,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Pebble",
+   "color": 9,
+   "path": "M-61 49C-95 30 -79 -27 -36 -58C-1 -85 65 -63 74 -9Q91 55 37 61Q-33 72 -61 49",
+   "y": 0,
+   "feet": 0,
+   "trim": "ears"
+  },
+  {
+   "name": "Lulu",
+   "color": 2,
+   "path": "M0 -39C75 -119 132 -4 10 72Q0 79 -10 72C-132 -4 -75 -119 0 -39",
+   "y": -3,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Miso",
+   "color": 5,
+   "path": "M-74 -6C-89 -90 89 -90 74 -6L64 42Q0 70 -64 42Z",
+   "y": 0,
+   "feet": 5,
+   "trim": ""
+  },
+  {
+   "name": "Chirp",
+   "color": 0,
+   "path": "M-65 -38Q-35 -72 41 -51Q80 -44 73 12Q113 45 52 45Q-14 88 -65 39Q-87 19 -65 -38",
+   "y": 2,
+   "feet": 2,
+   "trim": "tuft"
+  },
+  {
+   "name": "Petal",
+   "color": 8,
+   "path": "M-30 -45C-27 -99 27 -99 30 -45C81 -73 102 -12 61 5C101 50 52 83 27 54C6 101 -43 83 -35 48C-78 75 -101 25 -63 3C-109 -39 -58 -75 -30 -45",
+   "y": 0,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Taffy",
+   "color": 1,
+   "path": "M-77 9Q-90 -28 -54 -44Q-19 -62 43 -43Q86 -37 77 14Q73 52 0 53Q-76 59 -77 9",
+   "y": 1,
+   "feet": 0,
+   "trim": "bow"
+  },
+  {
+   "name": "Spritz",
+   "color": 7,
+   "path": "M-69 -37Q-53 -60 -3 -55Q43 -60 67 -37Q87 -5 68 38Q38 62 -38 56Q-76 54 -74 17Z",
+   "y": 1,
+   "feet": 2,
+   "trim": "antenna"
+  },
+  {
+   "name": "Flick",
+   "color": 3,
+   "path": "M-72 33Q-91 -10 -48 -55Q-32 -30 -6 -78Q9 -106 26 -55Q37 -26 58 -39Q117 65 0 66Q-50 66 -72 33",
+   "y": 10,
+   "feet": 0,
+   "trim": ""
+  },
+  {
+   "name": "Dumpling",
+   "color": 6,
+   "path": "M-78 -14Q-15 -72 0 -62Q15 -72 78 -14Q108 39 40 55Q0 62 -40 55Q-108 39 -78 -14",
+   "y": 7,
+   "feet": 2,
+   "trim": ""
+  }
+ ]
+}</script><script>
+'use strict';
+const canvas=document.querySelector('canvas'),c=canvas.getContext('2d',{alpha:false}),motion=matchMedia('(prefers-reduced-motion: reduce)');
+const {PI,sin,cos,min,max,abs,sqrt,floor,round,pow}=Math,T=PI*2,cl=x=>max(0,min(1,x)),mix=(a,b,f)=>a+(b-a)*f,ease=x=>1-(1-cl(x))**3,smooth=x=>cl(x)**2*(3-2*cl(x)),pop=x=>1-cos(10*cl(x))*Math.exp(-6*cl(x)),frac=x=>x-floor(x),rand=i=>frac(sin(i*74.831+41.99)*27483.11);
+let W=0,H=0,mobile=false,t=0,last=0,dpr=1,red=motion.matches,px=-1,py=-1;
+function at(x,y,r=0,s=1,h=s){c.save();c.translate(x,y);c.rotate(r);c.scale(s,h)}function end(){c.restore()}
+function paint(fill,line,b=1){if(fill){c.fillStyle=fill;c.fill()}if(line){c.lineWidth=b;c.strokeStyle=line;c.stroke()}}
+function box(x,y,w,h,r,f,l,b){c.beginPath();c.roundRect(x,y,w,h,r);paint(f,l,b)}
+function oval(x,y,w,h,f,l,b){c.beginPath();c.ellipse(x,y,max(0,w),max(0,h),0,0,T);paint(f,l,b)}
+function dot(x,y,r,f,l,b){oval(x,y,r,r,f,l,b)}
+function path(d,f,l,b=1){let p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(l){c.strokeStyle=l;c.lineWidth=b;c.stroke(p)}}
+function line(x,y,a,b,f,w=1){c.beginPath();c.moveTo(x,y);c.lineTo(a,b);paint(null,f,w)}
+function text(s,x,y,size,f,weight=700,align='center',font='Arial'){c.font=weight+' '+size+'px '+font;c.textAlign=align;c.textBaseline='middle';c.fillStyle=f;c.fillText(s,x,y)}
+function stops(g,colors){colors.forEach((v,i)=>g.addColorStop(i/(colors.length-1),v));return g}
+function grad(x,y,a,b,...colors){return stops(c.createLinearGradient(x,y,a,b),colors)}
+function rad(x,y,r,...colors){return stops(c.createRadialGradient(x,y,0,x,y,r),colors)}
+function star(x,y,n,a,b,f,l,w=1,r=0){c.beginPath();for(let i=0;i<2*n;i++){let z=r-PI/2+i*PI/n,q=i%2?b:a;c.lineTo(x+q*cos(z),y+q*sin(z))}c.closePath();paint(f,l,w)}
+function pointer(e){px=e.clientX*W/innerWidth;py=e.clientY*H/innerHeight}
+function render(){if(!W||!H)return;c.setTransform(canvas.width/W,0,0,canvas.height/H,0,0);c.lineCap=c.lineJoin='round';draw()}
+function resize(){if(!innerWidth||!innerHeight)return;mobile=innerWidth/innerHeight<.9;W=mobile?390:1280;H=innerHeight/innerWidth*W;dpr=min(devicePixelRatio,1.5,1920/innerWidth);canvas.width=round(innerWidth*dpr);canvas.height=round(innerHeight*dpr);render()}
+function loop(now){if(!document.hidden&&W){if(last&&!red)t+=min(.08,(now-last)/1000);if(!red)render();last=now}requestAnimationFrame(loop)}
+addEventListener('resize',resize);document.addEventListener('visibilitychange',()=>last=0);motion.onchange=()=>{red=motion.matches;render()};
+canvas.onpointermove=e=>{pointer(e);move(e);if(red)render()};canvas.onpointerdown=e=>{pointer(e);press(e);render()};canvas.onpointerleave=()=>{px=py=-1;move({});if(red)render()};
+const {palette,modes,agents}=JSON.parse(document.getElementById('cast').textContent),bg='#101012',white='#faf9f7',dim='#aaa9b1';
+let selected=0,mode=0,start=-8,hold=-8,targets=[];
+function move(){}
+function pick(i){selected=i;start=t}
+function express(i){mode=i;hold=t}
+function press(){for(let [x,y,w,h,fn] of targets)if(px>=x&&py>=y&&px<x+w&&py<y+h){fn();return}}
+function over(x,y,w,h){return px>=x&&py>=y&&px<x+w&&py<y+h}
+function agent(i,x,y,s,state,hero=false){let a=agents[i],col=palette[a.color],f=t+i*3.49,v=f*(2.5+rand(i)),breath=sin(v),bob=state===3?sin(t*1.6):breath,speak=state===2,joy=state===4,think=state===1,sleep=state===3;
+ let popIn=hero&&!red?sin((t-max(start,hold))*13)*Math.exp(-max(0,t-max(start,hold))*5):0;
+ let spin=think?-.13:joy?.14*sin(v*2):sleep?.16:.047*sin(v*.8);
+ at(x,y-(sleep?1:joy?abs(17*sin(v*1.7)):5*bob)*s,spin,s*(1+.018*bob+.11*popIn),s*((sleep?.89:1)-.021*bob+.14*popIn+(speak?.049*sin(17*f):0)));
+ for(let j=0;j<a.feet;j++){let u=(j-(a.feet-1)/2)*112/max(1,a.feet-1);at(u,35,sin(v+j)*.19);box(-14,-6,28,42+6*cos(v*2+j),14,col);end()}
+ for(let k of [-1,1]){at(0,0,0,k,1);switch(a.trim){
+ case 'leaf':at(0,-45,.25*sin(v)*k,k<0?.77:.94);path('M-5 -2 Q-3 -51 45 -47Q52 -6 -5 -2',col);end();break;
+ case 'bow':at(0,0,.08*cos(v));path('M54 -2Q122 -83 108 0Q122 75 54 -2',col);end();break;
+ case 'ears':oval(61,-43,21,25+2*bob,col);break;
+ case 'orbit':at(0,0,k*.31);oval(0,0,97,20,null,col,10);end();break;
+ case 'claws':at(57,25,.25*sin(v*2));path('M0 0 Q40 5 37 -43 Q27 -31 20 -48 Q15 -11 0 -17',col);end();break;
+ case 'tuft':at(0,-42,.25*sin(v));oval(7,-13,9,26,col);end();break;
+ case 'antenna':at(37,-42,.31+.14*sin(v));line(0,0,0,-33,col,7);dot(0,-38,11,col);end();break;
+ }end()}
+ path(a.path,col);let blink=red?1:max(.085,cl((abs(frac(f*.298)-.53)-.011)*27));
+ let eyeX=think?7:hero&&px>=0?max(-9,min(9,(px-x)/28)):5*sin(v*.55),eyeY=think?-10:sleep?7:hero&&py>=0?max(-7,min(7,(py-y)/22)):0;
+ at(eyeX,a.y+eyeY);for(let k of [-1,1]){at(19*k,-3);if(sleep)path('M-10 1Q0 9 10 1',null,bg,6);else if(joy)path('M-11 4Q0 -16 11 4',null,bg,7);else{let h=(think&&k<0?9:15)*blink;box(-6.4,-h,12.8,h*2,7,bg)}end()}
+ if(speak)oval(0,16,7,6+4*sin(f*18),bg);end();
+ if(think){for(let j=0;j<3;j++)dot(65+j*16,-79-5*sin(v*3-j),5+sin(v*3-j),col)}if(sleep){for(let j=0;j<2;j++){let q=frac(t*.55+j*.5);at(54+q*23,-41-q*58,.04+.22*q);c.globalAlpha=sin(q*PI);text('z',0,0,24+9*q,col,900);end()}}
+ if(speak)for(let j=0;j<3;j++){let h=8+6*sin(t*18-j*1.5);box(89+j*10,-17-h,5,2*h,3,col)}
+ if(joy)for(let k of [-1,1])star(k*84,-53+8*sin(v+k),4,13+3*sin(v*3),4,col);end()
+}
+function draw(){targets=[];box(0,0,W,H,0,bg);let a=agents[selected],col=palette[a.color],cx=W/2,cy=mobile?H*.306:H*.469;
+ let pad=mobile?21:45,header=mobile?43:49;
+ at(pad+14,header,0,mobile?.88:1);for(let j=0;j<3;j++){let h=[22,34,26][j]+3*sin(j+t*4);box(-15+j*11,-h/2,8,h,6,col)}end();text('Pip Parade',pad+41,header+1,mobile?20:24,white,700,'left');
+ let rx=W-pad-(mobile?101:119);let shuffle=()=>{pick((selected+5+floor(rand(t)*11))%18);express((mode+1)%5)};targets.push([rx-3,header-22,130,46,shuffle]);box(rx,header-20,W-pad-rx,40,25,over(rx,header-20,120,40)?'#36363c':'#1e1e21','#38383b',1);at(rx+22,header,0,.8);path('M-10 -7 C3 -7 -4 7 11 7 M7 3 L11 7L7 11 M-10 7Q-5 7 -3 3 M4 -6L11 -7 L7 -11 M11 -7L7 -3',null,white,2);end();text('Shuffle',rx+(mobile?64:73),header+1,mobile?14:16,white);
+ let size=mobile?min(1.13,H/741):min(1.93,H/393),titleY=cy-size*120;
+ text(a.name,cx,titleY,mobile?22:29,white,700);let ground=cy+size*94;oval(cx,ground,(mode===4?45-11*abs(sin((t+selected*3.49)*(2.5+rand(selected))*1.7)):46+3*sin(t*2.5))*size,4*size,'#050506');agent(selected,cx,cy,size,mode,true);targets.push([cx-size*100,cy-101*size,200*size,200*size,()=>express((mode+1)%5)]);
+ let h=mobile?min(72,H*.088):107,w=mobile?59:102;
+ for(let i=0;i<agents.length;i++){
+ let colN=mobile?i%6:i%3,row=mobile?floor(i/6):floor(i%9/3),x=mobile?cx+(colN-2.5)*w:(i<9?211:W-211)+(colN-1)*w,y=mobile?H*.651+(row+.64)*h:cy+(row-1)*h;
+ let b=mobile?53:91,hot=over(x-b/2,y-b/2,b,b),active=selected===i;box(x-b/2,y-b/2,b,b,b*.265,active?'#222225':hot?'#29292c':'#19191c',active?col:hot?'#4a4a50':'#212124',active?2:1);
+ let state=active?mode:hot?4:red?i%5:floor(t*.31+rand(i)*8)%5;agent(i,x,y,(mobile?.237:.382)*(hot?1.09:1),state);targets.push([x-w*.5,y-h*.5,w,h,()=>pick(i)])}
+ let my=mobile?H*.504:H*.809,bw=mobile?69:93,bh=mobile?44:49;
+ box(cx-2.5*bw-4,my-bh/2-4,5*bw+8,bh+8,bh,'#1b1b1e','#29292e',1);
+ modes.forEach((name,i)=>{let x=cx+bw*(i-2.5);if(i===mode||over(x,my-bh/2,bw,bh))box(x,my-bh/2,bw,bh,bh/2,i===mode?white:'#2e2e32');text(name,x+bw/2,my+1,mobile?14:17,i===mode?bg:dim,600);targets.push([x,my-bh/2,bw,bh,()=>express(i)])});
+ let step=mobile?34:42,y=mobile?H*.589:H*.921;
+ palette.forEach((p,i)=>{let x=cx+(i-4.5)*step;dot(x,y,step*.326,p);if(i===a.color)dot(x,y,step*.415,null,white,1.7);else if(over(x-step*.5,y-20,step,40))dot(x,y,step*.392,null,p,1.5);targets.push([x-step/2,y-21,step,42,()=>{a.color=i;start=t}])});
+}
+resize();requestAnimationFrame(loop);
+</script></html>
