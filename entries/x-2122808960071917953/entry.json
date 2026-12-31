@@ -1,7 +1,7 @@
 {
   "id": "x-2122808960071917953",
-  "title": "Interactive particle sheep",
-  "summary": "Brush a path through curled wool, hold it open and release to watch the fibres spring back.",
+  "title": "Brushable particle fur on a 3D sheep",
+  "summary": "Part a sheep’s curls with a brush, hold the gap open and watch the wool spring back.",
   "brief": "Shape a sheep from coiled strings of light. Let a brush part the wool and push beads up on either side before the curls close over the gap.",
   "purposes": [
     "animation-video"
@@ -71,12 +71,12 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A sheep with dark ears and a pale curly forehead faces the viewer above brush controls.",
-      "caption": "Brush a path through curled wool, hold it open and release to watch the fibres spring back.",
+      "caption": "Part a sheep’s curls with a brush, hold the gap open and watch the wool spring back.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:7bb3c369733b1c9bab74db4fbc3a9814cc94dcbe80f56a937518f7038fb96405"
+  "revision": "sha256:8b67851f283f668289f2db16ac64b494091c6a1f5d5f3871d8203eae866cf2b5"
 }

@@ -1,5 +1,7 @@
-These animated pixel art potions fizz, slosh and catch the light even when the bottles stand still. Try touching a single long-necked flask, then run a finger along its shelf. Look for the thin bright line where the liquid meets the glass and the stream falling into an open vessel.
+Brush across a dark apothecary cabinet of sixty pixel art potions to make glowing brews slosh and bubble. Tap a tall flask or drag across an entire wooden shelf to stir the bottles along your path. On a narrow phone, the sixty bottles fill ten rows of six.
 
-The cabinet holds sixty bottles. A dozen profiles set the width of the glass at each height, so a wave can travel across a round belly without spilling through its sides. A few bright pixels pick out the rim and moving bubbles. On a phone the same collection fills ten shorter shelves. The page responds to your finger rather than a shake of the device.
+## How the glass holds the liquid
 
-For a game inventory, ask Atu to mark poisonous mixtures with a skull stopper or make an empty bottle refill as a spell cools down. See how [animated pixel backgrounds](https://heyatu.com/market/animated-pixel-art-backgrounds) use small repeating movements across a wider scene.
+The page draws twelve bottle shapes. A list of widths tells it where the glass ends on each row of pixels. This keeps the waves inside the curved belly and narrow neck of a flask. A few bright pixels trace the rim and rising bubbles. The bottles respond to a finger or pointer, not to device tilt. You get a live shelf rather than a pack of downloadable sprites.
+
+For a game inventory, ask Atu to mark poisons with skull stoppers or refill a vial as a spell cools down. See how the same style works at landscape scale in three [animated pixel art scenes](https://heyatu.com/market/animated-pixel-art-scenes-in-code).

@@ -1,5 +1,5 @@
-A treasure chest opening animation builds from a single card in a common chest to three rewards in a legendary one. Tap to charge the pearl clasp, then watch the lid swing back. Collect the reward to move on and compare how much warning the next chest gives before it opens.
+Tap anywhere in this interactive treasure chest animation to charge the pearl clasp. Watch the common chest open and toss out one card. Choose Collect to move on to the epic chest with two cards, then the legendary chest with three.
 
-The lid rotates around a hinge at the back of the eight-sided box. Each tier adds more shake, stronger rays and wider rings of light. Cards fly out in sequence so you can read the rewards separately. The pearl and bottle counts last until you reload the page. These are staged reveals, not random draws or purchases.
+The lid swings on a hinge along the back of the eight-sided box. With each tier the chest shakes harder before it opens, rings of light spread farther and more confetti flies out. The cards launch a fraction of a second apart. The rewards follow a fixed sequence rather than a random draw. The pearl and bottle totals reset when you reload the page.
 
-Ask Atu to hold the last card face down until a tap, or give each rarity its own pattern of stars around the clasp. For a single reward rather than a sequence, compare the [badge unlock animation](https://heyatu.com/market/badge-unlock-animation).
+For a slower reveal, ask Atu to keep the last card face down until a tap, or give each clasp a different pattern of stars. Compare this tiered sequence with a single [badge unlock animation](https://heyatu.com/market/badge-unlock-animation).

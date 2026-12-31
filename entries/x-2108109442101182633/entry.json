@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A cream envelope with an orange stamp sits between angled letters in a grey drawer.",
+      "alt": "A pale envelope addressed to Ellis sits between angled letters in a grey drawer.",
       "caption": "Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:2028e782a31ab3b8f00d159142dbe1c09f1f961b69bf17548689d26f0a3efcf5"
+  "revision": "sha256:fb8a5a47155d660d1d09a8b282ff43b333694cecfb7564560d8293dce8322d42"
 }

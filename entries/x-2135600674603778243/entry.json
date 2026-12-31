@@ -1,7 +1,7 @@
 {
   "id": "x-2135600674603778243",
-  "title": "Animated pixel art potions",
-  "summary": "Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.",
+  "title": "Interactive pixel art potion shelf",
+  "summary": "Tap one of sixty potion bottles or sweep across a shelf to stir the glowing liquid.",
   "brief": "Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the glass a cool rim and let my finger stir a row of bottles.",
   "purposes": [
     "animation-video"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "Five wooden shelves hold coloured vials, corked bottles and round flasks.",
-      "caption": "Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.",
+      "caption": "Tap one of sixty potion bottles or sweep across a shelf to stir the glowing liquid.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:4734b492b265166e110f2d9ab8affc154b92c014ff0c1b9157e6442cffc376b7"
+  "revision": "sha256:6fd05f24c7cca6ae779ee4846036fb01e79ce2feff1135c2c1e02ee73db86c39"
 }

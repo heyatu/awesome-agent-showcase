@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Gold Bopzip lettering and a blue pocket CD player sit above a neon grid.",
+      "alt": "Gold BOP ZIP! lettering and a blue CD player sit above a purple grid.",
       "caption": "Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:e779ef3ac9acb045bb67bd9664fef4c2fc5e1154c0759ca822c678aea41765ae"
+  "revision": "sha256:fcf9e2777953defbb2f6b9012d52179ee854799c47e0defd6f5f050a65b5d763"
 }

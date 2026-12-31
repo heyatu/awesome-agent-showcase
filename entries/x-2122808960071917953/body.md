@@ -1,5 +1,7 @@
-Brush this particle sheep to part the curls on its forehead and watch the wool spring back into place. In Brush mode, drag slowly between the ears and hold still. The beads rise along both edges of the parting. Release, switch to Orbit and turn the head to inspect the same patch from the side.
+Brush the particle fur on a 3D sheep’s forehead to part its curls. In Brush mode, drag slowly between the dark ears to see beads of wool rise on either side. Hold still to keep the gap open under your finger. Release it, then switch to Orbit to see the fleece from the side or Full body to see the whole sheep.
 
-The page places small coils on the surface of a sheep and shades the points along each coil. Recent brush strokes push nearby points aside, leaving the rest of the fleece in place. Full body shows how the curls follow the wider form. You can comb the wool but cannot cut it off.
+## What springs back
 
-Ask Atu for a wider comb to part several rows at once or a dark patch of wool around one eye.
+WebGL 2 draws the fleece as coils of shaded points. The brush leaves a short trail, and the drawing code pushes points away from that trail. A spring controls the strength of the stroke rather than each individual fibre. As the stroke fades, the curls settle back into place.
+
+Try a wider comb in Hey Atu or add a dark patch around one eye. To see points assemble a landscape, watch the [point cloud animation of a riverside park](https://heyatu.com/market/point-cloud-animation-of-a-riverside-park).

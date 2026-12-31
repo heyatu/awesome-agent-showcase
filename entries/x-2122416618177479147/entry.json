@@ -1,6 +1,6 @@
 {
   "id": "x-2122416618177479147",
-  "title": "A pixel art farm through four seasons",
+  "title": "Isometric pixel art farm in four seasons",
   "summary": "Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.",
   "brief": "Turn a small farm on a square of earth. Sweep each new season across the barn, trees and stream while the farmer crosses a curved bridge.",
   "purposes": [
@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A stream divides a bright green farm with an orchard, barn, windmill and sheep.",
+      "alt": "A stream divides a farm with fruit trees, a red barn, a windmill and white sheep.",
       "caption": "Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:35ac4b48cf48ee747c1725549a2c0190d76a98123b791f6eaeab4e0d2b7990e4"
+  "revision": "sha256:faaa2fc94bad819c0a409bdf8c539fd1f3c5e060531901921c47688b123f4f61"
 }

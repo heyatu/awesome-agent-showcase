@@ -1,5 +1,7 @@
-These animated pixel art backgrounds give you three fixed views with movement at different depths. Tap to leave a harbour at sunset, drop into a reef canyon and emerge beside a snowy railway. In the harbour, look above the boat for birds and below it for the broken colour of the sail.
+Tap to switch between three animated pixel art scenes drawn in code: a lantern-lit harbour at dusk, a glowing reef canyon and a snowy mountain railway. Watch the sailboat bob in the harbour. Underwater, a small submarine shines a light past pulsing jellyfish. In the snow, follow the train and its reflection across the water.
 
-The page draws on a small grid and enlarges it with sharp edges. The scenery stays in place while smaller parts follow their own rhythms. Underwater, the submarine’s beam sweeps across the jellyfish as its bell contracts and the tentacles curl. You can choose the view, but you cannot steer the vessel or move the camera.
+## How the pixels stay sharp
 
-Ask Atu to turn the reef into a title screen with clear water behind the lettering, or make the train windows light up one by one.
+The browser enlarges a small canvas without smoothing the edges of the pixels. One clock drives the motion, but a propeller turns much faster than a jellyfish drifts. The camera stays in place so you can compare their rhythms. These are live scenes rather than downloadable videos or tiles.
+
+For a game title screen, ask Atu to leave clear water behind the lettering in the reef, or light the train windows one by one. Compare the fixed views with an [isometric pixel art farm](https://heyatu.com/market/isometric-pixel-art-farm-in-four-seasons) or stir the bottles on a [pixel art potion shelf](https://heyatu.com/market/interactive-pixel-art-potion-shelf).

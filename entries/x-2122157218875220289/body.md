@@ -1,5 +1,7 @@
-An interactive particle hero section pairs three headlines with a changing sculpture above a glacial valley. Scroll or drag to move from a crumpled shell to a knot and a helix. Use the numbered controls to revisit a shape, then touch the cloud to break its surface into loose points.
+An interactive particle hero section pairs bold landing-page headlines with a luminous 3D sculpture floating in a vertical beam above a glacial valley. Scroll or drag to change a crumpled shell into a knot and then a helix. The numbered buttons take you straight to each shape. Press the scene to make the whole cloud expand in a brief flash.
 
-The page moves thousands of points between sets of positions. Brighter orange specks gather near the core, while pale ones let the shaft of light show through. A small explorer on the snow gives the changing mass a sense of scale. The three studies belong to a fictional motion studio. The controls stay within the scene rather than opening project pages.
+## How the cloud changes shape
 
-Ask Atu to shape the last cloud into your studio initials or time the headline change to the moment the knot opens.
+The page calculates three positions for each of 95,000 points, one for each shape. WebGL 2 blends those positions as you move between studies. Moving the pointer tilts the cloud. The orange glow near its centre pulses above a tiny explorer who gives the landscape a sense of scale. The headlines belong to a fictional studio and do not open project pages.
+
+For a studio signature, ask Atu to turn the last shape into a monogram or time the headline to the moment the knot opens. Follow the points through two other transformations in the [particle butterfly animation](https://heyatu.com/market/particle-butterfly-animation) and the [point cloud riverside park](https://heyatu.com/market/point-cloud-animation-of-a-riverside-park).

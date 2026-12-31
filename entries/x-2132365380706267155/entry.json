@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A gold fish with a red tail sits between a lighthouse and a jellyfish on ivory paper.",
+      "alt": "An orange fish with a fan tail sits between a lighthouse and a jellyfish on ivory paper.",
       "caption": "Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:5759b03f7c935d52558d44265aa63c274c5d8b9a4a7a8030dfa1e6404e4c95ed"
+  "revision": "sha256:78136fe98f20013156485cad7c48cd7ea409b511b630d562cc7fd4c3a199fea6"
 }

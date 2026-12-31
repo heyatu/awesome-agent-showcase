@@ -2,4 +2,4 @@ A card stack shuffle animation keeps the same twelve business cards in motion as
 
 Each layout gives every card a new position, angle and size. A separate spring nudges each property towards its target. That lets a card finish turning after it has nearly stopped travelling. In the wave layout, narrow shaded strips make the flat prints look as if they turn edge on. The studios are fictional and the cards have no contact actions.
 
-Ask Atu to arrange the cards by ink colour or deal them into two piles for a pair of print collections. For a stack that stays inside its container, try the [frosted glass folders](https://heyatu.com/market/frosted-glass-folder-animation).
+For a print review in Hey Atu, sort the cards by ink colour or deal them into separate piles for two designers. For a stack that stays inside its container, try the [frosted glass folders](https://heyatu.com/market/frosted-glass-folder-animation).

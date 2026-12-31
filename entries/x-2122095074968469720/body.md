@@ -1,5 +1,7 @@
-This short animation gets a hand-painted look from layers of rough colour, pencil edges and paper grain drawn in code. A girl loses the string of a fish kite. Tap to follow a black and white cat across the village roofs, then wait for the two to meet again in the evening light.
+This eighteen-second animation uses code to give a kite rescue the look of a hand-painted picture book. Follow a child’s runaway fish kite across the village roofs. Tap to reach the shot of the black and white cat, then pause or drag backwards to study the leap.
 
-Pause on the leap and drag backwards. The paws reach out before the body lands, and the tail follows a moment later. The page moves separate painted pieces around their joints instead of drawing a new painting for every frame. The three shots run for eighteen seconds and loop without dialogue or music.
+## How the cat jumps
 
-For a different cut of the film, ask Atu to show the kite reflected in a window just before the jump or hold the final hug until the wind drops. To watch the paint go on layer by layer, try the [seaside watercolours](https://heyatu.com/market/watercolour-painting-animation).
+The page draws rough pigment, broken pencil edges and paper grain. Instead of repainting every frame, it turns separate painted parts around their joints. Watch the front paws stretch out as the body tilts. The tail sways independently of the paws. Three silent shots run for six seconds each before the story begins again.
+
+In Hey Atu, add the kite’s reflection to an attic window or hold the final hug until the wind drops. Watch each wash appear in the [watercolour painting animation](https://heyatu.com/market/watercolour-painting-animation) or guide the characters in a [calm storybook game with a hand-painted feel](https://heyatu.com/market/calm-storybook-game-with-a-hand-painted-feel).

@@ -1,5 +1,7 @@
-Watch a pixel art farm change through four seasons without moving to a different viewpoint. Select Winter while looking at the orchard and follow the snow across the branches, roof and bridge. Drag to turn the model, then let go and watch the windmill come round into view.
+Turn an isometric pixel art farm diorama to see blossom, apples, autumn leaves and snow sweep across a miniature orchard. Drag until the barn faces you, then choose Winter. Watch snow appear on the roof and the curved bridge as the season changes.
 
-The farm uses clusters of coloured points to give trees and buildings their blocky outlines. The page checks which points are nearest to you as it turns, hiding the sheep behind the fence when the angle calls for it. A wave of new colours crosses the ground and changes what falls from the sky. You choose the season, not the crops or chores.
+## How the seasons cross the farm
 
-For a closer look at winter, ask Atu to freeze the stream from its banks inwards or put a trail of hoofprints behind the sheep in winter. To see a model separate into floors, open the [hillside city](https://heyatu.com/market/rainy-3d-city-diorama).
+Clusters of coloured points give the buildings, trees and sheep their blocky outlines. As you turn the farm, the page checks the depth of each point and keeps the nearest colour at each pixel. A moving boundary reveals the next season, and falling petals give way to leaves or snow. You can turn the scene and change the season, but you cannot plant crops or tend the sheep.
+
+Ask Atu to freeze the stream inwards from its banks or leave hoofprints behind the sheep in snow. Explore other 3D miniatures: the [interactive rainy 3D city diorama](https://heyatu.com/market/interactive-rainy-3d-city-diorama) and [interactive 3D overgrown ruins](https://heyatu.com/market/interactive-3d-overgrown-ruins-in-webgl).

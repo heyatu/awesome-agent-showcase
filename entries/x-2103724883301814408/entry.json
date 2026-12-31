@@ -1,7 +1,7 @@
 {
   "id": "x-2103724883301814408",
-  "title": "Treasure chest opening animation",
-  "summary": "Open three chests in order and watch the reward cards, rays and confetti build with rarity.",
+  "title": "Interactive treasure chest animation",
+  "summary": "Open three chests and collect one, two or three reward cards as the light show grows.",
   "brief": "Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and count each collected prize.",
   "purposes": [
     "animation-video"
@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "An open gold chest throws light across three enamel reward cards and a Collect button.",
-      "caption": "Open three chests in order and watch the reward cards, rays and confetti build with rarity.",
+      "alt": "An open gold chest lights up cards for pearls, bottles and a sun compass.",
+      "caption": "Open three chests and collect one, two or three reward cards as the light show grows.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:de7dbe1afa31a4fef2f31de7545dd3c5d54aa4722607f61dccb525eb98c2e573"
+  "revision": "sha256:deac1e6c09cf9e1110fad2c8e8c66a4b871168ee37b5bc34a467f940ff768e36"
 }

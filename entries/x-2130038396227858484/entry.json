@@ -64,11 +64,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Two foxes with pointed ears, dark visors and yellow eyes show smooth and blocky edges.",
+      "alt": "A smooth fox head and its pixel twin have orange ears, dark visors and yellow eyes.",
       "caption": "Turn a fox in a visor and compare its smooth face with a live 32 by 32 pixel sprite.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:6c194a4cdf07bc45c845ebb84031460e4feb8afd11c8157aa7bca3b8dc1ff99b"
+  "revision": "sha256:04f63e90187cbfa43e731611a65a15d302d6b51fff5053b8832f9fe80d1a268c"
 }

@@ -70,7 +70,7 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A bright green island with parasols and tall trees floats on a dark blue field.",
+      "alt": "Walkers and parasols stand under tall trees on a small island of coloured dots.",
       "caption": "Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.",
       "still": "media/still.webp"
     }
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:0673b8d728d46c51ca7ca4ad801749554a33e9dd4c54a15f307ba717d0ac2c78"
+  "revision": "sha256:ab49008213090d3c13ba05f1dce783bbf1b820d6c5dc6f165c91674586bace7a"
 }

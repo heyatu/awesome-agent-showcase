@@ -64,11 +64,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A dozen patterned studio cards overlap in a loose fan on pale grey.",
+      "alt": "Bright business cards overlap around a pink Odd Jobs card with a striped-beak toucan.",
       "caption": "Swipe to reshuffle twelve studio cards, switch layouts and tap a design for a closer look.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:a7d71779174d146cbe282e5fb4c0b029ad242cd9a28ce88f0ee9d39d650cdfd4"
+  "revision": "sha256:7f1a35dae7d8cb013e1d5e7f5a257c0ab90beac41ac8d31d2929d049b7885eca"
 }

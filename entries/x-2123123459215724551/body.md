@@ -1,5 +1,7 @@
-Make a portfolio draw itself on scroll with a single blue line that passes through the introduction, three illustrations and a closing flourish. Follow the curve out of Mira Peck’s portrait and into the lighthouse. Scroll back a little to see the pen take the last marks away.
+Line drawing on scroll connects the sections of an illustrator’s portfolio with one cobalt stroke. Follow the line from Mira Peck’s portrait into a lighthouse, a tram map, a garden print and a closing flourish. Scroll back to see the pen take the last marks off the paper.
 
-The page joins a series of curves into one path on a canvas. Your position on the page determines how much of that path the pen has covered. The connecting strokes belong to the same drawing as the commissions, so there is no cut between projects. The illustrator and commissions are fictional. The drawings do not link to client sites.
+## How the pen follows the scroll
 
-For a more personal introduction, ask Atu to trace the outline of your own studio window as the opening portrait, or make the final flourish curl around your contact details.
+The page samples the curves of each illustration and joins them with more points to form a single trail on the canvas. Scrolling sets a target along that trail for each section. The pen eases towards it, so the stroke can finish moving after your finger stops. The illustrator and commissions are fictional. The artwork has no links to client sites.
+
+For your own portfolio, ask Atu to sketch your studio window first or curl the last line around a signature. Compare two other ways to use scrolling: the [star-morph wedding invitation](https://heyatu.com/market/star-morph-wedding-invitation) and the [interactive particle hero section](https://heyatu.com/market/interactive-particle-hero-section).

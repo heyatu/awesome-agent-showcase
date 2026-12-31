@@ -26,7 +26,21 @@ The image at the top of the README plays the quoted covers of nine items. The RE
 
 The rights record of each item names the holder and the source of every stored third-party file.
 
-This project has no third-party code. Its scripts use only Node built-in modules.
+The repository scripts use only Node built-in modules.
+
+### Three.js
+
+The following items include a modified copy of Three.js r170 in `page.html`. Each page retains the MIT licence and the copyright notice:
+
+> Copyright © 2010-2024 three.js authors
+
+- `entries/x-2119097166191096197/`
+- `entries/x-2125888104347410794/`
+- `entries/x-2123075963965898864/`
+- `entries/x-2122475647293665369/`
+- `entries/x-2122157218875220289/`
+
+Our licences do not cover Three.js. The library remains under its own MIT licence. These copies omit network loading and some unused image and URL functions so that the previews work offline.
 
 ## Removal
 

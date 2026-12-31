@@ -120,9 +120,9 @@ Turn my portrait into a travel print with the colour photograph above a close-up
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129301464396763185/media/cover-still.webp"><img src="entries/x-2129301464396763185/media/cover.webp" alt="Illustrated conference badge maker" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129301464396763185/media/cover-still.webp"><img src="entries/x-2129301464396763185/media/cover.webp" alt="Interactive illustrated conference badge" width="100%"></picture>
 
-<p><strong>Illustrated conference badge maker</strong><br>Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.</p>
+<p><strong>Interactive illustrated conference badge</strong><br>Mix portraits, stickers and colours on a swinging pass, then inspect the badge as a PNG.</p>
 
 <p>via <a href="https://x.com/Defacedstudio/status/2129301464396763185">@Defacedstudio</a></p>
 
@@ -260,9 +260,9 @@ A web page for an achievement unlocked: a trophy badge springs onto the screen, 
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103724883301814408/media/cover-still.webp"><img src="entries/x-2103724883301814408/media/cover.webp" alt="Treasure chest opening animation" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103724883301814408/media/cover-still.webp"><img src="entries/x-2103724883301814408/media/cover.webp" alt="Interactive treasure chest animation" width="100%"></picture>
 
-<p><strong>Treasure chest opening animation</strong><br>Open three chests in order and watch the reward cards, rays and confetti build with rarity.</p>
+<p><strong>Interactive treasure chest animation</strong><br>Open three chests and collect one, two or three reward cards as the light show grows.</p>
 
 <p>via <a href="https://x.com/op7418/status/2103724883301814408">@op7418</a></p>
 
@@ -300,9 +300,9 @@ A ten-second product promo that plays in the browser, built from three named cam
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119097166191096197/media/cover-still.webp"><img src="entries/x-2119097166191096197/media/cover.webp" alt="360° camera roll over a neon crossing" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119097166191096197/media/cover-still.webp"><img src="entries/x-2119097166191096197/media/cover.webp" alt="360° camera roll shot over a crossing" width="100%"></picture>
 
-<p><strong>360° camera roll over a neon crossing</strong><br>Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.</p>
+<p><strong>360° camera roll shot over a crossing</strong><br>Scrub through a full camera roll from wet pavement to a view above a neon crossing.</p>
 
 <p>via <a href="https://x.com/simranrambles/status/2119097166191096197">@simranrambles</a></p>
 
@@ -400,9 +400,9 @@ Roast a close-up bean, drop small groups into a folding mailer and cut to coffee
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122416618177479147/media/cover-still.webp"><img src="entries/x-2122416618177479147/media/cover.webp" alt="A pixel art farm through four seasons" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122416618177479147/media/cover-still.webp"><img src="entries/x-2122416618177479147/media/cover.webp" alt="Isometric pixel art farm in four seasons" width="100%"></picture>
 
-<p><strong>A pixel art farm through four seasons</strong><br>Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.</p>
+<p><strong>Isometric pixel art farm in four seasons</strong><br>Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.</p>
 
 <p>via <a href="https://x.com/gamemangaanime/status/2122416618177479147">@gamemangaanime</a></p>
 
@@ -418,9 +418,9 @@ Turn a small farm on a square of earth. Sweep each new season across the barn, t
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122475647293665369/media/cover-still.webp"><img src="entries/x-2122475647293665369/media/cover.webp" alt="Overgrown ruins in 3D" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122475647293665369/media/cover-still.webp"><img src="entries/x-2122475647293665369/media/cover.webp" alt="Interactive 3D overgrown ruins in WebGL" width="100%"></picture>
 
-<p><strong>Overgrown ruins in 3D</strong><br>Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.</p>
+<p><strong>Interactive 3D overgrown ruins in WebGL</strong><br>Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.</p>
 
 <p>via <a href="https://x.com/eddietree/status/2122475647293665369">@eddietree</a></p>
 
@@ -438,9 +438,9 @@ Build a ruined chapel from separate stone blocks. Wind roots over the steps, han
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122808960071917953/media/cover-still.webp"><img src="entries/x-2122808960071917953/media/cover.webp" alt="Interactive particle sheep" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122808960071917953/media/cover-still.webp"><img src="entries/x-2122808960071917953/media/cover.webp" alt="Brushable particle fur on a 3D sheep" width="100%"></picture>
 
-<p><strong>Interactive particle sheep</strong><br>Brush a path through curled wool, hold it open and release to watch the fibres spring back.</p>
+<p><strong>Brushable particle fur on a 3D sheep</strong><br>Part a sheep’s curls with a brush, hold the gap open and watch the wool spring back.</p>
 
 <p>via <a href="https://x.com/klausbrave/status/2122808960071917953">@klausbrave</a></p>
 
@@ -644,7 +644,7 @@ Make a butterfly from points of light. Turn it by dragging and carry the sparks 
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123628651623120901/media/cover-still.webp"><img src="entries/x-2123628651623120901/media/cover.webp" alt="Dada collage animation" width="100%"></picture>
 
-<p><strong>Dada collage animation</strong><br>Tap to cut a flying fish into scraps and watch the same letters land in a new poem.</p>
+<p><strong>Dada collage animation</strong><br>Cut a flying fish into paper scraps and watch nine words settle into a three-line poem.</p>
 
 <p>via <a href="https://x.com/guanmo_ai/status/2123628651623120901">@guanmo_ai</a></p>
 
@@ -660,9 +660,9 @@ Make a flying fish from torn type, gears and one large eye. Cut through it with 
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124205976039641381/media/cover-still.webp"><img src="entries/x-2124205976039641381/media/cover.webp" alt="Pixel art surfing wave" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124205976039641381/media/cover-still.webp"><img src="entries/x-2124205976039641381/media/cover.webp" alt="Interactive pixel art surfing wave" width="100%"></picture>
 
-<p><strong>Pixel art surfing wave</strong><br>Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.</p>
+<p><strong>Interactive pixel art surfing wave</strong><br>Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.</p>
 
 <p>via <a href="https://x.com/nocanwin/status/2124205976039641381">@nocanwin</a></p>
 
@@ -720,9 +720,9 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128659387103445054/media/cover-still.webp"><img src="entries/x-2128659387103445054/media/cover.webp" alt="Animated pixel art backgrounds" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128659387103445054/media/cover-still.webp"><img src="entries/x-2128659387103445054/media/cover.webp" alt="Animated pixel art scenes in code" width="100%"></picture>
 
-<p><strong>Animated pixel art backgrounds</strong><br>Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.</p>
+<p><strong>Animated pixel art scenes in code</strong><br>Tap between a sunset harbour, a glowing reef and a snowy railway, all drawn in code.</p>
 
 <p>via <a href="https://x.com/xikhar/status/2128659387103445054">@xikhar</a></p>
 
@@ -832,9 +832,9 @@ Make a silent shopping-channel spot for a pocket CD player with bevelled type, f
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135600674603778243/media/cover-still.webp"><img src="entries/x-2135600674603778243/media/cover.webp" alt="Animated pixel art potions" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135600674603778243/media/cover-still.webp"><img src="entries/x-2135600674603778243/media/cover.webp" alt="Interactive pixel art potion shelf" width="100%"></picture>
 
-<p><strong>Animated pixel art potions</strong><br>Brush across a shelf to shake the bottles and send bubbles up through sixty glowing brews.</p>
+<p><strong>Interactive pixel art potion shelf</strong><br>Tap one of sixty potion bottles or sweep across a shelf to stir the glowing liquid.</p>
 
 <p>via <a href="https://x.com/peko1487584/status/2135600674603778243">@peko1487584</a></p>
 
@@ -1055,9 +1055,9 @@ Design eighteen little characters with distinct silhouettes. Give each a speakin
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2121982812660379844/media/cover-still.webp"><img src="entries/x-2121982812660379844/media/cover.webp" alt="Slicing game: cut five equal pieces" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2121982812660379844/media/cover-still.webp"><img src="entries/x-2121982812660379844/media/cover.webp" alt="Equal-pieces slicing game" width="100%"></picture>
 
-<p><strong>Slicing game: cut five equal pieces</strong><br>Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.</p>
+<p><strong>Equal-pieces slicing game</strong><br>Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.</p>
 
 <p>via <a href="https://x.com/mudassar6969/status/2121982812660379844">@mudassar6969</a></p>
 
@@ -1351,9 +1351,9 @@ Guide a flock of swallows with local steering rules. Let a tap push nearby birds
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124714808779972850/media/cover-still.webp"><img src="entries/x-2124714808779972850/media/cover.webp" alt="Animated UI icons with playback controls" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124714808779972850/media/cover-still.webp"><img src="entries/x-2124714808779972850/media/cover.webp" alt="Animated UI icons: motion timing grid" width="100%"></picture>
 
-<p><strong>Animated UI icons with playback controls</strong><br>Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.</p>
+<p><strong>Animated UI icons: motion timing grid</strong><br>Replay any of 24 animated icons or slow the grid to see how each one settles.</p>
 
 <p>via <a href="https://x.com/guanmo_ai/status/2124714808779972850">@guanmo_ai</a></p>
 
@@ -1369,9 +1369,9 @@ Build a grid of 24 monochrome icons with individual replay and shared speed cont
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2125888104347410794/media/cover-still.webp"><img src="entries/x-2125888104347410794/media/cover.webp" alt="Rainy 3D city diorama" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2125888104347410794/media/cover-still.webp"><img src="entries/x-2125888104347410794/media/cover.webp" alt="Interactive rainy 3D city diorama" width="100%"></picture>
 
-<p><strong>Rainy 3D city diorama</strong><br>Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.</p>
+<p><strong>Interactive rainy 3D city diorama</strong><br>Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.</p>
 
 <p>via <a href="https://x.com/FiniYang/status/2125888104347410794">@FiniYang</a></p>
 
@@ -1441,9 +1441,9 @@ Animate twelve illustrated business cards between a stack, wave, index, ring and
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130301247358116017/media/cover-still.webp"><img src="entries/x-2130301247358116017/media/cover.webp" alt="Jigsaw puzzle gallery wall animation" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130301247358116017/media/cover-still.webp"><img src="entries/x-2130301247358116017/media/cover.webp" alt="Jigsaw puzzle completion animation" width="100%"></picture>
 
-<p><strong>Jigsaw puzzle gallery wall animation</strong><br>Fit the last piece, hang the picture and move a spotlight across five framed puzzles.</p>
+<p><strong>Jigsaw puzzle completion animation</strong><br>Watch the last piece slide home, then move five framed puzzles and aim the spotlight.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1513,9 +1513,9 @@ Make an open field journal with three illustrated spreads. Bend the turning shee
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132510402399400357/media/cover-still.webp"><img src="entries/x-2132510402399400357/media/cover.webp" alt="3D cat avatar maker" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132510402399400357/media/cover-still.webp"><img src="entries/x-2132510402399400357/media/cover.webp" alt="Interactive 3D cat character" width="100%"></picture>
 
-<p><strong>3D cat avatar maker</strong><br>Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.</p>
+<p><strong>Interactive 3D cat character</strong><br>Spin a fuzzy 3D cat, swap its coat and scarf, and tap to make it bounce in four settings.</p>
 
 <p>via <a href="https://x.com/lovishotherdays/status/2132510402399400357">@lovishotherdays</a></p>
 
@@ -1558,9 +1558,9 @@ A printable front page of my day, styled as a vintage newspaper with a dated mas
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122313569375072527/media/cover-still.webp"><img src="entries/x-2122313569375072527/media/cover.webp" alt="Time zone meeting planner with a globe" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122313569375072527/media/cover-still.webp"><img src="entries/x-2122313569375072527/media/cover.webp" alt="Interactive globe time zone planner" width="100%"></picture>
 
-<p><strong>Time zone meeting planner with a globe</strong><br>Compare three cities and slide a one-hour meeting through their local working days.</p>
+<p><strong>Interactive globe time zone planner</strong><br>Spin a globe, compare three cities and slide a one-hour meeting across local workdays.</p>
 
 <p>via <a href="https://x.com/Duygu_tpcu/status/2122313569375072527">@Duygu_tpcu</a></p>
 

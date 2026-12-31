@@ -1,7 +1,7 @@
 {
   "id": "x-2128659387103445054",
-  "title": "Animated pixel art backgrounds",
-  "summary": "Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.",
+  "title": "Animated pixel art scenes in code",
+  "summary": "Tap between a sunset harbour, a glowing reef and a snowy railway, all drawn in code.",
   "brief": "Make three living pixel backdrops. Send a sail through the harbour, shine a submarine light on a jellyfish and run a train through snow.",
   "purposes": [
     "animation-video"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A sailboat crosses a sunset harbour between terracotta buildings and hanging lanterns.",
-      "caption": "Tap between a sunset harbour, a glowing reef and a snowy railway to find the moving details.",
+      "caption": "Tap between a sunset harbour, a glowing reef and a snowy railway, all drawn in code.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:a96a894d11c4e8da5911cd7bdf4e50d2f6aa34255cb356847c44612eab6b4f24"
+  "revision": "sha256:4cca60af609cf149dc48951b4715333456dddc40ed40775d8c8bf4f7d32b26a3"
 }

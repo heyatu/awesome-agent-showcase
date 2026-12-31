@@ -1,6 +1,6 @@
 {
   "id": "x-2122475647293665369",
-  "title": "Overgrown ruins in 3D",
+  "title": "Interactive 3D overgrown ruins in WebGL",
   "summary": "Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.",
   "brief": "Build a ruined chapel from separate stone blocks. Wind roots over the steps, hang vines from the arches and let me orbit a traveller in the water.",
   "purposes": [
@@ -70,7 +70,7 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Light falls through a turquoise rose window onto steps descending into green water.",
+      "alt": "A turquoise rose window glows above worn steps framed by stone arches and vines.",
       "caption": "Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.",
       "still": "media/still.webp"
     }
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:f04a33d680eb0ef42c39d4123b0b7f911791c5442a0114051a497458d8f1e161"
+  "revision": "sha256:d486550c03b61c6550ba61ff60fc06a9a2d25e13c2f2b87bc3562c5a75afe909"
 }

@@ -1,7 +1,7 @@
 {
   "id": "x-2123628651623120901",
   "title": "Dada collage animation",
-  "summary": "Tap to cut a flying fish into scraps and watch the same letters land in a new poem.",
+  "summary": "Cut a flying fish into paper scraps and watch nine words settle into a three-line poem.",
   "brief": "Make a flying fish from torn type, gears and one large eye. Cut through it with scissors and toss the scraps into a short poem.",
   "purposes": [
     "animation-video"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A halftone eye forms the head of a flying fish beside mismatched letters on red paper.",
-      "caption": "Tap to cut a flying fish into scraps and watch the same letters land in a new poem.",
+      "caption": "Cut a flying fish into paper scraps and watch nine words settle into a three-line poem.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:077e76ba921bbc915ab19b92bdad47d79983a417ef6218c9d8f9809e9ca48c48"
+  "revision": "sha256:9403a4554dc2b8c45c27b7e9c44390043638488db7fe596ab415facdda9d87f8"
 }

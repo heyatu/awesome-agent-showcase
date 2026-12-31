@@ -1,5 +1,5 @@
-This jigsaw gallery wall gives a finished puzzle a place to land after its last piece slides into position. Watch the cable car picture shrink into its frame. Tap another frame and the room dims around it. The little duck on the pouffe reacts when the light comes to rest.
+This jigsaw puzzle completion animation starts as the last piece slides into place. Watch the cable car scene shrink into its frame and the teal duck bob on its pouffe as the spotlight settles. Tap a different picture to move the light, drag any of the five frames to rearrange the wall, or press Hang again to replay the finish.
 
-Drag the pictures to find an arrangement you like. The page draws puzzle seams over five illustrations, then moves the completed picture from a close view to its spot on the wall. A moving pool of light picks out one frame at a time. Hang again repeats the finish. There is no tray of loose pieces to solve.
+The page draws interlocking seams over five illustrations. It keeps a copy of the cable car picture with a gap for the final piece, then moves the finished picture from a close view to the wall. A circle of light follows the selected frame. There are no loose pieces to solve.
 
-For a family puzzle collection, ask Atu to add a brass plate with the completion date, or make the duck point towards the next empty hook.
+Ask Atu to engrave completion dates on brass plaques beneath each frame or make the duck point towards an empty hook. Compare the timing of two other rewards: the [interactive treasure chest animation](https://heyatu.com/market/interactive-treasure-chest-animation) and [badge unlock animation](https://heyatu.com/market/badge-unlock-animation).

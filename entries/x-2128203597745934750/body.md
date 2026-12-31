@@ -1,5 +1,7 @@
-A dither wave transition swaps the contents of a status card as a crest of coloured dots moves across it. Tap the night train ticket to reveal a boarding stub. Try the mix card next, then watch how the narrower listening room sends its wave sideways instead of upwards.
+A dither wave transition swaps the contents of a status card behind a moving crest of coloured dots. Tap the night train ticket to reveal a boarding stub, then try the audio mix card. Both waves rise from below. The narrower listening room sends its wave from right to left.
 
-The page checks each pixel against a repeating grid of thresholds. Near the crest, only some dots pass that check. The red, green and blue layers cross at slightly different times, leaving a fringe of colour around the new text. Tap again to reverse the state. No seat gets booked, no file leaves the page and no call starts.
+## Ordered dithering in code
 
-Ask Atu to make the wave radiate from the exact spot you touched or change the dot spacing to match the ticket clock. Compare the sweep with the smaller movements in the [animated icon grid](https://heyatu.com/market/animated-ui-icons-with-playback-controls).
+Ordered dithering uses a repeating grid of thresholds to decide where to draw dots. Here the grid is four cells wide and four high. As the wave passes, its strength determines which dots appear. A moving edge reveals the new card underneath. Shifting the red and blue layers sideways leaves a fringe of colour. Tap again to reverse the change. The cards do not book seats, export audio or start calls.
+
+To change the effect, ask Atu to start the wave where you tap or match the dot spacing to the ticket clock. To study one control at a time, try the [animated UI icon timing grid](https://heyatu.com/market/animated-ui-icons-motion-timing-grid).

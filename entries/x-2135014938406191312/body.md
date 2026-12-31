@@ -1,5 +1,7 @@
-Make a Y2K commercial with a spinning rainbow CD, gold lettering and star-shaped cuts between four short shots. Tap the player to try another case colour. Watch the level meters jump, the track count climb to 99 and the price take over the screen.
+This Y2K commercial animation borrows the look of a turn-of-the-millennium shopping channel, with a spinning rainbow CD, bevelled gold type and star-shaped wipes. Tap to change the case colour of a fictional Bopzip pocket CD player. Four short shots take you from the player to a pair of speakers, a counter that climbs to 99 tracks and the final price of $19.99.
 
-The trick to the deep lettering is a stack of slightly offset copies of the same letters. Red sides sit behind the gold face, and narrow white glints travel across it. The page draws the disc, speakers and receding grid in code and changes shots every 1.9 seconds. Despite those bouncing meters, the spot is silent. Bopzip is an invented player.
+## Stacked type and timed cuts
 
-Ask Atu to swap in a transparent pager with a blinking message, or hold the price for two beats so there is time to read a phone number.
+The page stacks slightly offset copies of the letters to build up deep red sides behind a gold face. White glints catch the edges. The disc, speakers and receding neon grid are drawings in code. The shot changes every 1.9 seconds. Despite the bouncing level meters, the sequence runs silently.
+
+Try a translucent pager in place of the player, or ask Atu to hold the final price card for two extra beats. Compare the star wipes with the steady rhythm of the [coffee motion graphics advert](https://heyatu.com/market/coffee-motion-graphics-advert) or the fast cuts of a [kinetic motion reel in code](https://heyatu.com/market/kinetic-motion-reel-in-code).

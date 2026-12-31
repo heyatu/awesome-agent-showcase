@@ -1,6 +1,6 @@
 {
   "id": "x-2121982812660379844",
-  "title": "Slicing game: cut five equal pieces",
+  "title": "Equal-pieces slicing game",
   "summary": "Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.",
   "brief": "Make a game of cutting a roll into fifths without guides. Accept a swipe or timed chop and show the length of each piece beside the score.",
   "purposes": [
@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A steel cleaver with a green handle rests over a sesame roll on a wooden board.",
+      "alt": "A steel cleaver with a green handle stands beside a partly sliced roll on a wooden board.",
       "caption": "Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:edfa4cd2f3835cc07a65dd171bab3e61f364a24e365b19f6172236d45904a77b"
+  "revision": "sha256:50f6062a50d3dfda2653c3b4feaddefe00ab35bf3de9599fb35c735f53d39fbc"
 }

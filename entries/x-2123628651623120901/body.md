@@ -1,5 +1,7 @@
-A Dada collage animation turns a flying fish into a cut-up poem without bringing in a second set of paper scraps. Tap to send the scissors through its middle. Follow one of the mismatched letters from the red poster through the tumble onto mustard paper, then tap again to read the line on black.
+This Dada collage animation cuts a flying fish into scraps of printed paper and rearranges them into a poem. Tap the red poster to send scissors through the fish. Follow its halftone eye as the pieces scatter across a mustard background. Tap again and nine word slips form three lines on black.
 
-The page keeps a destination for each scrap in all three arrangements. Pieces twist at different speeds and grow larger in flight. Their shadows move farther away and soften, making the paper look as if it has lifted off the desk. The scatter looks accidental but repeats on each visit.
+## Paper depth and shadows
 
-Ask Atu to build the fish from the letters of a seaside postcard, or let the gear wheels keep turning after the poem lands.
+The page gives each scrap a position and angle in each of the three layouts. Some pieces lift off later than others. As they turn, they grow larger and their shadows soften and fall farther away. That small shift makes the paper look as if it has left the desk. The scatter follows a set pattern rather than a fresh shuffle.
+
+Try a cut-up in Hey Atu with lettering from a vintage postcard, or keep the gears turning after the poem lands. For a different use of paper, [turn a photo into a halftone collage](https://heyatu.com/market/turn-a-photo-into-a-halftone-collage) or explore layered [paper cut animation](https://heyatu.com/market/paper-cut-animation-of-the-odyssey).

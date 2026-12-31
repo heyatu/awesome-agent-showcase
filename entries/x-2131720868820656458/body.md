@@ -1,5 +1,7 @@
-This ice cream landing page changes the whole shop window when you choose a different ice bar. Use the arrows or pick a miniature bar. The filling, shell, fruit and two halves of the headline change together. Take a bite, then press the same control to put the missing scallop back.
+Switch flavours on this ice cream landing page to change the 3D ice bar, coating, fruit and headline together. Try Berry Blitz with its raspberry shell, then Kiwi Kick in white chocolate. Take a bite to cut a scallop from the bar, press Make it whole to put it back, and add bars to the sample box to see the total.
 
-The page calculates the surface of the bar from shapes in code, including the uneven break through the middle. Separate layers carry the fruit, shards and droplets. They move together to suggest a splash without calculating the flow of juice. Add bars to the box to compare totals. The box lasts only for this visit and has no checkout.
+## A split and a bite
 
-For a tasting event, ask Atu to reveal a second filling under the bite, or turn the box into a tasting flight with one slot for each flavour.
+The bar already has a jagged break through its middle. WebGL 2 draws that break separately from the row of tooth marks you add with a tap. Fruit, shards and droplets move on separate layers to suggest a splash. The box keeps count until you reload the page. There is no checkout.
+
+For a tasting page, ask Atu to reveal a second filling under the bite or offer a box with one of each flavour. Compare the way two other products respond to touch: poke the [jelly watermelon](https://heyatu.com/market/jelly-watermelon-you-can-poke) or turn a [3D packaging label mockup](https://heyatu.com/market/3d-packaging-mockup-wrap-a-photo-label).

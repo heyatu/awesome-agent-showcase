@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A violet arch rises through a train ticket beside an amber wave on an audio card.",
+      "alt": "A dotted violet band crosses a train ticket beside an amber wave on a sound mix card.",
       "caption": "Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:090fb3b317f064a034affcce3fd3c9650251ce86828c8120d1bc909422856e0d"
+  "revision": "sha256:8fb72df69a6afdf3e01e703d908b1f2ef93e67b9dc78732dfc097b94617ee726"
 }

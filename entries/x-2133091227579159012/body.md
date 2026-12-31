@@ -1,5 +1,5 @@
-This photo sharing animation turns a downward drag into a pour of eight small prints between illustrated phones. Pull slowly to see the first picture reach the lip. The others tip out in clusters, spin and land with enough force to jolt the receiving phone.
+Drag one illustrated phone downwards and eight tiny square prints slide towards the lip, tip out in clusters and tumble onto a second screen below. Pull slowly to see the first print reach the edge. As the others land, the receiving phone jolts and the pile shifts.
 
-Each print has its own position and speed. The page moves it along the tilted screen, then lets it fall and bounce against the pile. Use the friend count to try two recipients and watch which picture goes where. The demo alternates the prints. It does not recognise faces, use the phone’s motion sensor or transfer files.
+Each print follows a timed curve. It speeds up on the way down, bounces as it lands and nudges the pile. Tap the friend count to switch to two recipients. The pictures now land on alternate screens. The page can demonstrate the pour on its own, but it never reads a tilt sensor, recognises faces or transfers files.
 
-For a clearer demonstration of sharing, ask Atu to give the two friends different coloured cuffs so you can follow the split, or keep the final print balanced on the edge until you give the phone another tug.
+In Hey Atu, give each receiving phone a different case colour or leave the final print balanced on the edge until a second tug. To move a stack of prints on one screen, see the [card stack shuffle animation](https://heyatu.com/market/card-stack-shuffle-animation).

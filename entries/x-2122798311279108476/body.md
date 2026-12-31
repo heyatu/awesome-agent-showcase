@@ -1,5 +1,7 @@
-Compare a flat fill with a moving 2D water effect by dragging a divider across the same pixel art pond. Stop the handle beside a duck. On one side the bird sits on plain teal. On the other, a small wake trails behind it and rain opens rings on the surface.
+Drag the divider across a forest pond to compare flat teal water with moving 2D pixel art water effects. Stop beside a duck and watch it swim across the line. Its wake appears only on the detailed side, along with rings of rain and pale foam near the bank.
 
-The page measures how far each patch of water lies from the bank. That distance sets the depth colour and keeps a pale strip of foam close to the winding shore. Moving patterns suggest sunlight under the surface rather than tracing real rays through water. The ducks and trees stay aligned while you compare the two treatments.
+## Shoreline distance and caustics
 
-To study just one feature at a time, ask Atu to give the stream a stronger current than the pond, or add a third setting that isolates just the shoreline foam. For water seen in profile, lift the crest of a [breaking wave](https://heyatu.com/market/pixel-art-surfing-wave).
+When the page draws the map, it estimates how far each patch of water lies from the bank. That sets the shading and keeps the foam near the edge. Overlapping waves of light imitate caustics, the bright patterns sunlight casts through water. The divider changes the water without moving the cottage or interrupting a duck’s swim.
+
+In Hey Atu, try a faster current in the stream or add a switch to show the foam on its own. Compare this top-down pond with a side-on [interactive pixel art surfing wave](https://heyatu.com/market/interactive-pixel-art-surfing-wave), or scatter birds over another lake in the [boids flocking simulation](https://heyatu.com/market/boids-flocking-simulation-at-sunset).

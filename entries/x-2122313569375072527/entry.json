@@ -1,7 +1,7 @@
 {
   "id": "x-2122313569375072527",
-  "title": "Time zone meeting planner with a globe",
-  "summary": "Compare three cities and slide a one-hour meeting through their local working days.",
+  "title": "Interactive globe time zone planner",
+  "summary": "Spin a globe, compare three cities and slide a one-hour meeting across local workdays.",
   "brief": "Compare three cities on a globe and a UTC timeline. Move a one-hour slot in quarter-hour steps and flag dates with no shared work hour.",
   "purposes": [
     "personal-workflows"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "An ivory planner pairs a globe with three clocks and coloured workday bars above a wooded lake.",
-      "caption": "Compare three cities and slide a one-hour meeting through their local working days.",
+      "caption": "Spin a globe, compare three cities and slide a one-hour meeting across local workdays.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:b9a5b551fd521b473c401871086e11466c41e826652551aa482e53842d0772da"
+  "revision": "sha256:3faf3d450045dd838202b8ad96814b43a1a3b24c545bc6cfbd2dd9ab83a5c415"
 }

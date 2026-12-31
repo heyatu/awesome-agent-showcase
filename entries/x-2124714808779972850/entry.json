@@ -1,7 +1,7 @@
 {
   "id": "x-2124714808779972850",
-  "title": "Animated UI icons with playback controls",
-  "summary": "Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.",
+  "title": "Animated UI icons: motion timing grid",
+  "summary": "Replay any of 24 animated icons or slow the grid to see how each one settles.",
   "brief": "Build a grid of 24 monochrome icons with individual replay and shared speed controls. Offset the loops so each movement is easy to follow.",
   "purposes": [
     "coding"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A dark six-column grid shows a dial, shutter, padlock and other white line symbols.",
-      "caption": "Replay any of 24 moving icons, slow the whole grid down or pause to compare poses.",
+      "caption": "Replay any of 24 animated icons or slow the grid to see how each one settles.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:17ff8d0c06dd1b5fa93e174387a4603b47679e15ae8e4338d3386c374bf7778e"
+  "revision": "sha256:a5d8dccc7e2293b8d15c8fc26c29e615c72d073fc43b089f77df0869dadc4ed9"
 }

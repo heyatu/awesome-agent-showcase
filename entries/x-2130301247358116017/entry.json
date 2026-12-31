@@ -1,7 +1,7 @@
 {
   "id": "x-2130301247358116017",
-  "title": "Jigsaw puzzle gallery wall animation",
-  "summary": "Fit the last piece, hang the picture and move a spotlight across five framed puzzles.",
+  "title": "Jigsaw puzzle completion animation",
+  "summary": "Watch the last piece slide home, then move five framed puzzles and aim the spotlight.",
   "brief": "Animate a final jigsaw piece sliding home. Fly the puzzle to a gallery wall and let me move the frames or aim a spotlight at each one.",
   "purposes": [
     "coding"
@@ -64,11 +64,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A teal duck looks up at a brightly lit jigsaw while nearby frames fall into shadow.",
-      "caption": "Fit the last piece, hang the picture and move a spotlight across five framed puzzles.",
+      "alt": "A spotlight picks out a cable car puzzle above a teal duck on a purple pouffe.",
+      "caption": "Watch the last piece slide home, then move five framed puzzles and aim the spotlight.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:1651225d53cfd9de9411f7e105f2bb9790d1dc1e7d093ddcaad229d467a24dbc"
+  "revision": "sha256:debe4d62b807a9ad69b7503be0ba8b7c4eca12cf324623ae9ae975534dd970be"
 }

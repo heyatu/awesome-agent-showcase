@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A child in a yellow cap holds a red fish kite above a windswept meadow.",
+      "alt": "A child in a yellow cap flies a red and white fish kite above a meadow.",
       "caption": "Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:a57d27dfe42c2959ed5aa4a5aef33ca56114bc5f3ddc84cb700f904fb861f34e"
+  "revision": "sha256:4830402d6234d7b06b2d1cdfe16683140b1fc468fe13c1dcf91074553deafea5"
 }

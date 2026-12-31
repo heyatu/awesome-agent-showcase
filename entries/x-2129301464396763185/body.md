@@ -1,5 +1,7 @@
-This illustrated conference badge maker lets you try different portraits, sticker sets and colours on a pass for a fictional design camp. Change just the portrait and notice which details stay put. Tug the badge sideways and let go. The strap swings in a wide arc while the clip gives a smaller twist.
+Tug this illustrated conference badge sideways and release it to see the pass swing from its woven lanyard. Use Portrait, Stickers and Colours to try four options for each part of the design. All four attendees belong to a fictional design camp.
 
-The page draws the print separately from the hanging strap. Each swing loses a little energy until the pass hangs straight again. Save PNG leaves out the strap and wall. The Market preview blocks downloads, so it shows a large transparent picture to copy or save instead. The barcode is decoration, not an admission credential.
+## What goes into the PNG
 
-Ask Atu to replace the camp roles with workshop names or put a different coloured sticker on each day’s pass.
+The page draws the pass separately from the strap. The strap swings in a broad arc while the pass twists at the clip. Save PNG leaves out the strap and the wall. The Market preview blocks direct downloads, so it shows a large transparent image you can copy or save instead. There are no editable names or bulk imports, and the barcode is decorative.
+
+For your own version, ask Atu for editable name fields or colour-coded workshop stickers. Drag a different kind of pass through a [retro boarding pass scanner](https://heyatu.com/market/retro-boarding-pass-scanner) or try the same PNG preview with the [pixel stretch effect](https://heyatu.com/market/pixel-stretch-effect-for-photos).

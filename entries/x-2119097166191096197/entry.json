@@ -1,7 +1,7 @@
 {
   "id": "x-2119097166191096197",
-  "title": "360° camera roll over a neon crossing",
-  "summary": "Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.",
+  "title": "360° camera roll shot over a crossing",
+  "summary": "Scrub through a full camera roll from wet pavement to a view above a neon crossing.",
   "brief": "Take a camera from a rainy crossroads to an overhead view in one full roll. Let me drag back through the crowd on the same path.",
   "purposes": [
     "animation-video"
@@ -70,13 +70,13 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Neon billboards and a crowd reflect in a wet intersection at street level.",
-      "caption": "Scrub from wet pavement to a bird’s-eye view as the camera rolls above a crowd.",
+      "alt": "A crowd crosses rain-slick stripes beneath pink and blue billboards at night.",
+      "caption": "Scrub through a full camera roll from wet pavement to a view above a neon crossing.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:717f2a5c067b6728a658b6b6f0bafd6679838fc954a38b3f4e40aed70765d738"
+  "revision": "sha256:3882831ec75af2bccff1af21515c94497c48646b8b6a7818038690d8cc482061"
 }

@@ -1,7 +1,7 @@
 {
   "id": "x-2132510402399400357",
-  "title": "3D cat avatar maker",
-  "summary": "Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.",
+  "title": "Interactive 3D cat character",
+  "summary": "Spin a fuzzy 3D cat, swap its coat and scarf, and tap to make it bounce in four settings.",
   "brief": "Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, swap its scarf and choose a setting behind it.",
   "purposes": [
     "coding"
@@ -71,12 +71,12 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A round ginger kitten with a red scarf and gold bell sits in a sunlit grove.",
-      "caption": "Spin a fuzzy cat, change its coat and scarf, then tap to make it bounce in a new setting.",
+      "caption": "Spin a fuzzy 3D cat, swap its coat and scarf, and tap to make it bounce in four settings.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:c83388d6796f4229194fabdda53652c5064f1b333e309861df181af632c04124"
+  "revision": "sha256:49a101c21456875cb0b54a44359f7fe8f7ca363daa81be431b11f6b19e0b9c48"
 }

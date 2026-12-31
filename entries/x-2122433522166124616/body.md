@@ -1,5 +1,7 @@
-Rubber hose UI animations turn six working controls into performers on an old theatre bill. Switch the alarm clock on and watch its limbs react. Drag the aeroplane up and down to set its altitude, or change the metronome speed and watch the beat change with it.
+Rubber hose UI animations give six controls the flexible arms and legs of a 1930s cartoon. Tap the alarm clock on the speckled playbill to see its arms jump. Drag the aeroplane up or down to set its altitude, change the metronome’s tempo or press the camera for a comic snapshot.
 
-The characters bend before they move, squash as they land and keep swinging after the control reaches its new setting. Uneven lines and speckled paper give the separate drawings the look of one printed sheet. The clock rings in gestures and comic lettering only. The camera produces an illustrated snapshot without using your device camera.
+## Squash, stretch and follow-through
 
-For a clearer signal from across the room, ask Atu to make the popcorn tub lean farther as the count rises or let the ink pot’s selected colour spread into the title of the playbill.
+Watch how the characters compress, stretch and keep swaying after a tap. The drawing briefly holds the old pose before showing the new setting. A few printed letters do the work of a soundtrack: the alarm says BRR! or SHH! and the camera says SNAP! The snapshot is an illustration. The page never uses your camera.
+
+In Hey Atu, try making the popcorn tub lean farther as the count rises or letting the ink pot recolour the heading. For more expressive controls, try [animated AI agent avatars](https://heyatu.com/market/animated-ai-agent-avatars) or a [volume bar with a resident](https://heyatu.com/market/volume-bar-with-a-resident).

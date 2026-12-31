@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A cream-roofed truck hangs above a turquoise ford below a rock arch.",
+      "alt": "A cream-roofed truck hangs above a turquoise river with a sandstone arch behind it.",
       "caption": "Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:d96fd99eef9bee8faac0c8612743c4848e45c8d3ad2e2bef522bd96245cb7410"
+  "revision": "sha256:1b23f5c14d9cf76b159d5e4578f32a7c4b6f5dd53dcd91f3b3d2caa7c463623b"
 }

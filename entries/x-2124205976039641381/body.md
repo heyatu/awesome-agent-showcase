@@ -1,5 +1,5 @@
-Shape a pixel art surfing wave by dragging its crest across the screen or lifting it above the surfer. Look for the pocket of air that opens under the lip. Release the wave and watch the foam drift away as the next swell builds near the cape.
+Drag up to lift the crest of this pixel art surfing wave, then move sideways to shift the curl above the tiny surfer. Look for the hollow pocket of air under the lip as the sea-green water breaks into foam. Let go and the wave gradually returns to its own rhythm.
 
-The page draws the water in bands, from deep blue at the foot of the wave to pale green along the ridge. It changes the curve of the breaking water with the swell and your pointer. Bright flecks break loose at the top. You control the water, not the board. There are no tricks to unlock or points to earn.
+Bands of colour run from deep blue at the foot of the wave to bright turquoise along the lip. The page combines a repeating swell with the position of your finger to draw a fresh curve. Loose pixels fly off as spray. You shape the water rather than steering the surfer’s board.
 
-Ask Atu for a longer hollow section to keep the rider in view, or turn the sun into a low red disc behind the lighthouse. Compare this side view with the [pond seen from above](https://heyatu.com/market/2d-water-effects-for-a-pixel-art-pond).
+A longer barrel would keep the rider in view. Ask Atu for that change or a low red sun behind the headland. Compare this side view with the overhead [2D water effects on a pixel pond](https://heyatu.com/market/2d-water-effects-for-a-pixel-art-pond).

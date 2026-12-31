@@ -1,5 +1,7 @@
-Build a 3D cat avatar by choosing a coat, switching scarves and placing the cat against one of four illustrated backgrounds. Start with Honey and drag right round to the tail. A tap makes Miso bounce, while a smaller movement draws the cat’s gaze towards the pointer.
+Miso is an interactive 3D cat character you can turn, dress and place in four illustrated settings. Start with the Honey coat, drag right round to the striped tail and tap to trigger a springy bounce. Move the pointer without dragging and watch Miso follow it with a glance.
 
-The page builds the head, paws and body from rounded surfaces. A fine layer of shaded points softens their edges into fur. The blurred trees behind the cat come from a separate drawing, so changing the scenery leaves the coat and scarf alone. You get six coat choices for one seated character, not a way to model a pet from a photograph.
+## How the fur catches light
 
-Ask Atu to put a white sock on just one paw, or make the bell swing a moment after Miso lands. Compare the fur with the hard edges of a [fox rendered as a sprite](https://heyatu.com/market/live-3d-to-pixel-art-preview).
+WebGL 2 draws rounded shapes for the head, body and paws. A fine layer of shaded points follows those shapes and softens their edges into fur. The sunlit grove and other blurred backdrops sit on a separate layer, so swapping scenery leaves the coat untouched. You can choose from six coats for one seated cat. You cannot turn a photo into a model or export an avatar file.
+
+Ask Atu for one white sock on Miso’s front paw or a bell that swings a moment after each bounce. For a sharper outline, try the [live 3D to pixel art preview](https://heyatu.com/market/live-3d-to-pixel-art-preview).

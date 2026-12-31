@@ -1,5 +1,7 @@
-Drive a pixel art truck over a ramp and into a shallow ford by holding the right pedal, then reverse with the left. Try approaching the crates at two speeds. Watch the wheels touch down first and the cream roof bounce a moment later.
+Hold the right pedal to launch a pixel truck off a canyon ramp and splash into a turquoise ford. Knock loose crates into the air, then hold the left pedal to reverse up the wet bank. Try hitting the ramp at two speeds to watch the tyres land before the cab bounces on its springs.
 
-The page projects the truck’s panels and tyres onto a small drawing grid. The body rides on its own springs, so it can tilt while the wheels follow the road. Cliffs and palms slide past at different speeds as the camera swings from behind the truck towards the front. You control speed and direction along a fixed track. Release the pedal and the truck cruises on its own.
+## Why the cab keeps bouncing
 
-Ask Atu to leave muddy tyre marks after the ford or add a second ramp with a gentler landing.
+The page draws the truck’s panels and wheels on a small pixel grid. A spring moves the body up and down separately from the tyres. A second spring eases the tilt as the road changes slope. The cliffs slide past behind the palms as the camera swings towards the bonnet. The track loops without a finish line or score. Release the pedals and the truck resumes cruising after a short pause.
+
+Customise the canyon in Hey Atu with muddy tyre tracks past the ford or a second gentler jump. To steer off a fixed track, try the [sprite stacking sailing game](https://heyatu.com/market/sprite-stacking-sailing-game), or practise timing in the [ink wash sword fighting game](https://heyatu.com/market/ink-wash-sword-fighting-game).

@@ -1,5 +1,7 @@
-Compare 24 animated UI icons on one screen and replay a single motion without restarting its neighbours. Tap the lock and watch the shackle pop free. Then slow the grid and compare that quick release with the sweep of the dial or the folding blades of the shutter.
+Study 24 animated UI icons side by side in a dark grid. Tap one to replay it without resetting its neighbours. Watch the shackle on the Lock tile swing open. Set the grid to half speed or pause to compare the sweep of the dial with the closing shutter.
 
-Each tile draws its symbol with lines and filled shapes. Its timing controls how long the drawing holds a pose, how far a moving part overshoots and when it settles. The loops start at different points, so the grid avoids a single repeated pulse. A phone shows four columns instead of six. The icons demonstrate movement rather than operating the device.
+## Why the icons move out of step
 
-For a study of timing, ask Atu to give the lock a heavier landing or synchronise all the tiles for a side-by-side timing review. To see motion carry a change of status, try the [dither wave cards](https://heyatu.com/market/dither-wave-transition-for-status-cards).
+Each tile draws a monochrome symbol with lines and fills. Timing curves control how long a pose lasts, how far a part overshoots its mark and how it settles. The icons start at different points in their loops. The grid has six columns on a wide screen and four on a phone. It shows the motion in a browser rather than supplying icon files.
+
+Change the timing in Hey Atu to give the padlock a heavier landing, or sync every tile to compare durations at once. See how timing affects a [dither wave card transition](https://heyatu.com/market/dither-wave-transition-for-status-cards) or a [day and night toggle switch](https://heyatu.com/market/day-and-night-toggle-switch-animation).

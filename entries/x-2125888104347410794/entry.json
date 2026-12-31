@@ -1,6 +1,6 @@
 {
   "id": "x-2125888104347410794",
-  "title": "Rainy 3D city diorama",
+  "title": "Interactive rainy 3D city diorama",
   "summary": "Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.",
   "brief": "Model a hillside street with two railways, lanterns and wet reflections. Let me orbit the blocks, change the weather and separate the levels.",
   "purposes": [
@@ -70,7 +70,7 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Rain falls over a stepped model of tiled roofs, glowing shops and an elevated railway.",
+      "alt": "A green train crosses a rainy hillside model above tiled roofs and glowing shops.",
       "caption": "Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.",
       "still": "media/still.webp"
     }
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:9a280753c85337d28fa0c2417587f39288d8ef78c8eab91f7e14ed744d8fa6a9"
+  "revision": "sha256:dc1c7c6c098d33f95a00b18e97845725ad65e93d42c9d30fabefb31de9a11696"
 }

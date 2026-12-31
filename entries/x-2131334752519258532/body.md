@@ -1,5 +1,7 @@
-A frosted glass folder animation makes the contents of a file stack visible through a cloudy front pocket. Move across the desk to catch the bright edge of the glass. Tap the middle folder and follow the green of the leaves as the prints rise above the rim.
+A frosted glass folder animation shows a stack of prints through a translucent pocket, then fans them out when you tap. Move your pointer across the pale desk to catch a moving highlight along the glass rim, then tap the middle pocket to watch miniature leaf prints rise above the lip.
 
-The colour under the lip comes from the actual stack. The page makes a smaller copy of the drawing, then samples it at several offsets and scales. The result softens and bends the edges of whatever sits behind the glass. The folders contain illustrated samples. The lock only hides the illustrated contents of the middle pocket. It cannot protect real files.
+## How the frosted glass works
 
-Ask Atu to tint each pocket with the dominant colour of its top print, or label the fan with dates so it reads like a travel archive. To spread all the prints out at once, try the [card shuffle layouts](https://heyatu.com/market/card-stack-shuffle-animation).
+The colour glowing through each pocket comes from the actual illustrations tucked inside. The page shrinks a copy of the stack, then draws it several times in slightly different positions. The overlapping copies soften the edges of the prints and make them look bent behind the glass. The lock hides the contents of the middle folder. It does not protect files on your computer.
+
+To customise the desk in Hey Atu, tint each rim to match its top card or stamp dates on the fanned prints. Compare this translucent folder stack with [frosted wallet card animations](https://heyatu.com/market/frosted-wallet-card-animations) or see loose prints move in a [card stack shuffle animation](https://heyatu.com/market/card-stack-shuffle-animation).

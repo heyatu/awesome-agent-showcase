@@ -64,7 +64,7 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "An angular brown cocoa bottle with a cream cap floats against a blue gradient.",
+      "alt": "A faceted brown bottle of Malt Moon cocoa oat milk floats against a blue gradient.",
       "caption": "Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.",
       "still": "media/still.webp"
     }
@@ -72,5 +72,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:af128f42b25b9e9f9361bad73cd0f9953fd43f00a9e02955c73b03cbd587c41c"
+  "revision": "sha256:c51e40ee3459b0ee0313ca78ac9a00b9bd6a866bf1788a6832dd18f392898cac"
 }

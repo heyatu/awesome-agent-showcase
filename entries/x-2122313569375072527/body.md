@@ -1,5 +1,7 @@
-Find a shared meeting hour across three time zones by choosing cities and sliding the one-hour window along the UTC day. Watch the local clocks and dates as the marker crosses midnight. Find an hour checks whether the whole meeting fits between 09:00 and 18:00 for all three people.
+This interactive globe time zone planner checks whether three cities share a full working hour. Choose from twelve locations, turn the globe and compare the coloured bars beside the clocks. Slide a one-hour window along the UTC timeline in quarter-hour steps, or press Find an hour to look for a shared slot.
 
-The planner uses the browser’s time zone data for the chosen date, including daylight saving changes and half-hour offsets. Turn the globe to see where the cities sit, then compare the coloured bars to check the overlap. You can choose from twelve cities. The planner treats every date as a workday and sends no invitations.
+## What counts as a shared hour
 
-For a team with flexible hours, ask Atu to give each person a different finishing time or flag a slot that spills into a local weekend before you suggest it.
+The planner checks four consecutive 15-minute slots against a 09:00 to 18:00 workday in each city. If no hour suits everyone, Find an hour picks a slot that fits as many people as possible. The browser supplies local times for the chosen date, including daylight saving and half-hour offsets. The planner treats every date as a workday. It does not read calendars or send invitations.
+
+In Hey Atu, add a city, set individual working hours or flag weekends. For a printable view of your meetings and the day’s headline, try [My Morning Paper](https://heyatu.com/market/my-morning-paper).

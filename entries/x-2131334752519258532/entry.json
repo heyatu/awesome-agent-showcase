@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "Three glass pockets hold ridges, green leaves and a night skyline on a pale desk.",
+      "alt": "A fan of green leaf prints rises from the middle of three translucent folders.",
       "caption": "Tilt three translucent folders and tap to fan their miniature prints across the desk.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:0d9cc7e126463ca230fe7390e284e9f2725551c150be5405570d2eba498a5d48"
+  "revision": "sha256:15d91f278c85af0453225e98efa97a820d4baea56c86866d8c6fd36d478c295e"
 }

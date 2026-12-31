@@ -1,7 +1,7 @@
 {
   "id": "x-2129301464396763185",
-  "title": "Illustrated conference badge maker",
-  "summary": "Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.",
+  "title": "Interactive illustrated conference badge",
+  "summary": "Mix portraits, stickers and colours on a swinging pass, then inspect the badge as a PNG.",
   "brief": "Hang an illustrated camp badge from a twisting clip. Let me mix four portraits with stickers and colours, then show the pass without its strap.",
   "purposes": [
     "images"
@@ -69,11 +69,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A striped Offbeat pass with a portrait, stickers and barcode hangs from a woven strap.",
-      "caption": "Mix portraits, stickers and colours on a swinging pass, then view the badge as a PNG.",
+      "alt": "A striped Offbeat badge with a pink-haired portrait, stickers and barcode hangs from a clip.",
+      "caption": "Mix portraits, stickers and colours on a swinging pass, then inspect the badge as a PNG.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:c3f096e29f51c3bb5c254ff32885c0e2f15dede5bc86cba7e347c0c1ecdd12df"
+  "revision": "sha256:8e0a411027c78978e7ddd3f3b0b5d8d7e268e04916e02a2756aee2610cd30c8f"
 }

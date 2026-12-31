@@ -70,11 +70,11 @@
     {
       "path": "page.html",
       "kind": "page",
-      "alt": "A cobalt stroke runs from Mira Peck’s name into a drawing of a curly-haired face.",
+      "alt": "A blue line runs beneath Mira Peck’s name into a drawing of a curly-haired face.",
       "caption": "Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:5bad8aa0aec3d9823fe7e03e4740543634451cc5d257df1791b61d16fd3e90bb"
+  "revision": "sha256:7753f99921c0c2b148edf0f639ec6b02b92b1c9f56e81c43ab1ceb1b8d11b8ee"
 }
