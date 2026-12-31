@@ -1,7 +1,7 @@
 {
   "id": "x-2122163779471569261",
   "title": "Coffee motion graphics advert",
-  "summary": "Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.",
+  "summary": "Scrub through an eight-second coffee advert or tap above the ruler to skip to the next beat.",
   "brief": "Roast a close-up bean, drop small groups into a folding mailer and cut to coffee pouring into a cup. Give the silent spot a draggable beat ruler.",
   "purposes": [
     "animation-video"
@@ -71,10 +71,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A glazed cup sits under a filter beside the words Slow Pour on a green backdrop.",
-      "caption": "Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.",
+      "caption": "Scrub through an eight-second coffee advert or tap above the ruler to skip to the next beat.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:be766301dd4fc806353f3f69e25aeff83f51752d2b0ff5ac58ca9e15ab5fe17c"
+  "revision": "sha256:0c49c1de4f0b4f3407264c23dfc60567e081ea9ca01ba518dd4aea5d2e53aac9"
 }

@@ -1,4 +1,4 @@
-Steer a scarlet swordsman through closing ranks of guards in this ink wash fighting game. Wait for several guards to come within reach before you strike. Drag to move and tap Cut, or use WASD and the space bar. Leave the controls idle for a few seconds and the fighter takes over.
+Steer a scarlet swordsman through closing ranks of guards in this ink wash fighting game. Wait for several guards to come within reach before you strike. Touch the ground to strike, then drag to steer. Tap Cut for another swing after a short pause. On a keyboard, move with WASD and strike with the space bar. Leave the controls idle for a few seconds and the fighter takes over.
 
 ## Ink and mist on the summit
 

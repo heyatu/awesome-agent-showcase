@@ -1,7 +1,7 @@
 {
   "id": "x-2129857500765671640",
   "title": "Pixel menu transition with a cartoon face",
-  "summary": "Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.",
+  "summary": "Tap the rabbit’s face to cycle expressions, or open MENU and choose Grin, Dizzy or Howl.",
   "brief": "Open an expression menu in a flurry of square blocks. Shift a cartoon rabbit aside and let its ears and nose follow the pointer at different speeds.",
   "purposes": [
     "coding"
@@ -38,11 +38,11 @@
   "media": [
     {
       "path": "media/cover.webp",
-      "alt": "A black panel of expression names pushes a waving cartoon rabbit to the right."
+      "alt": "A black panel lists Grin, Dizzy and Howl to the left of a long-eared cartoon rabbit."
     },
     {
       "path": "media/cover-still.webp",
-      "alt": "A black panel of expression names pushes a waving cartoon rabbit to the right."
+      "alt": "A black panel lists Grin, Dizzy and Howl to the left of a long-eared cartoon rabbit."
     }
   ],
   "prompts": [
@@ -65,10 +65,10 @@
       "path": "page.html",
       "kind": "page",
       "alt": "A long-eared rabbit faces Grin, Dizzy and Howl on a lilac and black menu.",
-      "caption": "Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.",
+      "caption": "Tap the rabbit’s face to cycle expressions, or open MENU and choose Grin, Dizzy or Howl.",
       "still": "media/still.webp"
     }
   ],
   "requirements": [],
-  "revision": "sha256:28580db077469e1dfebbfa0af6899706ead2d4a3460265c62f8bc79bcacab0a6"
+  "revision": "sha256:892254d7bf1ca2b0affae478005a9a68285a76b5b3a4d7eb74585773a70ac1ff"
 }

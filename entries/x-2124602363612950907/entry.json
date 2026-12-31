@@ -2,7 +2,7 @@
   "id": "x-2124602363612950907",
   "title": "Boids flocking simulation at sunset",
   "summary": "Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.",
-  "brief": "Guide a flock of swallows with local steering rules. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.",
+  "brief": "Guide three groups of swallows along moving paths and let each bird steer with its neighbours. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.",
   "purposes": [
     "coding"
   ],
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:90a7e674f188829fa35240a02882a21e81f00c2983cd51bbea669aa78a98e3a4"
+  "revision": "sha256:306274843191bf86de9026286d6bdd862932a51b97685f30724da449763b1a47"
 }

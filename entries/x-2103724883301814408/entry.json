@@ -2,7 +2,7 @@
   "id": "x-2103724883301814408",
   "title": "Interactive treasure chest animation",
   "summary": "Open three chests and collect one, two or three reward cards as the light show grows.",
-  "brief": "Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and count each collected prize.",
+  "brief": "Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and keep a tally of pearls and bottles.",
   "purposes": [
     "animation-video"
   ],
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:deac1e6c09cf9e1110fad2c8e8c66a4b871168ee37b5bc34a467f940ff768e36"
+  "revision": "sha256:112f29f2907b1f7732beadb7a7da70fef4aea8446b80a4be1ea719faddfd2d96"
 }

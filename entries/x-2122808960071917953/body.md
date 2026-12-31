@@ -1,4 +1,4 @@
-Brush the particle fur on a 3D sheep’s forehead to part its curls. In Brush mode, drag slowly between the dark ears to see beads of wool rise on either side. Hold still to keep the gap open under your finger. Release it, then switch to Orbit to see the fleece from the side or Full body to see the whole sheep.
+Brush the particle fur on a 3D sheep’s forehead to part its curls. In Brush mode, drag slowly between the dark ears to see beads of wool rise on either side. Hold still to keep the gap open under your finger. Lift your finger, choose Orbit and drag sideways to see the fleece in profile. Choose Full body to see the whole sheep.
 
 ## What springs back
 

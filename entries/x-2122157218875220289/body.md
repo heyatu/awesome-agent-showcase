@@ -1,4 +1,4 @@
-An interactive particle hero section pairs bold landing-page headlines with a luminous 3D sculpture floating in a vertical beam above a glacial valley. Scroll or drag to change a crumpled shell into a knot and then a helix. The numbered buttons take you straight to each shape. Press the scene to make the whole cloud expand in a brief flash.
+An interactive particle hero section pairs bold landing-page headlines with a luminous 3D sculpture floating in a vertical beam above a glacial valley. Scroll or drag to change a crumpled shell into a knot and then a helix. The numbered buttons take you straight to each shape. Press the scene to make the whole cloud expand in a brief flash. A tap without a drag also advances to the next shape.
 
 ## How the cloud changes shape
 

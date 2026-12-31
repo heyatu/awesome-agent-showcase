@@ -270,7 +270,7 @@ A web page for an achievement unlocked: a trophy badge springs onto the screen, 
 <summary>Brief</summary>
 
 ```text
-Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and count each collected prize.
+Build three hinged treasure chests with increasingly strong opening effects. Charge the clasp, toss out one to three cards and keep a tally of pearls and bottles.
 ```
 
 </details>
@@ -382,7 +382,7 @@ Animate a wordless rescue in three painted shots. Follow a kite string from a ch
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122163779471569261/media/cover-still.webp"><img src="entries/x-2122163779471569261/media/cover.webp" alt="Coffee motion graphics advert" width="100%"></picture>
 
-<p><strong>Coffee motion graphics advert</strong><br>Scrub through eight seconds of roasting, packing and pouring, one half-second beat at a time.</p>
+<p><strong>Coffee motion graphics advert</strong><br>Scrub through an eight-second coffee advert or tap above the ruler to skip to the next beat.</p>
 
 <p>via <a href="https://x.com/Toarukanshiin/status/2122163779471569261">@Toarukanshiin</a></p>
 
@@ -1341,7 +1341,7 @@ Make a dark phone wallet in the browser whose graphite card freezes under needle
 <summary>Brief</summary>
 
 ```text
-Guide a flock of swallows with local steering rules. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.
+Guide three groups of swallows along moving paths and let each bird steer with its neighbours. Let a tap push nearby birds apart over a pixel lake and show how they rejoin.
 ```
 
 </details>
@@ -1409,7 +1409,7 @@ Use expanding arches of coloured dots to change a ticket and an export panel. Sw
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129857500765671640/media/cover-still.webp"><img src="entries/x-2129857500765671640/media/cover.webp" alt="Pixel menu transition with a cartoon face" width="100%"></picture>
 
-<p><strong>Pixel menu transition with a cartoon face</strong><br>Tap a rabbit to open a menu in a burst of squares, then choose a grin, dizzy eyes or a howl.</p>
+<p><strong>Pixel menu transition with a cartoon face</strong><br>Tap the rabbit’s face to cycle expressions, or open MENU and choose Grin, Dizzy or Howl.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1427,13 +1427,13 @@ Open an expression menu in a flurry of square blocks. Shift a cartoon rabbit asi
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130292910633738611/media/cover-still.webp"><img src="entries/x-2130292910633738611/media/cover.webp" alt="Card stack shuffle animation" width="100%"></picture>
 
-<p><strong>Card stack shuffle animation</strong><br>Swipe to reshuffle twelve studio cards, switch layouts and tap a design for a closer look.</p>
+<p><strong>Card stack shuffle animation</strong><br>Swipe a card to bring another to the front, switch layouts or tap to inspect a design.</p>
 
 <details>
 <summary>Brief</summary>
 
 ```text
-Animate twelve illustrated business cards between a stack, wave, index, ring and scatter. Let me shuffle them with a swipe or inspect a single print.
+Animate twelve illustrated business cards between a stack, wave, index, ring and scatter. Let me cycle through the cards with a swipe or inspect a single print.
 ```
 
 </details>
