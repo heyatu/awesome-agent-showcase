@@ -55,7 +55,7 @@
     {
       "choice": "long-crossing",
       "status": "proposed",
-      "text": "Make a moving paper theatre for three episodes of the Odyssey: the keeper of winds, the sirens and Scylla. Use an eye on a billowing sail, a row of shield-bearing sailors, a crowned wind god, a winged singer and snapping sea monsters. Draw every shape yourself in code. Do not use AI pictures.\n\nMake the cut edges thick and textured. Light the layers from one side and project their silhouettes as soft shadows. Curl the waves into spirals with gold trim. Give the foreground a shallow focus. Let the scenery fold upright in stages. Open the siren’s wing and move each of Scylla’s jaws separately. Rock the boat, sweep the camera through the layers and let flecks of light drift past. Play the chapters in sequence. Let me sail between them by scrolling, dragging or tapping.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Make a moving paper theatre for three episodes of the Odyssey: the keeper of winds, the sirens and Scylla. Use an eye on a billowing sail, a row of shield-bearing sailors, a crowned wind god, a winged singer and snapping sea monsters. Draw every shape yourself in code. Do not use AI pictures.\n\nMake the cut edges thick and textured. Light the layers from one side and project their silhouettes as soft shadows. Curl the waves into spirals with gold trim. Give the foreground a shallow focus. Let the scenery fold upright in stages. Open the siren’s wing and move each of Scylla’s jaws separately. Rock the boat, sweep the camera through the layers and let flecks of light drift past. Play the chapters in sequence. Let me sail between them by scrolling, dragging or tapping.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:634e12c0a697d7fea2c1154bd502bc1413dcf517853f50371d61ee3a8e85dd8d"
+  "revision": "sha256:691a89286f3de28e0d2455c69ebe49b2a54f7d5cf793084817e23904b679d1b4"
 }

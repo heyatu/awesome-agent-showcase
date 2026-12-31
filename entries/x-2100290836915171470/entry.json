@@ -49,7 +49,7 @@
     {
       "choice": "salt-pass",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a small travelling wizard cross a grey world that looks like a grainy print. Use an oblique view of a long winding trail through close pine forest, a village of timber houses with a steeple and a stone well, a river bridge and a valley between faceted cliffs. Use long diagonal shadows, crosshatched grass, regular halftone dots, soft ink grain and subtly tinted corners. Keep the middle sharp and soften the edges like a miniature. Animate the scarf, feet, chimney smoke, snow, water and fading footprints. Follow the traveller with a smooth camera. Let me tap, hold, drag or use arrows and WASD to walk along the path. Resume walking after inactivity.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a small travelling wizard cross a grey world that looks like a grainy print. Use an oblique view of a long winding trail through close pine forest, a village of timber houses with a steeple and a stone well, a river bridge and a valley between faceted cliffs. Use long diagonal shadows, crosshatched grass, regular halftone dots, soft ink grain and subtly tinted corners. Keep the middle sharp and soften the edges like a miniature. Animate the scarf, feet, chimney smoke, snow, water and fading footprints. Follow the traveller with a smooth camera. Let me tap, hold, drag or use arrows and WASD to walk along the path. Resume walking after inactivity.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -70,5 +70,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:ded25d3db2e30cc1973c1a663d5bca343b1461e0294cf18a14bfccea4d81a9cf"
+  "revision": "sha256:612988a7053a1989f08fc1485e9d65844090dc0aacc55182a1a5cd5e80264769"
 }

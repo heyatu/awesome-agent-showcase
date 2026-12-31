@@ -55,7 +55,7 @@
     {
       "choice": "three-crossings",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate three full-screen living pixel scenes. At sunset, a sailboat passes a terracotta harbour with a bell tower, balcony gardens, a cat, overhead wires, hanging lanterns and gulls. In a deep blue reef canyon, put a giant luminous jellyfish high on the left and a little yellow submarine lower on the right. Pulse the cyan and pink bells and curl their trailing tentacles. Sweep the searchlight across them, spin the propeller and send bubbles past shoals of fish. Let shafts of light move over branching coral and glowing tube sponges. Keep both main subjects in view on a phone. In a snowy pass a red train crosses a trestle behind layered firs, with lit windows, a plume of steam, moving wheel rods and a broken reflection in the water. Use rich bands of colour, tiny window details, glints and rippled reflections. A tap changes scenes, as do three small diamond buttons and left and right keys. Keep the compositions strong in portrait.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nCreate three full-screen living pixel scenes. At sunset, a sailboat passes a terracotta harbour with a bell tower, balcony gardens, a cat, overhead wires, hanging lanterns and gulls. In a deep blue reef canyon, put a giant luminous jellyfish high on the left and a little yellow submarine lower on the right. Pulse the cyan and pink bells and curl their trailing tentacles. Sweep the searchlight across them, spin the propeller and send bubbles past shoals of fish. Let shafts of light move over branching coral and glowing tube sponges. Keep both main subjects in view on a phone. In a snowy pass a red train crosses a trestle behind layered firs, with lit windows, a plume of steam, moving wheel rods and a broken reflection in the water. Use rich bands of colour, tiny window details, glints and rippled reflections. A tap changes scenes, as do three small diamond buttons and left and right keys. Keep the compositions strong in portrait.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:a782742445cb3e7b863ffb06c623ae39ab2eacb711757a3c5ffe034f71b83d2f"
+  "revision": "sha256:a96a894d11c4e8da5911cd7bdf4e50d2f6aa34255cb356847c44612eab6b4f24"
 }

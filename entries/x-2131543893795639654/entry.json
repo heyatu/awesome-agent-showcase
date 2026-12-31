@@ -49,7 +49,7 @@
     {
       "choice": "object-spin",
       "status": "proposed",
-      "text": "Make a retro 3D product viewer. Rotate an angular cocoa bottle with a ridged cream cap, a pinched waist, a wraparound moon illustration, fine print and a barcode. Float it over a soft shadow against a navy, cyan and pale mint dithered gradient. Use deliberately chunky pixels and flat faces. Let me drag, pause or resume rotation, choose a bottle, can or carton, and wrap a photo from a local image picker around that mesh. Include a reset. Decode the photo in memory only and never send it off the page.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Make a retro 3D product viewer. Rotate an angular cocoa bottle with a ridged cream cap, a pinched waist, a wraparound moon illustration, fine print and a barcode. Float it over a soft shadow against a navy, cyan and pale mint dithered gradient. Use deliberately chunky pixels and flat faces. Let me drag, pause or resume rotation, choose a bottle, can or carton, and wrap a photo from a local image picker around that mesh. Include a reset. Decode the photo in memory only and never send it off the page.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -72,5 +72,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:98ca7d40ea3b2fe6e92cf5aad6c4a61fe047f38a94844621283dbeae22473020"
+  "revision": "sha256:af128f42b25b9e9f9361bad73cd0f9953fd43f00a9e02955c73b03cbd587c41c"
 }

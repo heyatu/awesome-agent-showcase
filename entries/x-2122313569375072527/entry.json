@@ -55,7 +55,7 @@
     {
       "choice": "common-hour",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a shared-hour finder called Common Hour. Set an ivory two-page planner over a calm landscape of wooded hills and water. Paint it in code with layers of short, broken brushstrokes. Put a draggable, softly shaded globe with stippled land, graticules, illustrated people and connecting arcs on the left. Put three changeable cities, a date stepper, local clocks and aligned pastel workday bars on the right. Drag a one-hour window in 15-minute steps along a UTC day. Update all clocks, day offsets, pins and availability together. Find an hour wholly within 09:00 to 18:00 for everyone or report no overlap. Use IANA time zones, including daylight saving and fractional offsets. Stack the layout on mobile.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details.\n\nMake a shared-hour finder called Common Hour. Set an ivory two-page planner over a calm landscape of wooded hills and water. Paint it in code with layers of short, broken brushstrokes. Put a draggable, softly shaded globe with stippled land, graticules, illustrated people and connecting arcs on the left. Put three changeable cities, a date stepper, local clocks and aligned pastel workday bars on the right. Drag a one-hour window in 15-minute steps along a UTC day. Update all clocks, day offsets, pins and availability together. Find an hour wholly within 09:00 to 18:00 for everyone or report no overlap. Use IANA time zones, including daylight saving and fractional offsets. Stack the layout on mobile.\n\nDeliver a single offline page.html with inline assets and no network requests or storage. Support touch and mouse. Check desktop and phone sizes. Pause when hidden, cap pixel density and respect reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:3a3206c295b04da1e54d4b034b9ab9d6e4115afe32e1fe1e9fffca9308a2081c"
+  "revision": "sha256:b9a5b551fd521b473c401871086e11466c41e826652551aa482e53842d0772da"
 }

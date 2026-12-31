@@ -49,7 +49,7 @@
     {
       "choice": "kite",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nShow a glossy little fox courier head in 3D beside its live sprite, on near black. Give it orange ears with peach inserts, a dark visor with blinking yellow eyes, a cream muzzle, a small nose and gold headphones with turquoise hubs. Light it in distinct bands. Turn the same solid model for both views. For the sprite sample that frame on a 32 by 32 grid, choose a colour by majority vote across nine samples, trace a dark rim and keep the pixels square. Let me turn and tilt the fox with a drag. Coast, then return to a gentle spin. A slider below the pair should wipe between the two treatments, with one of each at the midpoint. Stack the two views on a phone.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nShow a glossy little fox courier head in 3D beside its live sprite, on near black. Give it orange ears with peach inserts, a dark visor with blinking yellow eyes, a cream muzzle, a small nose and gold headphones with turquoise hubs. Light it in distinct bands. Turn the same solid model for both views. For the sprite sample that frame on a 32 by 32 grid, choose a colour by majority vote across nine samples, trace a dark rim and keep the pixels square. Let me turn and tilt the fox with a drag. Coast, then return to a gentle spin. A slider below the pair should wipe between the two treatments, with one of each at the midpoint. Stack the two views on a phone.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -70,5 +70,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:bd1fddf6275c399b7d4c82043cab5fe53ae56d47af7d40db7d4172b250e514c1"
+  "revision": "sha256:6c194a4cdf07bc45c845ebb84031460e4feb8afd11c8157aa7bca3b8dc1ff99b"
 }

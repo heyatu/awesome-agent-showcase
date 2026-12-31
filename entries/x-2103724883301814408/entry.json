@@ -55,7 +55,7 @@
     {
       "choice": "starwake",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate a full-screen series of three treasure chests: common in cyan and copper, epic in orchid and ice blue, then legendary in vermilion and gold. Build a real 3D model with a tapered, eight-sided body, a faceted flat-topped lid on a rear hinge and a round pearl clasp with metal wings. Give it an ink outline and a slow turn above a glowing ring in a matching star field. Let me tap anywhere or press Enter to charge the lock and spring the lid open. Increase the shake, light rays, shock rings, flying pearls and confetti with each tier. Toss out one, two, then three enamel reward cards with clipped corners. Draw a pearl, a glass bottle of sea light and a sun compass. Show Collect once the cards land. On collection, send the cards up to the counters. Count the pearls and bottles as they arrive. Swing the next chest into view. Loop after legendary.\n\nUse only original procedural art. Deliver a single silent, self-contained HTML file that runs offline. Do not fetch or store anything. Adapt the composition for desktop and portrait phones. Support mouse and touch, animate while idle, pause when hidden and give me a still view with responsive controls if I prefer reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nCreate a full-screen series of three treasure chests: common in cyan and copper, epic in orchid and ice blue, then legendary in vermilion and gold. Build a real 3D model with a tapered, eight-sided body, a faceted flat-topped lid on a rear hinge and a round pearl clasp with metal wings. Give it an ink outline and a slow turn above a glowing ring in a matching star field. Let me tap anywhere or press Enter to charge the lock and spring the lid open. Increase the shake, light rays, shock rings, flying pearls and confetti with each tier. Toss out one, two, then three enamel reward cards with clipped corners. Draw a pearl, a glass bottle of sea light and a sun compass. Show Collect once the cards land. On collection, send the cards up to the counters. Count the pearls and bottles as they arrive. Swing the next chest into view. Loop after legendary.\n\nUse only original procedural art. Deliver a single silent, self-contained HTML file that runs offline. Do not fetch or store anything. Adapt the composition for desktop and portrait phones. Support mouse and touch, animate while idle, pause when hidden and give me a still view with responsive controls if I prefer reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:3cf2c3a65f7a3e779043d81f034df628ba2359acbfcc68d2b42d8110cc7ae73a"
+  "revision": "sha256:de7dbe1afa31a4fef2f31de7545dd3c5d54aa4722607f61dccb525eb98c2e573"
 }

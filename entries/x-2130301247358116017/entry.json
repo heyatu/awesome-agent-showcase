@@ -49,7 +49,7 @@
     {
       "choice": "small-museum",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nIllustrate five framed jigsaws of a teal duck in goggles and a pink scarf. Draw a lighthouse, balloon, cable car, mushroom forest and pond. Add jigsaw seams and distinct mouldings on a cream wall. Place the same duck on a purple pouffe above a yellow checked floor.\n\nFit the last cable car piece in close-up, fly the finished puzzle to the wall, dim the room and bring a spotlight to the frame. Let the duck bob and show a heart when the light settles. Let me drag frames, tap to light one, tap the wall to restore daylight and replay the hanging. Rearrange the wall on a tall phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nIllustrate five framed jigsaws of a teal duck in goggles and a pink scarf. Draw a lighthouse, balloon, cable car, mushroom forest and pond. Add jigsaw seams and distinct mouldings on a cream wall. Place the same duck on a purple pouffe above a yellow checked floor.\n\nFit the last cable car piece in close-up, fly the finished puzzle to the wall, dim the room and bring a spotlight to the frame. Let the duck bob and show a heart when the light settles. Let me drag frames, tap to light one, tap the wall to restore daylight and replay the hanging. Rearrange the wall on a tall phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -70,5 +70,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:9121108e95f61b7702e0c6b5e661a186a0018119c38e47806299f44248d89234"
+  "revision": "sha256:1651225d53cfd9de9411f7e105f2bb9790d1dc1e7d093ddcaad229d467a24dbc"
 }

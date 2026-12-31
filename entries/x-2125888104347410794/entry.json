@@ -55,7 +55,7 @@
     {
       "choice": "switchback-district",
       "status": "proposed",
-      "text": "Build a finely detailed isometric miniature of a rainy hillside district. Set amber shop windows, ribbed roofs with upturned eaves, hanging red lanterns and wet reflections against a dark display background. Run a green monorail through a gap in a tower, glide a cable car above it and reveal a second station inside the plinth. Place stairs, umbrellas, trees and yellow taxis at different levels. Start in rain at night. Add separate day, clear night and falling snow settings, including snow on the roofs. Let me orbit by dragging, zoom by tapping or scrolling, move in to street level, and pull the model apart into three layers. Invent the layout, names and buildings.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+      "text": "Build a finely detailed isometric miniature of a rainy hillside district. Set amber shop windows, ribbed roofs with upturned eaves, hanging red lanterns and wet reflections against a dark display background. Run a green monorail through a gap in a tower, glide a cable car above it and reveal a second station inside the plinth. Place stairs, umbrellas, trees and yellow taxis at different levels. Start in rain at night. Add separate day, clear night and falling snow settings, including snow on the roofs. Let me orbit by dragging, zoom by tapping or scrolling, move in to street level, and pull the model apart into three layers. Invent the layout, names and buildings.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:d2de97a5b9225645c55bdbf2b9e77d40728ea29076e42132df813110776ff7df"
+  "revision": "sha256:9a280753c85337d28fa0c2417587f39288d8ef78c8eab91f7e14ed744d8fa6a9"
 }

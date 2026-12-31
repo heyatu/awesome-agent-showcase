@@ -49,7 +49,7 @@
     {
       "choice": "field-sketchbook",
       "status": "proposed",
-      "text": "Make a field sketchbook that lies open on a dark spruce desk. Draw three two-page studies in bright blue ink, pink marker and orange pencil: a kingfisher and dragonflies, a cat and dahlias, and a ridge with a refuge. Use dotted cream stock, a stitched cover, slim page edges and handwritten notes.\n\nLet me pull either corner and tilt the curl as I drag. Show the art on the back, a curved band of light, the thickness of the stack and a shadow on the sheet beneath. Settle forward or back when I release it. Add a scarlet bookmark that stretches sideways and springs back. Lift a corner and turn the page when idle. On a phone let me see the full spread or either page.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Make a field sketchbook that lies open on a dark spruce desk. Draw three two-page studies in bright blue ink, pink marker and orange pencil: a kingfisher and dragonflies, a cat and dahlias, and a ridge with a refuge. Use dotted cream stock, a stitched cover, slim page edges and handwritten notes.\n\nLet me pull either corner and tilt the curl as I drag. Show the art on the back, a curved band of light, the thickness of the stack and a shadow on the sheet beneath. Settle forward or back when I release it. Add a scarlet bookmark that stretches sideways and springs back. Lift a corner and turn the page when idle. On a phone let me see the full spread or either page.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -70,5 +70,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:6c56293012b8c8ab482619a3c638f0ff78651c3cd1359189d8784d2d0fd7ed66"
+  "revision": "sha256:b640b830a9484eff5c98a7c955e6d863a5c08e26370cec7a0b813e1d410c5e47"
 }

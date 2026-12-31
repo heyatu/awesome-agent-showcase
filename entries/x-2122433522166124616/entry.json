@@ -55,7 +55,7 @@
     {
       "choice": "nickel-revue",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate The Nickel Revue, an interactive page of six original 1930s cartoon controls. Make it look like a worn playbill with warm fibrous paper, uneven ink, red, gold and teal. Hand-draw expressive faces, pie-cut pupils, bendy limbs, gloves and shoes. Use three columns on a wide screen and two on a phone.\n\nGive each performer a working control. Switch the alarm clock between silent poses and ringing gestures. Change the metronome speed. Drag the little plane up or down to set its altitude. Add or remove popcorn with plus and minus. Pick the ink colour from the three swatches. Tap the camera to make or eject an illustrated snapshot. Animate anticipation, squash, stretch, follow-through and short comic sound words without audio. Let the performers blink, sway and take turns when idle.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nCreate The Nickel Revue, an interactive page of six original 1930s cartoon controls. Make it look like a worn playbill with warm fibrous paper, uneven ink, red, gold and teal. Hand-draw expressive faces, pie-cut pupils, bendy limbs, gloves and shoes. Use three columns on a wide screen and two on a phone.\n\nGive each performer a working control. Switch the alarm clock between silent poses and ringing gestures. Change the metronome speed. Drag the little plane up or down to set its altitude. Add or remove popcorn with plus and minus. Pick the ink colour from the three swatches. Tap the camera to make or eject an illustrated snapshot. Animate anticipation, squash, stretch, follow-through and short comic sound words without audio. Let the performers blink, sway and take turns when idle.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:b4f81ec6f426a05951795a2c2a4d1425825d6e18ced958ea3ce5a11fbda757ca"
+  "revision": "sha256:832062ebc05cba2acff2cde6f6321b0b9c17658edcf65cd519107cf7d29e8d42"
 }

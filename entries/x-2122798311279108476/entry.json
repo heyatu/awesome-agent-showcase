@@ -55,7 +55,7 @@
     {
       "choice": "rainpool",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a top-down pixel pond in a rainy forest. Put a house with warm windows beside a stream, with soft chimney smoke, flowers, clusters of trees, bright grass tips, reeds, lily pads and swimming ducks. Let me drag a divider across the same live scene to compare plain solid teal water with deep shaded water. Add a pale foamy rim that follows the bank, moving underwater light patterns, rain rings and wakes only on the detailed side. Keep every duck and leaf in the same place across the split. Add two small buttons for the full views and let the arrow keys move the divider.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a top-down pixel pond in a rainy forest. Put a house with warm windows beside a stream, with soft chimney smoke, flowers, clusters of trees, bright grass tips, reeds, lily pads and swimming ducks. Let me drag a divider across the same live scene to compare plain solid teal water with deep shaded water. Add a pale foamy rim that follows the bank, moving underwater light patterns, rain rings and wakes only on the detailed side. Keep every duck and leaf in the same place across the split. Add two small buttons for the full views and let the arrow keys move the divider.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:9b427f53df65850dd94a7f4e985efe43057ac0b98e07c1b1182a4e5093ca6b4b"
+  "revision": "sha256:17b9c7ef17fe3dbf52356b642d98dc03f2c5e876e0700183635fc9de04f05c67"
 }

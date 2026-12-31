@@ -55,7 +55,7 @@
     {
       "choice": "noonloom",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nCreate an interactive eight-second coffee advert for an imaginary roaster called Noonloom. Time it to a silent 120 BPM pulse. Make a macro bean with a rippled seam, granular skin, cast shadow and oily highlight, then change it from golden to dark. Drop the beans in precise groups into an open, printed kraft mailer. Let the piles settle and fold the lid. Cut to a filter pouring into a glazed cup, with crema, ripples, a saucer and drifting steam. Use 2.5D layers, saturated pine green, orange, parchment, a setting sun, grainy print texture and big solid and outlined type that assembles letter by letter. Let me tap ahead or drag across a beat ruler to scrub. Recompose vertically on a phone.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details.\n\nCreate an interactive eight-second coffee advert for an imaginary roaster called Noonloom. Time it to a silent 120 BPM pulse. Make a macro bean with a rippled seam, granular skin, cast shadow and oily highlight, then change it from golden to dark. Drop the beans in precise groups into an open, printed kraft mailer. Let the piles settle and fold the lid. Cut to a filter pouring into a glazed cup, with crema, ripples, a saucer and drifting steam. Use 2.5D layers, saturated pine green, orange, parchment, a setting sun, grainy print texture and big solid and outlined type that assembles letter by letter. Let me tap ahead or drag across a beat ruler to scrub. Recompose vertically on a phone.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:a07dc280bd7b67e11d3822b45aa00459ff23e9e2ac8c6738d6e1fe5f272fda2b"
+  "revision": "sha256:8e04cd540146b1226ad1bdecb9bc44a09763b0fe6e3c66266b1fd0913b76f192"
 }

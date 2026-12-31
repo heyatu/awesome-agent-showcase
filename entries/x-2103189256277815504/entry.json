@@ -55,7 +55,7 @@
     {
       "choice": "sound-strata",
       "status": "proposed",
-      "text": "Make a quiet, dark interactive sculpture. Let a cloud of fine mineral dust breathe in the air, pulse to the sound level, flatten into a disc and settle into a rotating faceted stone. Derive its surface, colour, quartz vein and identifier from the sound. Show a small waveform and elapsed time. I should be able to form the stone early, turn it by dragging and start again. Request local microphone access only after a click. Never store or send audio. Provide an original synthesised sound sample. If the microphone is blocked, tell me clearly and play the sample instead. Stop the microphone when I leave or the stone starts forming.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Make a quiet, dark interactive sculpture. Let a cloud of fine mineral dust breathe in the air, pulse to the sound level, flatten into a disc and settle into a rotating faceted stone. Derive its surface, colour, quartz vein and identifier from the sound. Show a small waveform and elapsed time. I should be able to form the stone early, turn it by dragging and start again. Request local microphone access only after a click. Never store or send audio. Provide an original synthesised sound sample. If the microphone is blocked, tell me clearly and play the sample instead. Stop the microphone when I leave or the stone starts forming.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:7f98a36a9a5df158750af8ede78f74b49e2c66cfbb2324647ddd202ed42b42c0"
+  "revision": "sha256:ed70bc2ee5e09a9f679d2cdac5ea6a24c23c103f6003a409fee4d878b375dae9"
 }

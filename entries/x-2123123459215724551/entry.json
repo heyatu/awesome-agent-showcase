@@ -55,7 +55,7 @@
     {
       "choice": "field-notes",
       "status": "proposed",
-      "text": "Build a scrolling illustrator’s portfolio in cobalt ink on warm cream. Introduce Mira Peck with large rounded lettering and a curly-haired profile. Give her three small commissions: a seaside cover, a tram map and a garden print. Finish with a looping flourish.\n\nUse one uninterrupted line for every drawing, including the curves between sections. Move a blunt blue pen tip along it as I scroll, and undo the trace if I scroll back. Add a subtle hand tremor and let the portrait glance at the pointer. Let me tap the drawings to retrace them, tap the empty paper to move ahead and return from the last panel. Stack each drawing above its title on a phone.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build a scrolling illustrator’s portfolio in cobalt ink on warm cream. Introduce Mira Peck with large rounded lettering and a curly-haired profile. Give her three small commissions: a seaside cover, a tram map and a garden print. Finish with a looping flourish.\n\nUse one uninterrupted line for every drawing, including the curves between sections. Move a blunt blue pen tip along it as I scroll, and undo the trace if I scroll back. Add a subtle hand tremor and let the portrait glance at the pointer. Let me tap the drawings to retrace them, tap the empty paper to move ahead and return from the last panel. Stack each drawing above its title on a phone.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:06f666a3c8654b506fc849dd27a8f99cc6d54c082701d314fd20722d7baef616"
+  "revision": "sha256:5bad8aa0aec3d9823fe7e03e4740543634451cc5d257df1791b61d16fd3e90bb"
 }

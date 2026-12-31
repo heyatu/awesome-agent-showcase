@@ -55,7 +55,7 @@
     {
       "choice": "afterimage",
       "status": "proposed",
-      "text": "Make a neon crossroads that turns inside out in a single continuous camera move. Start close to the rain-slick street, facing glowing invented billboards, and push into a moving crowd. Change the field of view as the camera climbs, rolls and reveals the whole scramble crossing from above. Ease back to street level without a cut. Let me scrub the same move in either direction with the wheel or a touch drag, pause briefly after I let go, and tap to jump forward. Keep the pedestrians walking as I scrub. Give them coats, bags and umbrellas. Add taxis, signals, handrails and lights reflected in rippling puddles. Use deep blue shadows, pop colours and a slim progress indicator.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+      "text": "Make a neon crossroads that turns inside out in a single continuous camera move. Start close to the rain-slick street, facing glowing invented billboards, and push into a moving crowd. Change the field of view as the camera climbs, rolls and reveals the whole scramble crossing from above. Ease back to street level without a cut. Let me scrub the same move in either direction with the wheel or a touch drag, pause briefly after I let go, and tap to jump forward. Keep the pedestrians walking as I scrub. Give them coats, bags and umbrellas. Add taxis, signals, handrails and lights reflected in rippling puddles. Use deep blue shadows, pop colours and a slim progress indicator.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:b6c1ac481e60c55adb6d3ef4f5a118690b270de5f40053315c658f8e63b91d0e"
+  "revision": "sha256:717f2a5c067b6728a658b6b6f0bafd6679838fc954a38b3f4e40aed70765d738"
 }

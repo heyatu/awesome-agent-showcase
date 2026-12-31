@@ -55,7 +55,7 @@
     {
       "choice": "tidepool",
       "status": "proposed",
-      "text": "Make a little travelling exhibition of eight hand-painted seaside charms on ivory paper. Give a golden wish fish a red fan tail and pale scales. Add a scallop shell, a striped beacon, a jellyfish, a red crab, a bottle with a note, a sailboat and a sea star. Keep the current painting large, with its smaller neighbours visible.\n\nPaint each motif in passes. Sweep a wet brush across each wash, pool pigment at the edges and let the fibres break up the pencil marks. Finish with glints and flecks of crayon. Slide the finished charm along the row as the next painting starts. Let me drag, choose a colour dot, tap a charm to repaint it, or wait for the next one.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Make a little travelling exhibition of eight hand-painted seaside charms on ivory paper. Give a golden wish fish a red fan tail and pale scales. Add a scallop shell, a striped beacon, a jellyfish, a red crab, a bottle with a note, a sailboat and a sea star. Keep the current painting large, with its smaller neighbours visible.\n\nPaint each motif in passes. Sweep a wet brush across each wash, pool pigment at the edges and let the fibres break up the pencil marks. Finish with glints and flecks of crayon. Slide the finished charm along the row as the next painting starts. Let me drag, choose a colour dot, tap a charm to repaint it, or wait for the next one.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:f6176977a165e0e881ff6ac5c74873e0262140b819b7c17fb90a394aac989610"
+  "revision": "sha256:5759b03f7c935d52558d44265aa63c274c5d8b9a4a7a8030dfa1e6404e4c95ed"
 }

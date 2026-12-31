@@ -55,7 +55,7 @@
     {
       "choice": "canyon-run",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild a playable pixel truck ride through a sunset canyon. Use a small raster, a tight palette, parallax cliffs, a sandstone arch, layered palms, a waterfall and a green river. Give an invented red and apricot off-roader a cream roof, chunky spinning tyres, glazed windows and highlights on the bonnet. Project its parts in 3D, swing the camera from the rear to the front and tilt it down on the bends and spring the body separately from the wheels. Let the truck cruise on its own, jump a ramp, splash down into a shallow ford, reverse up the wet slope, throw dust and knock wooden crates high into the air. Keep gravity and rebound visible. Let me hold the left or right side, use touch pedals or drive with the arrow keys or A and D. Resume cruising after I let go.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nBuild a playable pixel truck ride through a sunset canyon. Use a small raster, a tight palette, parallax cliffs, a sandstone arch, layered palms, a waterfall and a green river. Give an invented red and apricot off-roader a cream roof, chunky spinning tyres, glazed windows and highlights on the bonnet. Project its parts in 3D, swing the camera from the rear to the front and tilt it down on the bends and spring the body separately from the wheels. Let the truck cruise on its own, jump a ramp, splash down into a shallow ford, reverse up the wet slope, throw dust and knock wooden crates high into the air. Keep gravity and rebound visible. Let me hold the left or right side, use touch pedals or drive with the arrow keys or A and D. Resume cruising after I let go.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:1776b7cc91cf756c1e9a1085f84d7f2897c6a54a20129a219621c0876172d0b1"
+  "revision": "sha256:d96fd99eef9bee8faac0c8612743c4848e45c8d3ad2e2bef522bd96245cb7410"
 }

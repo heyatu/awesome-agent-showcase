@@ -55,7 +55,7 @@
     {
       "choice": "letters-kept",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a drawer of eleven letters from 1982 and 1983. Write each letter with a different place, date and signature. Draw off-white paper with fibres, folded edges, faint insert shadows, ink postmarks and perforated stamps of boats, flowers, mountains or butterflies. Add a brass drawer label on wide screens.\n\nStack envelopes above and below a flat central one. Narrow the slanted envelopes in perspective. Drag vertically, scroll or use arrows to flip with momentum and a gentle snap. Advance occasionally while idle. Tap the middle envelope to turn it over, lift the flap and slide out a creased letter. Tap again to put it back. Keep the type readable on a phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details.\n\nMake a drawer of eleven letters from 1982 and 1983. Write each letter with a different place, date and signature. Draw off-white paper with fibres, folded edges, faint insert shadows, ink postmarks and perforated stamps of boats, flowers, mountains or butterflies. Add a brass drawer label on wide screens.\n\nStack envelopes above and below a flat central one. Narrow the slanted envelopes in perspective. Drag vertically, scroll or use arrows to flip with momentum and a gentle snap. Advance occasionally while idle. Tap the middle envelope to turn it over, lift the flap and slide out a creased letter. Tap again to put it back. Keep the type readable on a phone.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:21bb617b56f0e46e519f69f8319daefc469c7356b64f389759cbf53b9b01ddea"
+  "revision": "sha256:2028e782a31ab3b8f00d159142dbe1c09f1f961b69bf17548689d26f0a3efcf5"
 }

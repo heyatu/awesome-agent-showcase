@@ -55,7 +55,7 @@
     {
       "choice": "fair-shares",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nDraw a kitchen game with a broad steel cleaver gliding over a sesame salmon roll. Offer a baguette and a berry roll too. Use ink outlines, soft grain, a rounded hardwood board with inlays, gingham, a green handle with a brass star, visible cut faces and crumbs.\n\nAsk me to cut five equal lengths without guidelines. Accept a swipe across the food or a timed tap on Chop. Make the pieces spring apart and settle. Do not count cuts in gaps. Keep the original drawing continuous between slices. Show each length as a percentage. For each of the five lengths, take the absolute difference between its percentage and 20. Subtract the sum of these five differences from 100, then round to the nearest integer with a minimum of zero. Fit the exposed filling to the height of the food at each cut and add a brief verdict. Add retry and food controls.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nDraw a kitchen game with a broad steel cleaver gliding over a sesame salmon roll. Offer a baguette and a berry roll too. Use ink outlines, soft grain, a rounded hardwood board with inlays, gingham, a green handle with a brass star, visible cut faces and crumbs.\n\nAsk me to cut five equal lengths without guidelines. Accept a swipe across the food or a timed tap on Chop. Make the pieces spring apart and settle. Do not count cuts in gaps. Keep the original drawing continuous between slices. Show each length as a percentage. For each of the five lengths, take the absolute difference between its percentage and 20. Subtract the sum of these five differences from 100, then round to the nearest integer with a minimum of zero. Fit the exposed filling to the height of the food at each cut and add a brief verdict. Add retry and food controls.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:8cba8dca927a7926449630636d835b79e54661648991577ff0d8614ad519efb5"
+  "revision": "sha256:edfa4cd2f3835cc07a65dd171bab3e61f364a24e365b19f6172236d45904a77b"
 }

@@ -55,7 +55,7 @@
     {
       "choice": "lightwings",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a luminous butterfly hover in a dark field of drifting dust. Draw four original butterfly forms in light: a wintry silver one, a scalloped amber one, a half-crimson half-white one with pointed wings, and a long-tailed orchid one. Put delicate veins, bright beads and translucent specks inside each pair of wings. Let the wings flex towards me and breathe, with one half unravelling into sparks while the other stays legible.\n\nCarry the same particles along a wide curved stream into the next shape rather than cutting between pictures. Cycle automatically, let me tap for the next form, drag to turn it and choose any of the four by name along the bottom. Keep the motion silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a luminous butterfly hover in a dark field of drifting dust. Draw four original butterfly forms in light: a wintry silver one, a scalloped amber one, a half-crimson half-white one with pointed wings, and a long-tailed orchid one. Put delicate veins, bright beads and translucent specks inside each pair of wings. Let the wings flex towards me and breathe, with one half unravelling into sparks while the other stays legible.\n\nCarry the same particles along a wide curved stream into the next shape rather than cutting between pictures. Cycle automatically, let me tap for the next form, drag to turn it and choose any of the four by name along the bottom. Keep the motion silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:f2304690ef4176e362df821a31b85d52b0d6317480084e97c76d5c560586ca5b"
+  "revision": "sha256:d9213158da61a02923c988edf35732a5b7b1c5805657123fda7e676069643fc9"
 }

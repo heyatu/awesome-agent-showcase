@@ -55,7 +55,7 @@
     {
       "choice": "air-mail",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nBuild an interactive Dada poster called Air Mail. Make one set of about sixty paper cut-outs with ragged edges, newspaper type, ink grain and letterpress colours. Invent a flying fish with a giant human eye in coarse black halftone, two gear wheels and a striped fin. Cut the fish across the middle. Set FISH in four different type treatments.\n\nOn tap, animate scissors and throw the pieces into the air. Spin the slips at different speeds, enlarge them in flight and let their shadows soften and fall farther away. Use the same pieces in all three arrangements: a red fish montage, an accidental scatter on mustard and a cut-up poem on black. Let the poem read “The sea sends a red letter to the moon”. Show the next action on a little paper tab. Cycle the scenes when idle. Recompose the pictures and poem for a tall phone.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details.\n\nBuild an interactive Dada poster called Air Mail. Make one set of about sixty paper cut-outs with ragged edges, newspaper type, ink grain and letterpress colours. Invent a flying fish with a giant human eye in coarse black halftone, two gear wheels and a striped fin. Cut the fish across the middle. Set FISH in four different type treatments.\n\nOn tap, animate scissors and throw the pieces into the air. Spin the slips at different speeds, enlarge them in flight and let their shadows soften and fall farther away. Use the same pieces in all three arrangements: a red fish montage, an accidental scatter on mustard and a cut-up poem on black. Let the poem read “The sea sends a red letter to the moon”. Show the next action on a little paper tab. Cycle the scenes when idle. Recompose the pictures and poem for a tall phone.\n\nDeliver one self-contained page.html with original drawings and system fonts. Make it work offline with mouse and touch. Use no network, storage, navigation or audio. Cap the pixel ratio at two. Pause while hidden and provide a still, interactive state for reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:3a70724032a5f47d9f001c0f86025dcf81a1c6995f7e9e2fe8f343239ce53ec6"
+  "revision": "sha256:077e76ba921bbc915ab19b92bdad47d79983a417ef6218c9d8f9809e9ca48c48"
 }

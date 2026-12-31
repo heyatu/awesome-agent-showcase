@@ -55,7 +55,7 @@
     {
       "choice": "orchard-hill",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a rotating miniature pixel farm on a thick square of earth with rounded corners. Give it a red barn and orchard on one side of a stream, with a tall working windmill and fenced sheep on the other. Add a little farmer in a teal cap on a curved footbridge, grazing sheep that sometimes jump, pecking chickens and vegetable rows. Project coloured points with depth tests so the details hide each other correctly as the scene turns. Use chunky tree highlights, dark edge pixels and a striped sky. Cycle from pink blossom to summer apples, gold foliage and winter snow. Sweep each season across the ground, roofs, trees and stream in just under a second. Match the sky and falling particles to it. Let me drag to turn the farm with inertia and tap to change season. Include a selector with names and keyboard controls.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a rotating miniature pixel farm on a thick square of earth with rounded corners. Give it a red barn and orchard on one side of a stream, with a tall working windmill and fenced sheep on the other. Add a little farmer in a teal cap on a curved footbridge, grazing sheep that sometimes jump, pecking chickens and vegetable rows. Project coloured points with depth tests so the details hide each other correctly as the scene turns. Use chunky tree highlights, dark edge pixels and a striped sky. Cycle from pink blossom to summer apples, gold foliage and winter snow. Sweep each season across the ground, roofs, trees and stream in just under a second. Match the sky and falling particles to it. Let me drag to turn the farm with inertia and tap to change season. Include a selector with names and keyboard controls.\n\nDraw original artwork. Give me a single offline page.html with inline code and no dependencies, storage or network requests. Fit desktop and portrait phone screens. Support touch and mouse input, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:ae510c899d56bbaa053a3821d62cc8d16014b8e9470c1aabc904ae5a3f271d49"
+  "revision": "sha256:35ac4b48cf48ee747c1725549a2c0190d76a98123b791f6eaeab4e0d2b7990e4"
 }

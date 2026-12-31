@@ -55,7 +55,7 @@
     {
       "choice": "potion-shelf",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a midnight apothecary cabinet with sixty live pixel potions. Arrange the glass on five dark shelves with brass studs, then reflow it to ten shelves on a phone. Draw a dozen vessel profiles, including flasks with long necks, diamond bottles, stemmed cups and vials in wooden stands. Use bright cool glass rims, corks, seals, a dark liquid base and thin white menisci. Give each liquid its own fill level, little waves, fizz, soft light and glints. Pour a thread of light into some open vessels. Let me tap a bottle or brush a whole row to rock the glass, whip up the liquid and scatter sparks. Make the motion settle like a spring.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a midnight apothecary cabinet with sixty live pixel potions. Arrange the glass on five dark shelves with brass studs, then reflow it to ten shelves on a phone. Draw a dozen vessel profiles, including flasks with long necks, diamond bottles, stemmed cups and vials in wooden stands. Use bright cool glass rims, corks, seals, a dark liquid base and thin white menisci. Give each liquid its own fill level, little waves, fizz, soft light and glints. Pour a thread of light into some open vessels. Let me tap a bottle or brush a whole row to rock the glass, whip up the liquid and scatter sparks. Make the motion settle like a spring.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:7a8e214a19902c46f0fb7c533ebeef34c86f9d99eb0e0a1ef15d94c9199d7c5f"
+  "revision": "sha256:4734b492b265166e110f2d9ab8affc154b92c014ff0c1b9157e6442cffc376b7"
 }

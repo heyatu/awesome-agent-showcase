@@ -55,7 +55,7 @@
     {
       "choice": "silt-star",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake a wordless loop in a black void. A tiny tide wizard in a lilac pointed hat, with a coral scarf and a glowing staff, skims water towards a stone gate. Reveal the water in a turquoise and blue wake that spreads, ripples and decays into ordered dots. Keep most of the screen black. Build a star gate from violet stones, golden moving rings and two lanterns. Land the wizard, draw them into the gate and scatter a burst of icy stars. Tap to leap and light up ripples, or drag to steer and speed up the crossing. Ease towards my pointer and keep the wake connected, even if I change direction suddenly. Use a vertical route on a phone.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake a wordless loop in a black void. A tiny tide wizard in a lilac pointed hat, with a coral scarf and a glowing staff, skims water towards a stone gate. Reveal the water in a turquoise and blue wake that spreads, ripples and decays into ordered dots. Keep most of the screen black. Build a star gate from violet stones, golden moving rings and two lanterns. Land the wizard, draw them into the gate and scatter a burst of icy stars. Tap to leap and light up ripples, or drag to steer and speed up the crossing. Ease towards my pointer and keep the wake connected, even if I change direction suddenly. Use a vertical route on a phone.\n\nPut everything in one offline HTML file. Draw original art. Respond to mouse and touch, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:290cc201bb01a59c34e10a24bfec57195d38fd322ffad9afd99c0e62bfc450fe"
+  "revision": "sha256:d4fe974b36c21070d0d84fce24b89994e298875d0be24d5fc849b1ba300c8401"
 }

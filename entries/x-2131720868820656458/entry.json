@@ -55,7 +55,7 @@
     {
       "choice": "flik",
       "status": "proposed",
-      "text": "Design a vivid ice bar shop with a fictional brand. Split huge slanted flavour names around a floating 3D ice bar. Separate the two halves with a burst of glossy juice, droplets, fruit and shell fragments. Show frost, a broken edge and a wooden stick. Make a bite button cut a scalloped notch and restore it. Let me switch between four flavours with the arrows, keys or miniature bars. Change the lettering, palette, filling, fruit and coating together. Include a local box where I can add and remove bars and see the total, with no checkout.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Design a vivid ice bar shop with a fictional brand. Split huge slanted flavour names around a floating 3D ice bar. Separate the two halves with a burst of glossy juice, droplets, fruit and shell fragments. Show frost, a broken edge and a wooden stick. Make a bite button cut a scalloped notch and restore it. Let me switch between four flavours with the arrows, keys or miniature bars. Change the lettering, palette, filling, fruit and coating together. Include a local box where I can add and remove bars and see the total, with no checkout.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:f99bd53f07e726dac35113cbf9429f54acbdda643d55122d36104121c7ed4fe6"
+  "revision": "sha256:ac0b521b4a591e00de74031e8ce4cce652b95afc97d807c48696569340750ef9"
 }

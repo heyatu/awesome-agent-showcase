@@ -55,7 +55,7 @@
     {
       "choice": "little-tug",
       "status": "proposed",
-      "text": "Make an original eighteen-second silent picture-book film. In a meadow a girl in a yellow cap loses the string of a fish kite. A black and white cat leaps across the village roofs to catch it. In the warm evening light the girl hugs the cat.\n\nUse brush streaks, broken pencil edges, paper grain and vivid gouache. Make the eyes follow the kite and blink. Change the girl’s smile to surprise, move her arm and flutter her scarf. Animate the cat’s paws, leap, landing and tail, then close both characters’ eyes as they settle together. Let the film loop. Include a pause control, tap to change shots and drag to scrub. Reframe the action for portrait screens.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Make an original eighteen-second silent picture-book film. In a meadow a girl in a yellow cap loses the string of a fish kite. A black and white cat leaps across the village roofs to catch it. In the warm evening light the girl hugs the cat.\n\nUse brush streaks, broken pencil edges, paper grain and vivid gouache. Make the eyes follow the kite and blink. Change the girl’s smile to surprise, move her arm and flutter her scarf. Animate the cat’s paws, leap, landing and tail, then close both characters’ eyes as they settle together. Let the film loop. Include a pause control, tap to change shots and drag to scrub. Reframe the action for portrait screens.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Give me one self-contained page.html that runs offline. Keep all artwork and code inline. Support mouse and touch. Pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:477ec9690563f280b0de337a5ae4ecda65c4531e9ec24ea176770b4624189cec"
+  "revision": "sha256:a57d27dfe42c2959ed5aa4a5aef33ca56114bc5f3ddc84cb700f904fb861f34e"
 }

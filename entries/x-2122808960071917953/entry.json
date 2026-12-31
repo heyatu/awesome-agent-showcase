@@ -55,7 +55,7 @@
     {
       "choice": "fleece",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nGive me a 3D sheep made from tiny beads of light against near-black. Open on a front portrait with a broad woolly forehead, warm grey cheeks, dark ears, bright eyes and a split dark nose. Build the fleece out of thousands of little coils. Shade every bead so I can see the direction and depth of the curls.\n\nMake the sheep breathe and turn its head a little. When I run a finger or the pointer through the wool, part the curls along the stroke, show a shadow underneath and keep the channel open while I press. Let the curls spring back over about a second when I lift my finger. Use a small two-column tool shelf at the lower left, centred on narrow screens. Give me Head and Full body views, with the particles scattering and gathering between them. Let me switch between Brush and Orbit to turn the sheep all the way around and scroll to zoom. Keep it silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nGive me a 3D sheep made from tiny beads of light against near-black. Open on a front portrait with a broad woolly forehead, warm grey cheeks, dark ears, bright eyes and a split dark nose. Build the fleece out of thousands of little coils. Shade every bead so I can see the direction and depth of the curls.\n\nMake the sheep breathe and turn its head a little. When I run a finger or the pointer through the wool, part the curls along the stroke, show a shadow underneath and keep the channel open while I press. Let the curls spring back over about a second when I lift my finger. Use a small two-column tool shelf at the lower left, centred on narrow screens. Give me Head and Full body views, with the particles scattering and gathering between them. Let me switch between Brush and Orbit to turn the sheep all the way around and scroll to zoom. Keep it silent.\n\nGive me a single offline HTML file with original artwork and code. Fit a phone or laptop without scrolling. Pause it when hidden and keep it still at rest if I prefer reduced motion. Show a useful message if WebGL is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:24c1abd0b5ad6cbd4a36a78c36a94a1ae0f8201a940e0b0317ba873ce5d2e93a"
+  "revision": "sha256:7bb3c369733b1c9bab74db4fbc3a9814cc94dcbe80f56a937518f7038fb96405"
 }

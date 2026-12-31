@@ -55,7 +55,7 @@
     {
       "choice": "sol-luna",
       "status": "proposed",
-      "text": "Create a single thick, pill-shaped rocker switch floating just above a tabletop. Show the bevel, contact shadow, central grip, perforated surface and fine luminous rim from a low diagonal angle. Build both the crescent and the sun out of characters. Project a moving field of ASCII light on the table. At night the light should pool in violet-blue on the left. In daylight it should turn warm gold on the right and brighten the entire room. Let a click, swipe or keyboard action rock the switch with a spring and send a ripple through the letters. Let the perspective follow the pointer slightly. Keep the view otherwise empty.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion.\n\nOpen the result when it is ready."
+      "text": "Create a single thick, pill-shaped rocker switch floating just above a tabletop. Show the bevel, contact shadow, central grip, perforated surface and fine luminous rim from a low diagonal angle. Build both the crescent and the sun out of characters. Project a moving field of ASCII light on the table. At night the light should pool in violet-blue on the left. In daylight it should turn warm gold on the right and brighten the entire room. Let a click, swipe or keyboard action rock the switch with a spring and send a ripple through the letters. Let the perspective follow the pointer slightly. Keep the view otherwise empty.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Make one self-contained HTML file that works offline on phones and desktops. Use original artwork and local system type. Support touch and mouse, pause when hidden and respect reduced motion."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:6c0cb72300683b5185841246eb399f172250646fc0a0e0230b80083f9543264c"
+  "revision": "sha256:756ea81cf4f9a6028a22a2f18e42e505fa54f7f14cc0e8e20fd7ed6a61531d52"
 }

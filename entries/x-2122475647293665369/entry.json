@@ -55,7 +55,7 @@
     {
       "choice": "submerged-chapel",
       "status": "proposed",
-      "text": "Create a floating, overgrown stone chapel above dark empty space, entirely in code. Build broken pointed arches from individual carved blocks, with clustered pillars, gold trim, a turquoise rose window and worn stairs that descend into a shallow green pool. Let roots curl over the rocks. Pack the ruins with trailing vines, tiny leaves, flowers, lilies and old trees. Use shafts of warm light, dappled shadows, flickering motes, a reflected ripple surface and a tiny traveller for scale. Begin with a slow orbit. Give me immediate horizontal and vertical drag control, smooth changes in camera angle, tap zoom and wheel zoom. Keep the view clear of panels and explanatory text.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+      "text": "Create a floating, overgrown stone chapel above dark empty space, entirely in code. Build broken pointed arches from individual carved blocks, with clustered pillars, gold trim, a turquoise rose window and worn stairs that descend into a shallow green pool. Let roots curl over the rocks. Pack the ruins with trailing vines, tiny leaves, flowers, lilies and old trees. Use shafts of warm light, dappled shadows, flickering motes, a reflected ripple surface and a tiny traveller for scale. Begin with a slow orbit. Give me immediate horizontal and vertical drag control, smooth changes in camera angle, tap zoom and wheel zoom. Keep the view clear of panels and explanatory text.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:1954a2fc592c04fad27e62e7f639e24e166a3f9a09a3f35e981fcbc448b99ed3"
+  "revision": "sha256:f04a33d680eb0ef42c39d4123b0b7f911791c5442a0114051a497458d8f1e161"
 }

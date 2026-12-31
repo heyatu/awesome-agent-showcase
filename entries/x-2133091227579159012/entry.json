@@ -55,7 +55,7 @@
     {
       "choice": "day-trip",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nIllustrate two paws in striped sleeves with star cuffs holding phones on speckled cream paper. Use uneven cobalt pen lines and touches of pink. Fill the upper phone with eight tiny prints from a day out, including a cat, a dog, a fish and a flower.\n\nA downward drag should tilt the phone. Move the prints towards the lip and spill them in uneven clusters. Let each turn, fall, bounce, nudge the pile, jolt the receiving phone and scatter little stars. Add a live count, a choice of one or two friends and a replay button. Demonstrate the pour while idle.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details.\n\nIllustrate two paws in striped sleeves with star cuffs holding phones on speckled cream paper. Use uneven cobalt pen lines and touches of pink. Fill the upper phone with eight tiny prints from a day out, including a cat, a dog, a fish and a flower.\n\nA downward drag should tilt the phone. Move the prints towards the lip and spill them in uneven clusters. Let each turn, fall, bounce, nudge the pile, jolt the receiving phone and scatter little stars. Add a live count, a choice of one or two friends and a replay button. Demonstrate the pour while idle.\n\nCreate all the artwork and text yourself. Put everything in one offline page.html without network calls or storage. Support touch and mouse. Pause when hidden, limit pixel density and honour reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:dc46f9286d9b7540da76d9e3a4e82790a6635cb85037cfe9897330ecd174dfdb"
+  "revision": "sha256:26be9958d1c4217391f531119ff676bf80695514c15145dca455d8e7c725a537"
 }

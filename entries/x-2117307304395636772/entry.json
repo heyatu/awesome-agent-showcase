@@ -55,7 +55,7 @@
     {
       "choice": "pip-parade",
       "status": "proposed",
-      "text": "Build it in a new folder inside the current project folder, and ask me before installing or loading anything.\n\nMake an interactive studio for 18 animated AI agent avatars. Use one inline JSON description for the original silhouettes, names, colours, appendages and expression choices. Put a large golden sprout character in the centre of a charcoal stage, with a small animated cast on both sides. Use simple glowing colours and bold cut-out eyes. Give the cast independent breathing, blinks and state timing. Show thinking dots, speaking bars with a moving mouth, sleeping z marks, and a joyful bounce. Let me pick an avatar, change its colour, choose a state, tap the hero to cycle states or shuffle the cast selection. Keep each avatar’s chosen colour until reload. Put the cast under the controls on phones.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop.\n\nOpen the result when it is ready."
+      "text": "Build it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet.\n\nMake an interactive studio for 18 animated AI agent avatars. Use one inline JSON description for the original silhouettes, names, colours, appendages and expression choices. Put a large golden sprout character in the centre of a charcoal stage, with a small animated cast on both sides. Use simple glowing colours and bold cut-out eyes. Give the cast independent breathing, blinks and state timing. Show thinking dots, speaking bars with a moving mouth, sleeping z marks, and a joyful bounce. Let me pick an avatar, change its colour, choose a state, tap the hero to cycle states or shuffle the cast selection. Keep each avatar’s chosen colour until reload. Put the cast under the controls on phones.\n\nDeliver a single self-contained page.html. Keep all artwork, data, styles and scripts inline. Use no network, storage or navigation. Support touch and mouse. Cap pixel density, pause when hidden and respect reduced motion. Check the layout on a phone and a desktop."
     }
   ],
   "action": {
@@ -76,5 +76,5 @@
     }
   ],
   "requirements": [],
-  "revision": "sha256:f3b3f343d7a384391f59fc21f235bc97ac852336b49be72942d57ec015316b2e"
+  "revision": "sha256:2ef5241956f5246bef9f381eb9311726db03ecf7e5dd2461f6f685a20e1d47c7"
 }

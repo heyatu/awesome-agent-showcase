@@ -55,7 +55,7 @@
     {
       "choice": "signal-studies",
       "status": "proposed",
-      "text": "Create a cinematic one-page site for an invented motion studio. In a pale blue glacial valley, put a tiny suited explorer in front of a brilliant vertical shaft. Suspend a pearl-grey cloud of many thousands of moving particles with an orange core in the light. Make it fold and morph between a crumpled shell, a looped knot and a moving helix. Scroll or drag to change the form and bring in each short editorial title. Add numbered study buttons, a next button, and a touch response that briefly scatters the points. Use empty space, dark modern lettering with an italic accent, fine dust and rock shadows. Keep the cloud active between interactions.\n\nBuild it in a new folder inside the current project folder, and ask me before installing or loading anything. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable.\n\nOpen the result when it is ready."
+      "text": "Create a cinematic one-page site for an invented motion studio. In a pale blue glacial valley, put a tiny suited explorer in front of a brilliant vertical shaft. Suspend a pearl-grey cloud of many thousands of moving particles with an orange core in the light. Make it fold and morph between a crumpled shell, a looped knot and a moving helix. Scroll or drag to change the form and bring in each short editorial title. Add numbered study buttons, a next button, and a touch response that briefly scatters the points. Use empty space, dark modern lettering with an italic accent, fine dust and rock shadows. Keep the cloud active between interactions.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet. Use no real contact details. Deliver one self-contained HTML file under 2 MiB with no network calls, storage or external assets. Test mouse and touch on desktop and phone. Pause when hidden, respect reduced motion and show a clear message if WebGL 2 is unavailable."
     }
   ],
   "action": {
@@ -78,5 +78,5 @@
   "requirements": [
     "WebGL 2"
   ],
-  "revision": "sha256:5eb4dc1deb7d7b5ce2a4d1311eb0163c3791721a2bcd839e52a29ef7daf88f15"
+  "revision": "sha256:7b6cf5b96257243664e3083a77e4f8eccf21fdd25e99dc4c6ff4e2d2ccefdfdd"
 }
