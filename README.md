@@ -120,9 +120,9 @@ Turn my portrait into a travel print with the colour photograph above a close-up
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129301464396763185/media/cover-still.webp"><img src="entries/x-2129301464396763185/media/cover.webp" alt="Interactive illustrated conference badge" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2129301464396763185?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129301464396763185/media/cover-still.webp"><img src="entries/x-2129301464396763185/media/cover.webp" alt="Interactive illustrated conference badge" width="100%"></picture></a>
 
-<p><strong>Interactive illustrated conference badge</strong><br>Mix portraits, stickers and colours on a swinging pass, then inspect the badge as a PNG.</p>
+<p><strong><a href="https://heyatu.com/market/x-2129301464396763185?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive illustrated conference badge</a></strong><br>Mix portraits, stickers and colours on a swinging pass, then inspect the badge as a PNG.</p>
 
 <p>via <a href="https://x.com/Defacedstudio/status/2129301464396763185">@Defacedstudio</a></p>
 
@@ -135,14 +135,16 @@ Hang an illustrated camp badge from a twisting clip. Let me mix four portraits w
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2129301464396763185?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130038396227858484/media/cover-still.webp"><img src="entries/x-2130038396227858484/media/cover.webp" alt="Live 3D to pixel art preview" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2130038396227858484?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130038396227858484/media/cover-still.webp"><img src="entries/x-2130038396227858484/media/cover.webp" alt="Live 3D to pixel art preview" width="100%"></picture></a>
 
-<p><strong>Live 3D to pixel art preview</strong><br>Turn a fox in a visor and compare its smooth face with a live 32 by 32 pixel sprite.</p>
+<p><strong><a href="https://heyatu.com/market/x-2130038396227858484?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Live 3D to pixel art preview</a></strong><br>Turn a fox in a visor and compare its smooth face with a live 32 by 32 pixel sprite.</p>
 
 <details>
 <summary>Brief</summary>
@@ -153,12 +155,14 @@ Render a fox courier twice from one turning model. Reduce one view to a 32 by 32
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2130038396227858484?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130866179321585677/media/cover-still.webp"><img src="entries/x-2130866179321585677/media/cover.webp" alt="Pixel stretch effect for photos" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2130866179321585677?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130866179321585677/media/cover-still.webp"><img src="entries/x-2130866179321585677/media/cover.webp" alt="Pixel stretch effect for photos" width="100%"></picture></a>
 
-<p><strong>Pixel stretch effect for photos</strong><br>Pull an orange into strips, shuffle the slices or open your own image and inspect the PNG.</p>
+<p><strong><a href="https://heyatu.com/market/x-2130866179321585677?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pixel stretch effect for photos</a></strong><br>Pull an orange into strips, shuffle the slices or open your own image and inspect the PNG.</p>
 
 <details>
 <summary>Brief</summary>
@@ -169,14 +173,16 @@ Build an image slicer with an orange as the sample. Stretch and shuffle uneven r
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2130866179321585677?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131543893795639654/media/cover-still.webp"><img src="entries/x-2131543893795639654/media/cover.webp" alt="3D packaging mockup: wrap a photo label" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2131543893795639654?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131543893795639654/media/cover-still.webp"><img src="entries/x-2131543893795639654/media/cover.webp" alt="3D packaging mockup: wrap a photo label" width="100%"></picture></a>
 
-<p><strong>3D packaging mockup: wrap a photo label</strong><br>Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.</p>
+<p><strong><a href="https://heyatu.com/market/x-2131543893795639654?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">3D packaging mockup: wrap a photo label</a></strong><br>Wrap a photo around a ready-made bottle, can or carton and turn it to check the seam.</p>
 
 <details>
 <summary>Brief</summary>
@@ -186,6 +192,8 @@ Wrap a local image around a preset bottle, can or carton. Give the viewer flat f
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2131543893795639654?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -220,9 +228,9 @@ Draw a swimming koi from ten thousand white points on a dark canvas. Let its tai
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103189256277815504/media/cover-still.webp"><img src="entries/x-2103189256277815504/media/cover.webp" alt="Voice sculpture: turn sound into stone" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2103189256277815504?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103189256277815504/media/cover-still.webp"><img src="entries/x-2103189256277815504/media/cover.webp" alt="Voice sculpture: turn sound into stone" width="100%"></picture></a>
 
-<p><strong>Voice sculpture: turn sound into stone</strong><br>Play a sample and watch dust form a stone. A local build can ask to use your microphone.</p>
+<p><strong><a href="https://heyatu.com/market/x-2103189256277815504?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Voice sculpture: turn sound into stone</a></strong><br>Play a sample and watch dust form a stone. A local build can ask to use your microphone.</p>
 
 <p>via <a href="https://x.com/neversitdull/status/2103189256277815504">@neversitdull</a></p>
 
@@ -234,6 +242,8 @@ Shape a rotating mineral from the level and length of a sound. Pulse the dust, f
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2103189256277815504?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -260,9 +270,9 @@ A web page for an achievement unlocked: a trophy badge springs onto the screen, 
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103724883301814408/media/cover-still.webp"><img src="entries/x-2103724883301814408/media/cover.webp" alt="Interactive treasure chest animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2103724883301814408?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2103724883301814408/media/cover-still.webp"><img src="entries/x-2103724883301814408/media/cover.webp" alt="Interactive treasure chest animation" width="100%"></picture></a>
 
-<p><strong>Interactive treasure chest animation</strong><br>Open three chests and collect one, two or three reward cards as the light show grows.</p>
+<p><strong><a href="https://heyatu.com/market/x-2103724883301814408?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive treasure chest animation</a></strong><br>Open three chests and collect one, two or three reward cards as the light show grows.</p>
 
 <p>via <a href="https://x.com/op7418/status/2103724883301814408">@op7418</a></p>
 
@@ -274,6 +284,8 @@ Build three hinged treasure chests with increasingly strong opening effects. Cha
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2103724883301814408?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -300,9 +312,9 @@ A ten-second product promo that plays in the browser, built from three named cam
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119097166191096197/media/cover-still.webp"><img src="entries/x-2119097166191096197/media/cover.webp" alt="360° camera roll shot over a crossing" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2119097166191096197?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2119097166191096197/media/cover-still.webp"><img src="entries/x-2119097166191096197/media/cover.webp" alt="360° camera roll shot over a crossing" width="100%"></picture></a>
 
-<p><strong>360° camera roll shot over a crossing</strong><br>Scrub through a full camera roll from wet pavement to a view above a neon crossing.</p>
+<p><strong><a href="https://heyatu.com/market/x-2119097166191096197?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">360° camera roll shot over a crossing</a></strong><br>Scrub through a full camera roll from wet pavement to a view above a neon crossing.</p>
 
 <p>via <a href="https://x.com/simranrambles/status/2119097166191096197">@simranrambles</a></p>
 
@@ -314,6 +326,8 @@ Take a camera from a rainy crossroads to an overhead view in one full roll. Let 
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2119097166191096197?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -362,9 +376,9 @@ Make a wide pill-shaped volume slider in the browser whose knob is a glass bead 
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122095074968469720/media/cover-still.webp"><img src="entries/x-2122095074968469720/media/cover.webp" alt="Hand-painted animation in code" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122095074968469720?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122095074968469720/media/cover-still.webp"><img src="entries/x-2122095074968469720/media/cover.webp" alt="Hand-painted animation in code" width="100%"></picture></a>
 
-<p><strong>Hand-painted animation in code</strong><br>Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122095074968469720?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Hand-painted animation in code</a></strong><br>Follow a runaway fish kite over the roofs, or scrub back to see a cat make the leap.</p>
 
 <p>via <a href="https://x.com/chetaslua/status/2122095074968469720">@chetaslua</a></p>
 
@@ -377,12 +391,14 @@ Animate a wordless rescue in three painted shots. Follow a kite string from a ch
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122095074968469720?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122163779471569261/media/cover-still.webp"><img src="entries/x-2122163779471569261/media/cover.webp" alt="Coffee motion graphics advert" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122163779471569261?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122163779471569261/media/cover-still.webp"><img src="entries/x-2122163779471569261/media/cover.webp" alt="Coffee motion graphics advert" width="100%"></picture></a>
 
-<p><strong>Coffee motion graphics advert</strong><br>Scrub through an eight-second coffee advert or tap above the ruler to skip to the next beat.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122163779471569261?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Coffee motion graphics advert</a></strong><br>Scrub through an eight-second coffee advert or tap above the ruler to skip to the next beat.</p>
 
 <p>via <a href="https://x.com/Toarukanshiin/status/2122163779471569261">@Toarukanshiin</a></p>
 
@@ -395,14 +411,16 @@ Roast a close-up bean, drop small groups into a folding mailer and cut to coffee
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122163779471569261?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122416618177479147/media/cover-still.webp"><img src="entries/x-2122416618177479147/media/cover.webp" alt="Isometric pixel art farm in four seasons" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122416618177479147?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122416618177479147/media/cover-still.webp"><img src="entries/x-2122416618177479147/media/cover.webp" alt="Isometric pixel art farm in four seasons" width="100%"></picture></a>
 
-<p><strong>Isometric pixel art farm in four seasons</strong><br>Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122416618177479147?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Isometric pixel art farm in four seasons</a></strong><br>Spin a miniature farm and watch blossom, apples, autumn leaves and snow sweep over it.</p>
 
 <p>via <a href="https://x.com/gamemangaanime/status/2122416618177479147">@gamemangaanime</a></p>
 
@@ -415,12 +433,14 @@ Turn a small farm on a square of earth. Sweep each new season across the barn, t
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122416618177479147?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122475647293665369/media/cover-still.webp"><img src="entries/x-2122475647293665369/media/cover.webp" alt="Interactive 3D overgrown ruins in WebGL" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122475647293665369?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122475647293665369/media/cover-still.webp"><img src="entries/x-2122475647293665369/media/cover.webp" alt="Interactive 3D overgrown ruins in WebGL" width="100%"></picture></a>
 
-<p><strong>Interactive 3D overgrown ruins in WebGL</strong><br>Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122475647293665369?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive 3D overgrown ruins in WebGL</a></strong><br>Orbit a broken chapel, zoom in on the rose window and follow a traveller through the pool.</p>
 
 <p>via <a href="https://x.com/eddietree/status/2122475647293665369">@eddietree</a></p>
 
@@ -433,14 +453,16 @@ Build a ruined chapel from separate stone blocks. Wind roots over the steps, han
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122475647293665369?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122808960071917953/media/cover-still.webp"><img src="entries/x-2122808960071917953/media/cover.webp" alt="Brushable particle fur on a 3D sheep" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122808960071917953?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122808960071917953/media/cover-still.webp"><img src="entries/x-2122808960071917953/media/cover.webp" alt="Brushable particle fur on a 3D sheep" width="100%"></picture></a>
 
-<p><strong>Brushable particle fur on a 3D sheep</strong><br>Part a sheep’s curls with a brush, hold the gap open and watch the wool spring back.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122808960071917953?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Brushable particle fur on a 3D sheep</a></strong><br>Part a sheep’s curls with a brush, hold the gap open and watch the wool spring back.</p>
 
 <p>via <a href="https://x.com/klausbrave/status/2122808960071917953">@klausbrave</a></p>
 
@@ -452,6 +474,8 @@ Shape a sheep from coiled strings of light. Let a brush part the wool and push b
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2122808960071917953?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -582,9 +606,9 @@ Build a 14-second, 13-cut Swiss-editorial kinetic motion reel in a single web pa
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123198696867373386/media/cover-still.webp"><img src="entries/x-2123198696867373386/media/cover.webp" alt="Pixel art wizard portal animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123198696867373386?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123198696867373386/media/cover-still.webp"><img src="entries/x-2123198696867373386/media/cover.webp" alt="Pixel art wizard portal animation" width="100%"></picture></a>
 
-<p><strong>Pixel art wizard portal animation</strong><br>Steer a wizard across dark water and leave a glowing wake on the way to a violet gate.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123198696867373386?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pixel art wizard portal animation</a></strong><br>Steer a wizard across dark water and leave a glowing wake on the way to a violet gate.</p>
 
 <p>via <a href="https://x.com/JungleSilicon/status/2123198696867373386">@JungleSilicon</a></p>
 
@@ -596,6 +620,8 @@ Guide a small wizard over black water. Reveal the surface only in the wake, then
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2123198696867373386?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -622,9 +648,9 @@ Make a looping Three.js render of a deep-sea creature built from glowing particl
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123259795172212871/media/cover-still.webp"><img src="entries/x-2123259795172212871/media/cover.webp" alt="Particle butterfly animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123259795172212871?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123259795172212871/media/cover-still.webp"><img src="entries/x-2123259795172212871/media/cover.webp" alt="Particle butterfly animation" width="100%"></picture></a>
 
-<p><strong>Particle butterfly animation</strong><br>Turn a glowing butterfly and send its wings through four forms in a stream of sparks.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123259795172212871?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Particle butterfly animation</a></strong><br>Turn a glowing butterfly and send its wings through four forms in a stream of sparks.</p>
 
 <p>via <a href="https://x.com/thtbee_/status/2123259795172212871">@thtbee_</a></p>
 
@@ -637,14 +663,16 @@ Make a butterfly from points of light. Turn it by dragging and carry the sparks 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2123259795172212871?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123628651623120901/media/cover-still.webp"><img src="entries/x-2123628651623120901/media/cover.webp" alt="Dada collage animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123628651623120901?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123628651623120901/media/cover-still.webp"><img src="entries/x-2123628651623120901/media/cover.webp" alt="Dada collage animation" width="100%"></picture></a>
 
-<p><strong>Dada collage animation</strong><br>Cut a flying fish into paper scraps and watch nine words settle into a three-line poem.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123628651623120901?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Dada collage animation</a></strong><br>Cut a flying fish into paper scraps and watch nine words settle into a three-line poem.</p>
 
 <p>via <a href="https://x.com/guanmo_ai/status/2123628651623120901">@guanmo_ai</a></p>
 
@@ -657,12 +685,14 @@ Make a flying fish from torn type, gears and one large eye. Cut through it with 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2123628651623120901?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124205976039641381/media/cover-still.webp"><img src="entries/x-2124205976039641381/media/cover.webp" alt="Interactive pixel art surfing wave" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2124205976039641381?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124205976039641381/media/cover-still.webp"><img src="entries/x-2124205976039641381/media/cover.webp" alt="Interactive pixel art surfing wave" width="100%"></picture></a>
 
-<p><strong>Interactive pixel art surfing wave</strong><br>Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.</p>
+<p><strong><a href="https://heyatu.com/market/x-2124205976039641381?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive pixel art surfing wave</a></strong><br>Drag the crest higher and watch a tiny surfer ride the curl as it breaks into foam.</p>
 
 <p>via <a href="https://x.com/nocanwin/status/2124205976039641381">@nocanwin</a></p>
 
@@ -675,14 +705,16 @@ Draw a side view of a pixel wave with a hollow curl. Let a drag change its heigh
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2124205976039641381?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124274671592042582/media/cover-still.webp"><img src="entries/x-2124274671592042582/media/cover.webp" alt="Interactive musical flower" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2124274671592042582?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124274671592042582/media/cover-still.webp"><img src="entries/x-2124274671592042582/media/cover.webp" alt="Interactive musical flower" width="100%"></picture></a>
 
-<p><strong>Interactive musical flower</strong><br>Brush twelve glowing petals to play bell tones or let a melody open the bloom note by note.</p>
+<p><strong><a href="https://heyatu.com/market/x-2124274671592042582?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive musical flower</a></strong><br>Brush twelve glowing petals to play bell tones or let a melody open the bloom note by note.</p>
 
 <p>via <a href="https://x.com/gruffwashere/status/2124274671592042582">@gruffwashere</a></p>
 
@@ -694,6 +726,8 @@ Give a luminous flower twelve playable outer petals. Light each one as its note 
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2124274671592042582?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -720,9 +754,9 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128659387103445054/media/cover-still.webp"><img src="entries/x-2128659387103445054/media/cover.webp" alt="Animated pixel art scenes in code" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2128659387103445054?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128659387103445054/media/cover-still.webp"><img src="entries/x-2128659387103445054/media/cover.webp" alt="Animated pixel art scenes in code" width="100%"></picture></a>
 
-<p><strong>Animated pixel art scenes in code</strong><br>Tap between a sunset harbour, a glowing reef and a snowy railway, all drawn in code.</p>
+<p><strong><a href="https://heyatu.com/market/x-2128659387103445054?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Animated pixel art scenes in code</a></strong><br>Tap between a sunset harbour, a glowing reef and a snowy railway, all drawn in code.</p>
 
 <p>via <a href="https://x.com/xikhar/status/2128659387103445054">@xikhar</a></p>
 
@@ -735,12 +769,14 @@ Make three living pixel backdrops. Send a sail through the harbour, shine a subm
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2128659387103445054?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129317488941048166/media/cover-still.webp"><img src="entries/x-2129317488941048166/media/cover.webp" alt="Paper cut animation of the Odyssey" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2129317488941048166?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129317488941048166/media/cover-still.webp"><img src="entries/x-2129317488941048166/media/cover.webp" alt="Paper cut animation of the Odyssey" width="100%"></picture></a>
 
-<p><strong>Paper cut animation of the Odyssey</strong><br>Move through three paper scenes as waves curl, a siren spreads a wing and Scylla strikes.</p>
+<p><strong><a href="https://heyatu.com/market/x-2129317488941048166?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Paper cut animation of the Odyssey</a></strong><br>Move through three paper scenes as waves curl, a siren spreads a wing and Scylla strikes.</p>
 
 <p>via <a href="https://x.com/xikhar/status/2129317488941048166">@xikhar</a></p>
 
@@ -753,14 +789,16 @@ Stage three sea encounters from the Odyssey with thick paper edges, sideways sha
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2129317488941048166?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130428803029574082/media/cover-still.webp"><img src="entries/x-2130428803029574082/media/cover.webp" alt="ASCII art terminal startup animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2130428803029574082?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130428803029574082/media/cover-still.webp"><img src="entries/x-2130428803029574082/media/cover.webp" alt="ASCII art terminal startup animation" width="100%"></picture></a>
 
-<p><strong>ASCII art terminal startup animation</strong><br>Type moth, orbit or peaks to gather loose characters into a picture above a blinking prompt.</p>
+<p><strong><a href="https://heyatu.com/market/x-2130428803029574082?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">ASCII art terminal startup animation</a></strong><br>Type moth, orbit or peaks to gather loose characters into a picture above a blinking prompt.</p>
 
 <details>
 <summary>Brief</summary>
@@ -771,12 +809,14 @@ Draw three terminal openings from loose characters. Let me type each scene name 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2130428803029574082?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132365380706267155/media/cover-still.webp"><img src="entries/x-2132365380706267155/media/cover.webp" alt="Watercolour painting animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2132365380706267155?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132365380706267155/media/cover-still.webp"><img src="entries/x-2132365380706267155/media/cover.webp" alt="Watercolour painting animation" width="100%"></picture></a>
 
-<p><strong>Watercolour painting animation</strong><br>Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.</p>
+<p><strong><a href="https://heyatu.com/market/x-2132365380706267155?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Watercolour painting animation</a></strong><br>Choose a seaside charm and watch washes, pencil marks and flecks of crayon build up on paper.</p>
 
 <p>via <a href="https://x.com/x1kron/status/2132365380706267155">@x1kron</a></p>
 
@@ -789,14 +829,16 @@ Paint eight tiny seaside studies in stages. Sweep colour across the paper, pool 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2132365380706267155?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2133091227579159012/media/cover-still.webp"><img src="entries/x-2133091227579159012/media/cover.webp" alt="Tilt-to-share photo animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2133091227579159012?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2133091227579159012/media/cover-still.webp"><img src="entries/x-2133091227579159012/media/cover.webp" alt="Tilt-to-share photo animation" width="100%"></picture></a>
 
-<p><strong>Tilt-to-share photo animation</strong><br>Drag one illustrated phone down and watch eight tiny pictures tumble into the next.</p>
+<p><strong><a href="https://heyatu.com/market/x-2133091227579159012?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Tilt-to-share photo animation</a></strong><br>Drag one illustrated phone down and watch eight tiny pictures tumble into the next.</p>
 
 <p>via <a href="https://x.com/Samritha22/status/2133091227579159012">@Samritha22</a></p>
 
@@ -809,12 +851,14 @@ Draw two paws holding phones and let a downward pull pour tiny prints from one t
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2133091227579159012?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135014938406191312/media/cover-still.webp"><img src="entries/x-2135014938406191312/media/cover.webp" alt="Y2K commercial animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2135014938406191312?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135014938406191312/media/cover-still.webp"><img src="entries/x-2135014938406191312/media/cover.webp" alt="Y2K commercial animation" width="100%"></picture></a>
 
-<p><strong>Y2K commercial animation</strong><br>Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.</p>
+<p><strong><a href="https://heyatu.com/market/x-2135014938406191312?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Y2K commercial animation</a></strong><br>Tap a pocket CD player to change its colour between gold headlines and spinning star wipes.</p>
 
 <p>via <a href="https://x.com/esrhengwu/status/2135014938406191312">@esrhengwu</a></p>
 
@@ -827,14 +871,16 @@ Make a silent shopping-channel spot for a pocket CD player with bevelled type, f
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2135014938406191312?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135600674603778243/media/cover-still.webp"><img src="entries/x-2135600674603778243/media/cover.webp" alt="Interactive pixel art potion shelf" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2135600674603778243?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2135600674603778243/media/cover-still.webp"><img src="entries/x-2135600674603778243/media/cover.webp" alt="Interactive pixel art potion shelf" width="100%"></picture></a>
 
-<p><strong>Interactive pixel art potion shelf</strong><br>Tap one of sixty potion bottles or sweep across a shelf to stir the glowing liquid.</p>
+<p><strong><a href="https://heyatu.com/market/x-2135600674603778243?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive pixel art potion shelf</a></strong><br>Tap one of sixty potion bottles or sweep across a shelf to stir the glowing liquid.</p>
 
 <p>via <a href="https://x.com/peko1487584/status/2135600674603778243">@peko1487584</a></p>
 
@@ -847,12 +893,14 @@ Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2135600674603778243?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137832156403818792/media/cover-still.webp"><img src="entries/x-2137832156403818792/media/cover.webp" alt="Point cloud animation of a riverside park" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137832156403818792/media/cover-still.webp"><img src="entries/x-2137832156403818792/media/cover.webp" alt="Point cloud animation of a riverside park" width="100%"></picture></a>
 
-<p><strong>Point cloud animation of a riverside park</strong><br>Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.</p>
+<p><strong><a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Point cloud animation of a riverside park</a></strong><br>Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.</p>
 
 <p>via <a href="https://x.com/simonxxoo/status/2137832156403818792">@simonxxoo</a></p>
 
@@ -864,6 +912,8 @@ Make a river island out of coloured specks. Sweep them into place in bands, let 
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -959,9 +1009,9 @@ Build a beige boarding pass scanner that reads a pass as I drag it through the s
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2100290836915171470/media/cover-still.webp"><img src="entries/x-2100290836915171470/media/cover.webp" alt="Monochrome pixel art: a wizard’s journey" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2100290836915171470?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2100290836915171470/media/cover-still.webp"><img src="entries/x-2100290836915171470/media/cover.webp" alt="Monochrome pixel art: a wizard’s journey" width="100%"></picture></a>
 
-<p><strong>Monochrome pixel art: a wizard’s journey</strong><br>Guide a wizard past pines, a village well and a river bridge in a grainy printed world.</p>
+<p><strong><a href="https://heyatu.com/market/x-2100290836915171470?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Monochrome pixel art: a wizard’s journey</a></strong><br>Guide a wizard past pines, a village well and a river bridge in a grainy printed world.</p>
 
 <details>
 <summary>Brief</summary>
@@ -971,6 +1021,8 @@ Draw a grey valley with halftone grass, pine shadows and a timber village. Follo
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2100290836915171470?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -997,9 +1049,9 @@ A web page with a friendly flat cartoon character whose eyes and head turn smoot
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2108109442101182633/media/cover-still.webp"><img src="entries/x-2108109442101182633/media/cover.webp" alt="Interactive envelope opening animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2108109442101182633?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2108109442101182633/media/cover-still.webp"><img src="entries/x-2108109442101182633/media/cover.webp" alt="Interactive envelope opening animation" width="100%"></picture></a>
 
-<p><strong>Interactive envelope opening animation</strong><br>Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.</p>
+<p><strong><a href="https://heyatu.com/market/x-2108109442101182633?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive envelope opening animation</a></strong><br>Flip through eleven stamped envelopes, lift a flap and unfold a letter from the early 1980s.</p>
 
 <p>via <a href="https://x.com/raffiki_art/status/2108109442101182633">@raffiki_art</a></p>
 
@@ -1011,6 +1063,8 @@ Fill a drawer with eleven fictional letters. Snap the middle envelope flat, turn
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2108109442101182633?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -1037,9 +1091,9 @@ Fix the spacing of an existing app and change nothing else. Set the sidebar widt
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2117307304395636772/media/cover-still.webp"><img src="entries/x-2117307304395636772/media/cover.webp" alt="Animated AI agent avatars" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2117307304395636772?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2117307304395636772/media/cover-still.webp"><img src="entries/x-2117307304395636772/media/cover.webp" alt="Animated AI agent avatars" width="100%"></picture></a>
 
-<p><strong>Animated AI agent avatars</strong><br>Pick one of eighteen characters, change its colour and see how it thinks, talks or sleeps.</p>
+<p><strong><a href="https://heyatu.com/market/x-2117307304395636772?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Animated AI agent avatars</a></strong><br>Pick one of eighteen characters, change its colour and see how it thinks, talks or sleeps.</p>
 
 <p>via <a href="https://x.com/dom_scholz/status/2117307304395636772">@dom_scholz</a></p>
 
@@ -1052,12 +1106,14 @@ Design eighteen little characters with distinct silhouettes. Give each a speakin
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2117307304395636772?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2121982812660379844/media/cover-still.webp"><img src="entries/x-2121982812660379844/media/cover.webp" alt="Equal-pieces slicing game" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2121982812660379844?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2121982812660379844/media/cover-still.webp"><img src="entries/x-2121982812660379844/media/cover.webp" alt="Equal-pieces slicing game" width="100%"></picture></a>
 
-<p><strong>Equal-pieces slicing game</strong><br>Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.</p>
+<p><strong><a href="https://heyatu.com/market/x-2121982812660379844?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Equal-pieces slicing game</a></strong><br>Swipe through a roll or time the cleaver, then see how close each slice comes to 20%.</p>
 
 <p>via <a href="https://x.com/mudassar6969/status/2121982812660379844">@mudassar6969</a></p>
 
@@ -1069,6 +1125,8 @@ Make a game of cutting a roll into fifths without guides. Accept a swipe or time
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2121982812660379844?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -1095,9 +1153,9 @@ A gentle browser game where a child and a dog walk home across several scenes. N
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122157218875220289/media/cover-still.webp"><img src="entries/x-2122157218875220289/media/cover.webp" alt="Interactive particle hero section" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122157218875220289?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122157218875220289/media/cover-still.webp"><img src="entries/x-2122157218875220289/media/cover.webp" alt="Interactive particle hero section" width="100%"></picture></a>
 
-<p><strong>Interactive particle hero section</strong><br>Scroll through a shell, knot and helix suspended in a beam above a lone explorer.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122157218875220289?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive particle hero section</a></strong><br>Scroll through a shell, knot and helix suspended in a beam above a lone explorer.</p>
 
 <p>via <a href="https://x.com/MarceloDesignX/status/2122157218875220289">@MarceloDesignX</a></p>
 
@@ -1110,14 +1168,16 @@ Design a studio opening screen with a beam in an icy valley. Morph a particle cl
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122157218875220289?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122280835059720684/media/cover-still.webp"><img src="entries/x-2122280835059720684/media/cover.webp" alt="Sprite stacking sailing game" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122280835059720684?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122280835059720684/media/cover-still.webp"><img src="entries/x-2122280835059720684/media/cover.webp" alt="Sprite stacking sailing game" width="100%"></picture></a>
 
-<p><strong>Sprite stacking sailing game</strong><br>Steer a two-sailed boat between islands and switch on the lighthouse at nightfall.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122280835059720684?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Sprite stacking sailing game</a></strong><br>Steer a two-sailed boat between islands and switch on the lighthouse at nightfall.</p>
 
 <p>via <a href="https://x.com/cfenghub/status/2122280835059720684">@cfenghub</a></p>
 
@@ -1130,12 +1190,14 @@ Stack thin horizontal drawings into a turning sailboat. Let me steer around wood
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122280835059720684?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122433522166124616/media/cover-still.webp"><img src="entries/x-2122433522166124616/media/cover.webp" alt="Rubber hose UI animations" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122433522166124616?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122433522166124616/media/cover-still.webp"><img src="entries/x-2122433522166124616/media/cover.webp" alt="Rubber hose UI animations" width="100%"></picture></a>
 
-<p><strong>Rubber hose UI animations</strong><br>Switch on a cartoon clock, fly a tiny plane and try four more controls on a worn playbill.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122433522166124616?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Rubber hose UI animations</a></strong><br>Switch on a cartoon clock, fly a tiny plane and try four more controls on a worn playbill.</p>
 
 <p>via <a href="https://x.com/crtvTeknologist/status/2122433522166124616">@crtvTeknologist</a></p>
 
@@ -1148,14 +1210,16 @@ Turn six controls into bendy cartoon performers. Let me change the tempo, move a
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122433522166124616?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122545121447047292/media/cover-still.webp"><img src="entries/x-2122545121447047292/media/cover.webp" alt="Day and night toggle switch animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122545121447047292?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122545121447047292/media/cover-still.webp"><img src="entries/x-2122545121447047292/media/cover.webp" alt="Day and night toggle switch animation" width="100%"></picture></a>
 
-<p><strong>Day and night toggle switch animation</strong><br>Rock a switch to send violet moonlight or golden sunlight across a tabletop in tiny letters.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122545121447047292?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Day and night toggle switch animation</a></strong><br>Rock a switch to send violet moonlight or golden sunlight across a tabletop in tiny letters.</p>
 
 <p>via <a href="https://x.com/MarceloDesignX/status/2122545121447047292">@MarceloDesignX</a></p>
 
@@ -1168,12 +1232,14 @@ Make a thick rocker switch pivot between moon and sun. Scatter tiny letters thro
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122545121447047292?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122798311279108476/media/cover-still.webp"><img src="entries/x-2122798311279108476/media/cover.webp" alt="2D water effects for a pixel art pond" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122798311279108476?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122798311279108476/media/cover-still.webp"><img src="entries/x-2122798311279108476/media/cover.webp" alt="2D water effects for a pixel art pond" width="100%"></picture></a>
 
-<p><strong>2D water effects for a pixel art pond</strong><br>Drag a divider over one pond to compare flat teal water with foam, ripples and duck wakes.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122798311279108476?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">2D water effects for a pixel art pond</a></strong><br>Drag a divider over one pond to compare flat teal water with foam, ripples and duck wakes.</p>
 
 <p>via <a href="https://x.com/daniildesigns/status/2122798311279108476">@daniildesigns</a></p>
 
@@ -1186,14 +1252,16 @@ Give one forest pond two finishes on a sliding divider. Keep the ducks in place 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2122798311279108476?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123072990359232690/media/cover-still.webp"><img src="entries/x-2123072990359232690/media/cover.webp" alt="Pixel art off-road truck game" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123072990359232690?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123072990359232690/media/cover-still.webp"><img src="entries/x-2123072990359232690/media/cover.webp" alt="Pixel art off-road truck game" width="100%"></picture></a>
 
-<p><strong>Pixel art off-road truck game</strong><br>Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123072990359232690?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pixel art off-road truck game</a></strong><br>Accelerate over a canyon ramp, splash into a ford and reverse up the wet slope.</p>
 
 <p>via <a href="https://x.com/Lokastaz/status/2123072990359232690">@Lokastaz</a></p>
 
@@ -1206,12 +1274,14 @@ Build a canyon driving loop with a ramp, loose crates and a river crossing. Spri
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2123072990359232690?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123075963965898864/media/cover-still.webp"><img src="entries/x-2123075963965898864/media/cover.webp" alt="Ink wash sword fighting game" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123075963965898864?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123075963965898864/media/cover-still.webp"><img src="entries/x-2123075963965898864/media/cover.webp" alt="Ink wash sword fighting game" width="100%"></picture></a>
 
-<p><strong>Ink wash sword fighting game</strong><br>Steer a lone fighter through a crowd on a misty summit and time a sweeping sword cut.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123075963965898864?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Ink wash sword fighting game</a></strong><br>Steer a lone fighter through a crowd on a misty summit and time a sweeping sword cut.</p>
 
 <p>via <a href="https://x.com/coldmountainlab/status/2123075963965898864">@coldmountainlab</a></p>
 
@@ -1223,6 +1293,8 @@ Stage a sword fight on a misty summit. Let me steer through approaching guards a
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2123075963965898864?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -1249,9 +1321,9 @@ A browser tool for packaging mockups: choose a box shape and size, put a picture
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123123459215724551/media/cover-still.webp"><img src="entries/x-2123123459215724551/media/cover.webp" alt="Line drawing on scroll for a portfolio" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2123123459215724551?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2123123459215724551/media/cover-still.webp"><img src="entries/x-2123123459215724551/media/cover.webp" alt="Line drawing on scroll for a portfolio" width="100%"></picture></a>
 
-<p><strong>Line drawing on scroll for a portfolio</strong><br>Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.</p>
+<p><strong><a href="https://heyatu.com/market/x-2123123459215724551?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Line drawing on scroll for a portfolio</a></strong><br>Scroll to draw a blue path through a portrait and three projects, then reverse to erase it.</p>
 
 <p>via <a href="https://x.com/gregskril/status/2123123459215724551">@gregskril</a></p>
 
@@ -1263,6 +1335,8 @@ Connect a portrait, lighthouse, tram map and garden print with one unbroken blue
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2123123459215724551?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -1331,9 +1405,9 @@ Make a dark phone wallet in the browser whose graphite card freezes under needle
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124602363612950907/media/cover-still.webp"><img src="entries/x-2124602363612950907/media/cover.webp" alt="Boids flocking simulation at sunset" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2124602363612950907?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124602363612950907/media/cover-still.webp"><img src="entries/x-2124602363612950907/media/cover.webp" alt="Boids flocking simulation at sunset" width="100%"></picture></a>
 
-<p><strong>Boids flocking simulation at sunset</strong><br>Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.</p>
+<p><strong><a href="https://heyatu.com/market/x-2124602363612950907?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Boids flocking simulation at sunset</a></strong><br>Tap near 28 swallows to scatter them, then watch smaller groups join up over the lake.</p>
 
 <p>via <a href="https://x.com/asynkimo/status/2124602363612950907">@asynkimo</a></p>
 
@@ -1346,14 +1420,16 @@ Guide three groups of swallows along moving paths and let each bird steer with i
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2124602363612950907?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124714808779972850/media/cover-still.webp"><img src="entries/x-2124714808779972850/media/cover.webp" alt="Animated UI icons: motion timing grid" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2124714808779972850?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2124714808779972850/media/cover-still.webp"><img src="entries/x-2124714808779972850/media/cover.webp" alt="Animated UI icons: motion timing grid" width="100%"></picture></a>
 
-<p><strong>Animated UI icons: motion timing grid</strong><br>Replay any of 24 animated icons or slow the grid to see how each one settles.</p>
+<p><strong><a href="https://heyatu.com/market/x-2124714808779972850?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Animated UI icons: motion timing grid</a></strong><br>Replay any of 24 animated icons or slow the grid to see how each one settles.</p>
 
 <p>via <a href="https://x.com/guanmo_ai/status/2124714808779972850">@guanmo_ai</a></p>
 
@@ -1366,12 +1442,14 @@ Build a grid of 24 monochrome icons with individual replay and shared speed cont
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2124714808779972850?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2125888104347410794/media/cover-still.webp"><img src="entries/x-2125888104347410794/media/cover.webp" alt="Interactive rainy 3D city diorama" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2125888104347410794?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2125888104347410794/media/cover-still.webp"><img src="entries/x-2125888104347410794/media/cover.webp" alt="Interactive rainy 3D city diorama" width="100%"></picture></a>
 
-<p><strong>Interactive rainy 3D city diorama</strong><br>Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.</p>
+<p><strong><a href="https://heyatu.com/market/x-2125888104347410794?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive rainy 3D city diorama</a></strong><br>Follow a monorail through a hillside tower, switch to snow and pull the city apart in layers.</p>
 
 <p>via <a href="https://x.com/FiniYang/status/2125888104347410794">@FiniYang</a></p>
 
@@ -1384,14 +1462,16 @@ Model a hillside street with two railways, lanterns and wet reflections. Let me 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2125888104347410794?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128203597745934750/media/cover-still.webp"><img src="entries/x-2128203597745934750/media/cover.webp" alt="Dither wave transition for status cards" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2128203597745934750?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2128203597745934750/media/cover-still.webp"><img src="entries/x-2128203597745934750/media/cover.webp" alt="Dither wave transition for status cards" width="100%"></picture></a>
 
-<p><strong>Dither wave transition for status cards</strong><br>Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.</p>
+<p><strong><a href="https://heyatu.com/market/x-2128203597745934750?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Dither wave transition for status cards</a></strong><br>Tap a train ticket, a mix or a listening room to sweep coloured dots across its controls.</p>
 
 <p>via <a href="https://x.com/_crisjav/status/2128203597745934750">@_crisjav</a></p>
 
@@ -1404,12 +1484,14 @@ Use expanding arches of coloured dots to change a ticket and an export panel. Sw
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2128203597745934750?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129857500765671640/media/cover-still.webp"><img src="entries/x-2129857500765671640/media/cover.webp" alt="Pixel menu transition with a cartoon face" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2129857500765671640?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2129857500765671640/media/cover-still.webp"><img src="entries/x-2129857500765671640/media/cover.webp" alt="Pixel menu transition with a cartoon face" width="100%"></picture></a>
 
-<p><strong>Pixel menu transition with a cartoon face</strong><br>Tap the rabbit’s face to cycle expressions, or open MENU and choose Grin, Dizzy or Howl.</p>
+<p><strong><a href="https://heyatu.com/market/x-2129857500765671640?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pixel menu transition with a cartoon face</a></strong><br>Tap the rabbit’s face to cycle expressions, or open MENU and choose Grin, Dizzy or Howl.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1420,14 +1502,16 @@ Open an expression menu in a flurry of square blocks. Shift a cartoon rabbit asi
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2129857500765671640?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130292910633738611/media/cover-still.webp"><img src="entries/x-2130292910633738611/media/cover.webp" alt="Card stack shuffle animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2130292910633738611?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130292910633738611/media/cover-still.webp"><img src="entries/x-2130292910633738611/media/cover.webp" alt="Card stack shuffle animation" width="100%"></picture></a>
 
-<p><strong>Card stack shuffle animation</strong><br>Swipe a card to bring another to the front, switch layouts or tap to inspect a design.</p>
+<p><strong><a href="https://heyatu.com/market/x-2130292910633738611?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Card stack shuffle animation</a></strong><br>Swipe a card to bring another to the front, switch layouts or tap to inspect a design.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1438,12 +1522,14 @@ Animate twelve illustrated business cards between a stack, wave, index, ring and
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2130292910633738611?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130301247358116017/media/cover-still.webp"><img src="entries/x-2130301247358116017/media/cover.webp" alt="Jigsaw puzzle completion animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2130301247358116017?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2130301247358116017/media/cover-still.webp"><img src="entries/x-2130301247358116017/media/cover.webp" alt="Jigsaw puzzle completion animation" width="100%"></picture></a>
 
-<p><strong>Jigsaw puzzle completion animation</strong><br>Watch the last piece slide home, then move five framed puzzles and aim the spotlight.</p>
+<p><strong><a href="https://heyatu.com/market/x-2130301247358116017?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Jigsaw puzzle completion animation</a></strong><br>Watch the last piece slide home, then move five framed puzzles and aim the spotlight.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1454,14 +1540,16 @@ Animate a final jigsaw piece sliding home. Fly the puzzle to a gallery wall and 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2130301247358116017?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131334752519258532/media/cover-still.webp"><img src="entries/x-2131334752519258532/media/cover.webp" alt="Frosted glass folder animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2131334752519258532?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131334752519258532/media/cover-still.webp"><img src="entries/x-2131334752519258532/media/cover.webp" alt="Frosted glass folder animation" width="100%"></picture></a>
 
-<p><strong>Frosted glass folder animation</strong><br>Tilt three translucent folders and tap to fan their miniature prints across the desk.</p>
+<p><strong><a href="https://heyatu.com/market/x-2131334752519258532?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Frosted glass folder animation</a></strong><br>Tilt three translucent folders and tap to fan their miniature prints across the desk.</p>
 
 <p>via <a href="https://x.com/himanshubuildss/status/2131334752519258532">@himanshubuildss</a></p>
 
@@ -1474,12 +1562,14 @@ Draw three tinted folders that lean towards the pointer. Soften the colours thro
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2131334752519258532?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131720868820656458/media/cover-still.webp"><img src="entries/x-2131720868820656458/media/cover.webp" alt="Ice cream landing page with a 3D ice bar" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2131720868820656458?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2131720868820656458/media/cover-still.webp"><img src="entries/x-2131720868820656458/media/cover.webp" alt="Ice cream landing page with a 3D ice bar" width="100%"></picture></a>
 
-<p><strong>Ice cream landing page with a 3D ice bar</strong><br>Switch flavours, take a bite and fill a sample box as the fruit and lettering change together.</p>
+<p><strong><a href="https://heyatu.com/market/x-2131720868820656458?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Ice cream landing page with a 3D ice bar</a></strong><br>Switch flavours, take a bite and fill a sample box as the fruit and lettering change together.</p>
 
 <p>via <a href="https://x.com/petergostev/status/2131720868820656458">@petergostev</a></p>
 
@@ -1492,14 +1582,16 @@ Design a four-flavour ice bar shop. Split the bar with a spray of fruit, let me 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2131720868820656458?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132155604730818839/media/cover-still.webp"><img src="entries/x-2132155604730818839/media/cover.webp" alt="Sketchbook page flip animation" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2132155604730818839?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132155604730818839/media/cover-still.webp"><img src="entries/x-2132155604730818839/media/cover.webp" alt="Sketchbook page flip animation" width="100%"></picture></a>
 
-<p><strong>Sketchbook page flip animation</strong><br>Pull a corner to curl an illustrated page, or stretch the red bookmark and let it spring back.</p>
+<p><strong><a href="https://heyatu.com/market/x-2132155604730818839?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Sketchbook page flip animation</a></strong><br>Pull a corner to curl an illustrated page, or stretch the red bookmark and let it spring back.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1510,12 +1602,14 @@ Make an open field journal with three illustrated spreads. Bend the turning shee
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2132155604730818839?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132510402399400357/media/cover-still.webp"><img src="entries/x-2132510402399400357/media/cover.webp" alt="Interactive 3D cat character" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2132510402399400357?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132510402399400357/media/cover-still.webp"><img src="entries/x-2132510402399400357/media/cover.webp" alt="Interactive 3D cat character" width="100%"></picture></a>
 
-<p><strong>Interactive 3D cat character</strong><br>Spin a fuzzy 3D cat, swap its coat and scarf, and tap to make it bounce in four settings.</p>
+<p><strong><a href="https://heyatu.com/market/x-2132510402399400357?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive 3D cat character</a></strong><br>Spin a fuzzy 3D cat, swap its coat and scarf, and tap to make it bounce in four settings.</p>
 
 <p>via <a href="https://x.com/lovishotherdays/status/2132510402399400357">@lovishotherdays</a></p>
 
@@ -1527,6 +1621,8 @@ Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, 
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2132510402399400357?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -1558,9 +1654,9 @@ A printable front page of my day, styled as a vintage newspaper with a dated mas
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122313569375072527/media/cover-still.webp"><img src="entries/x-2122313569375072527/media/cover.webp" alt="Interactive globe time zone planner" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2122313569375072527?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2122313569375072527/media/cover-still.webp"><img src="entries/x-2122313569375072527/media/cover.webp" alt="Interactive globe time zone planner" width="100%"></picture></a>
 
-<p><strong>Interactive globe time zone planner</strong><br>Spin a globe, compare three cities and slide a one-hour meeting across local workdays.</p>
+<p><strong><a href="https://heyatu.com/market/x-2122313569375072527?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Interactive globe time zone planner</a></strong><br>Spin a globe, compare three cities and slide a one-hour meeting across local workdays.</p>
 
 <p>via <a href="https://x.com/Duygu_tpcu/status/2122313569375072527">@Duygu_tpcu</a></p>
 
@@ -1572,6 +1668,8 @@ Compare three cities on a globe and a UTC timeline. Move a one-hour slot in quar
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2122313569375072527?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
