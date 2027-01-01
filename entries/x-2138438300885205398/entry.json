@@ -1,0 +1,80 @@
+{
+  "id": "x-2138438300885205398",
+  "title": "Naval combat game on squared paper",
+  "summary": "Aim ahead of a moving ship, fire salvos and dodge return fire in a coloured-pencil duel.",
+  "brief": "Draw a naval duel on a page of graph paper. Give shells and torpedoes different travel times, show damage in a taped inset and let me dodge incoming shots.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/N1njaCodex/status/2138438300885205398",
+    "author": "N1njaCodex",
+    "credit": "via @N1njaCodex",
+    "publishedAt": "2026-12-31",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138436999094648833/vid/avc1/1280x720/3BoAWymNh2oG9w6g.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "N1njaCodex",
+        "sourceUrl": "https://x.com/N1njaCodex/status/2138438300885205398",
+        "excerpt": "About 6.8–9.4 s of the post video, duel below the label"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "N1njaCodex",
+        "sourceUrl": "https://x.com/N1njaCodex/status/2138438300885205398",
+        "excerpt": "Frame at about 8.65 s of the post video, duel below the label"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A pencil-drawn warship trades fire with a distant ship that bursts into orange flame."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "An explosion engulfs the far ship above a grey warship trailing smoke on graph paper."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "soundings",
+      "status": "proposed",
+      "text": "Make a self-contained, offline browser game called Soundings.\n\nDraw a moving broadside duel on warm squared paper. Put my long blue dazzle-painted cruiser in the foreground. Give it brass railings, flags, tiny portholes, rigging, gun barrels, funnel bands and a foaming wake. Show the other ship farther back with its own live view on a little taped drawing. Work in layers of broken coloured-pencil strokes. Let the blue ruling show through a copper sunset, a lighthouse, folded clouds, mountains and a deep, streaky blue sea. Leave rough pencil ends at the page edges. Roll the ships gently, stream smoke from the stacks and ripple their reflections.\n\nLet me swap between a sturdy cruiser and a quicker, lighter ship. Give me a sunset and a rainy squall, with more frequent enemy attacks in the rain. Show me a running demonstration until I take command. Let me click or tap to lead the enemy, fire arcing salvos and launch torpedoes with separate reload indicators. Add keyboard and touch controls to dodge the incoming fire. Make misses throw tall white plumes. Show flame, fragments, scorched hulls and a ship breaking into sections and sinking. Give me a clear win or loss and an instant rematch. Make it fit both phones and laptops. Keep it silent and give me a still opening scene if I prefer reduced motion.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Make a naval duel in Atu",
+    "prompt": "soundings"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Two pencil-drawn ships exchange fire beneath an orange sun. A taped inset shows a closer view of Kestrel.",
+      "caption": "Aim ahead of a moving ship, fire salvos and dodge return fire in a coloured-pencil duel.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:c8b50612dad902f550feb986fb8e1e75565b40863dba151f176f10f84386c85c"
+}

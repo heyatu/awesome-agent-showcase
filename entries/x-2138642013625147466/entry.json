@@ -1,0 +1,82 @@
+{
+  "id": "x-2138642013625147466",
+  "title": "Island sculptor: grow a cliff village",
+  "summary": "Raise a ridge from the sea, watch houses appear and carve a channel between the cliffs.",
+  "brief": "Give me a brush that lifts islands from shallow water. Place houses where the new cliffs can support them and let me inspect the village by moonlight.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/teddyaisi/status/2138642013625147466",
+    "author": "teddyaisi",
+    "credit": "via @teddyaisi",
+    "publishedAt": "2026-12-31",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138640767497469952/vid/avc1/1280x720/7tJsJ0W8ZoDQwPs_.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "teddyaisi",
+        "sourceUrl": "https://x.com/teddyaisi/status/2138642013625147466",
+        "excerpt": "About 25–29 s of the post video, sunset island"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "teddyaisi",
+        "sourceUrl": "https://x.com/teddyaisi/status/2138642013625147466",
+        "excerpt": "Frame at about 27.4 s of the post video, sunset island"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A second rocky outcrop rises beside a white village in the sunset and gains buildings of its own."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Two rocky islands with white houses catch pink light under a low sun."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "salt-and-stone",
+      "status": "proposed",
+      "text": "Make an interactive island sculpture that runs offline in a single HTML file.\n\nUse raw WebGL 2 and no library. Give me a little Mediterranean fishing village on two unequal rocky islands linked by a stone arch, with a bright blue sea that turns clear turquoise over the shallows. Model the curved layers of black, red and honey-coloured volcanic rock. Above them, place sunlit white houses with a few apricot walls and green shutters. Give the village a small church on the lower island. On both islands, add arched doors, blue domes, striped awnings, cypress trees and cascades of pink flowers. Set a pair of windmills with rotating sails high on the taller island. Let white stairways follow the cliff down to timber jetties and fishing boats. Add gulls, sails in the distance, rippling reflections and shadows.\n\nThe main pleasure is changing the island. Let me hold or drag to raise a ridge, carve a channel or make land in the water. Show the footprint of the brush and let me change its radius. Sample the new surface under each foundation as I work. Grow new houses on usable terraces, lift the old ones with the rock, remove them if the slope gets too steep or the sea takes them, and refit steps as the land changes. Let me undo a stroke or reset the island.\n\nGive me orbit, zoom and a slow automatic view when idle. Include controls for mouse, keyboard and touch. Let me move from clear noon to a golden pink sunset and a starry night with light in the windows and moonlight on the water. Keep the tools compact and out of the way on a phone, respect reduced motion and leave the scene silent.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Make an island sculptor in Atu",
+    "prompt": "salt-and-stone"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A stone arch joins two striped cliffs above turquoise shallows. Twin windmills stand above white houses and blue domes.",
+      "caption": "Raise a ridge from the sea, watch houses appear and carve a channel between the cliffs.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:16fa93ab3268dfb6b4684044983cddba81ca43649386dda6ef4bcbce076556b7"
+}

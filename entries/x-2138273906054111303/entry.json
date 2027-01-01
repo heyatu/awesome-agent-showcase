@@ -1,0 +1,75 @@
+{
+  "id": "x-2138273906054111303",
+  "title": "Creature racing game: run, swim and fly",
+  "summary": "Pick one of three creatures and collect four crystals to change form for a burst of speed.",
+  "brief": "Race six invented creatures from a wet road to a lagoon and into the sky. Give me three to choose from and a temporary transformation powered by crystals.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/ShiewichAI/status/2138273906054111303",
+    "author": "ShiewichAI",
+    "credit": "via @ShiewichAI",
+    "publishedAt": "2026-12-30",
+    "capturedAt": "2027-01-01"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A red creature races beneath pink trees, sprouts a crown of trumpets and skims across blue water."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A round red racer follows a trail of pink crystals along a wet road near a lighthouse."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "bloom-rally",
+      "status": "proposed",
+      "text": "Make a 3D browser race called Bloom Rally.\n\nGive me three original, playful marine colonies to race. Bellreef is a red anemone with gold-tipped trumpets and an ivory frill. Spindle is a flexible train of turquoise cushions with tiny paddles. Lattice is a violet walking lantern with a seed suspended inside three open hoops. Give them bright little side eyes, soft walking pads and a second colourway each. Start all six together, close enough to see the pack jostle for position.\n\nStart on a rain-wet road beside the sea, with pink blossom, falling petals, flower verges, a white fence and a distant lighthouse. Break the reflections into puddles. Run straight out across a bright lagoon, then climb above the islands and clouds. Make the feet run, then paddle and throw wakes, then fold up as striped fans open for flight. Water should take longer to turn on, and a crosswind should push me in the sky. Use a low chase camera, contact shadows, distant haze and a sense of speed.\n\nPlace sparkling pink crystals in little groups along different lines. After four crystals, let me press Space or tap Bloom for a five-second change of form and a speed burst. Show a spin and a flare as the trumpets become a tall bouquet, the cushions unfold a double comb, or the hoops split into a glowing mobile. Make that change visible on any terrain. Put acceleration rings over the water and in the air.\n\nPlay a demo until I choose a racer with a button or 1–3, steer with a drag or the arrow keys, or press a control. Keep the race moving automatically. Show place, speed, section progress, crystal charge and the time left in bloom. Give me final standings, my race time and a replay button. Support phones and computers, pause when hidden, and start still for reduced motion. Generate the art in code and deliver one self-contained HTML file I can play offline.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Make a creature race in Atu",
+    "prompt": "bloom-rally"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Six creatures face a wet road lined with pink blossom. A red racer with gold spots waits on the chequered line.",
+      "caption": "Pick one of three creatures and collect four crystals to change form for a burst of speed.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:c1c3b9544f28f490342c79c81d8a89b9d64b329b7627a26cede5d457d8c668e7"
+}

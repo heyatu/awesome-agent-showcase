@@ -1,0 +1,82 @@
+{
+  "id": "x-2138585771682496599",
+  "title": "Ocean storm animation with lightning",
+  "summary": "Tap the horizon to call lightning over a rowing boat, then turn up the rain and swell.",
+  "brief": "Animate a lone rower on rough seas at night. Make the hull follow the crests, cast a line of lantern light on the waves and let a tap send lightning down.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/HunteronAI/status/2138585771682496599",
+    "author": "HunteronAI",
+    "credit": "via @HunteronAI",
+    "publishedAt": "2026-12-31",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138585533185933312/vid/avc1/1280x720/9nVX4P1OGCgSy3F_.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "HunteronAI",
+        "sourceUrl": "https://x.com/HunteronAI/status/2138585771682496599",
+        "excerpt": "About 2–5 s of the post video, top crop without the label"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "HunteronAI",
+        "sourceUrl": "https://x.com/HunteronAI/status/2138585771682496599",
+        "excerpt": "Frame at about 3.8 s of the post video, top crop without the label"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Lightning flashes above a lone rower as the lantern casts a moving gold streak across rough seas."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A bolt falls behind a dark wooden boat with a lantern at its left end."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "last-crossing",
+      "status": "proposed",
+      "text": "Build an interactive night storm in a single offline HTML file.\n\nPut the camera just above a heaving, deep teal sea. Look diagonally along the boat from off its bow, with the lamp near me on the right. Make the strongest contrast a small amber lantern against the cold silver foam. Model an open wooden boat with curved strakes, brass fittings, ribs, thwarts, a woven fishing basket and a lantern suspended in a wooden A-frame. Show a solitary oarsman in a wet dark coat. Have him lean, reach and pull, keeping his hands on the oars as the blades enter the water. Let the lamp swing independently. Use its position for both the light inside the boat and the broken gold streak on the waves.\n\nDraw everything in code, including the low cloud bank, the wind-blown rain and the spray. Cross several wave trains, sharpen the crests and add moving, torn white streaks. Sample that same sea under the hull for pitch, roll and heave. Strike the horizon with irregular branching lightning that briefly lights the clouds, boat and water. Let me tap to choose where it hits, or use a button or Space. Add a small storm slider and arrow keys to change the wind, rain and swell. Start in motion, fit a phone as well as a laptop, and use a slower version without automatic flashes for reduced motion. Keep the scene silent.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Make an ocean storm in Atu",
+    "prompt": "last-crossing"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A lantern hangs to the right of a lone rower as lightning forks over the grey sea.",
+      "caption": "Tap the horizon to call lightning over a rowing boat, then turn up the rain and swell.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:10d67724121dc8a93a48c5e14b7a59310099e41167e698fe563c7ccc5c26d8b7"
+}

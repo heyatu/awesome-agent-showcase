@@ -1,0 +1,74 @@
+{
+  "id": "x-2138186150397218833",
+  "title": "Reading aloud practice in three languages",
+  "summary": "Spot a missed word in a Spanish, Italian or Russian example. The preview never listens to you.",
+  "brief": "Build a reading aid with timed examples in three languages. Highlight a word swap and show its correction. Keep microphone practice separate and opt-in.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/mdanassaif/status/2138186150397218833",
+    "author": "mdanassaif",
+    "credit": "via @mdanassaif",
+    "publishedAt": "2026-12-30",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138185745261342720/vid/avc1/1094x720/Moh6gfqGBqAgGR3v.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Green text advances through a Spanish sentence. A coral underline marks a word before the example shows the correction."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "The word “tarde” appears in coral above a strip of green and coral bars on a charcoal background."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "vocevia",
+      "status": "proposed",
+      "text": "Make a quiet reading-practice web app that works on my phone and computer. Start with one beautifully typeset sentence on charcoal, plenty of breathing room, a small folded-book mark, a language picker and a five-level selector. Write ten natural sentences each in Spanish, Italian and Russian with accurate English meanings, from a few words to longer clauses. Keep punctuation attached to the correct word.\n\nPlay an explicitly labelled example first, silently until I enable a local voice. Turn matching words soft green in sequence. Underline a missed word in coral and show the substitute beside the expected word. Let me tap a word to inspect it, correct the example and replay either version. Include a seekable rhythm display, speed, accuracy, words per minute, previous and next, and a way to hide the meaning. Support touch and keyboard, including Space, M and the arrow keys. Use reduced motion when requested.\n\nFor my own version, add a separate read-aloud mode. Only request microphone permission after I click to start that mode. Keep speech and recognition on my computer. Ask me before downloading a speech model, explain its size and language, and keep the example available if I decline. Do not use cloud speech services or store recordings. Make it clear whether feedback refers to the example or my own reading.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Make a reading practice app in Atu",
+    "prompt": "vocevia"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A Spanish sentence shows “tarde” underlined above an English translation, a correction from “noche” and a rhythm display.",
+      "caption": "Spot a missed word in a Spanish, Italian or Russian example. The preview never listens to you.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:01913457f83855a849b0579fba6c4a0e988a2f93226df1039f05c5d4937632d6"
+}

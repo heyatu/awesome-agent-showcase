@@ -1,0 +1,82 @@
+{
+  "id": "x-2138123135891218766",
+  "title": "Jungle runner game with three lanes",
+  "summary": "Follow gold coins across flooded ruins. Jump logs, slide under bars and dodge swinging weights.",
+  "brief": "Build a three-lane run through a flooded forest. Curve the coin trails over logs and under bars, and let me swipe to follow them as the pace rises.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/lucienapps/status/2138123135891218766",
+    "author": "lucienapps",
+    "credit": "via @lucienapps",
+    "publishedAt": "2026-12-30",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138122699268329472/vid/avc1/1320x720/7pMc4Gh40ChXDW6d.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "lucienapps",
+        "sourceUrl": "https://x.com/lucienapps/status/2138123135891218766",
+        "excerpt": "About 6–9.5 s of the post video, jungle causeway"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "lucienapps",
+        "sourceUrl": "https://x.com/lucienapps/status/2138123135891218766",
+        "excerpt": "Frame at about 6.52 s of the post video, jungle causeway"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A runner approaches a flaming gate and slips beneath obstacles on a jungle path."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A runner heads towards flames across a stone path between dense trees."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "sunfall-passage",
+      "status": "proposed",
+      "text": "Build a playable 3D browser game called Sunfall Passage.\n\nPut me just behind a courier who races down a three-lane causeway through a flooded jungle. Give her a high curly bun, a teal tunic, a sun badge and a pair of orange scarf tails. Animate her whole stride: the shoulders turn against the hips, the back foot kicks up, and the knees absorb a landing. For a jump, pull one knee forward and spread the arms. For a slide, put the hips close to the stones and throw the feet ahead.\n\nMake the route feel ancient. Give every stone a worn lip, uneven colour and patches of moss. Fill the edges with ferns, palm fronds and plants between the roots. Make the treetops out of many little sprays of leaves, with ragged edges. Show water through the tall trunks and soften its edge with layers of mist. Vary the route with a broken arch, an opening onto the water and stretches of ruined wall. Break up the light with leaf shadows, mist, shafts of sun and sparks from fire bowls. Put a gold diamond on the ruined arches and on each spinning coin. Lead me through the course with lines of coins that climb over logs and dip under spiked crossbars.\n\nRun automatically and build speed. Let me switch lanes to miss walls and swinging weights, jump logs and slide under bars with the arrows or swipes. Support mouse drags too. Show distance and coins without covering the action. Start in a moving demonstration and let me take over with the first input. Include a short control hint, pause, collisions and a quick restart. Make it work offline in one HTML file on a phone or computer. Reduce motion until I play if I have that preference enabled.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Build a jungle runner in Atu",
+    "prompt": "sunfall-passage"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A courier runs between fire bowls towards a low striped bar on a mossy causeway.",
+      "caption": "Follow gold coins across flooded ruins. Jump logs, slide under bars and dodge swinging weights.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:542d319db1681ad32a21e9a4b85b832c7d77736721738e1fdc90f5eb2ca7cd94"
+}

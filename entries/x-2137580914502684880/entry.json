@@ -1,0 +1,76 @@
+{
+  "id": "x-2137580914502684880",
+  "title": "Water racing game on surfboards",
+  "summary": "Race three rivals for two laps through a canal. Hit rings for speed and collect gold for Boost.",
+  "brief": "Race four surfboard couriers along a canal that winds into a night market. Let me jump ramps, pick up shields and save speed bursts for the last bend.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/vib3coded/status/2137580914502684880",
+    "author": "vib3coded",
+    "credit": "via @vib3coded",
+    "publishedAt": "2026-12-28",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2137580190184157184/vid/avc1/1280x720/jLlvqBiIEww6eokK.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "original"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "An orange-helmeted rider cuts between coloured wakes, passes a glowing ring and gains a blue shield."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A blue bubble surrounds a rider in an orange helmet between two rivals on a bright canal."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "breakwater",
+      "status": "proposed",
+      "text": "Build a browser game called Breakwater.\n\nMake it a sunny, fast canal race with four tiny helmeted couriers on surfboards. Start in motion with the pack ahead of me. Give the riders bright helmets, split scarves streaming in the wind, padded gloves and an athletic bent-knee stance. Let them lean into a turn. Keep my board and the line ahead in view.\n\nMake the water the star. Use a real 3D surface with several intersecting moving swells, short ripples, deep petrol blue troughs, turquoise shoulders, broken white foam, reflected buildings and bright specular glints. Sample that same surface to set each board’s height, roll and pitch. Throw spray off each rail. Four distinct ribbons of coloured churn should widen and break up behind the riders. Let a steep crest sometimes hide the next buoy.\n\nGive the course two laps through an old waterfront town, a glistening crystal gorge and a lantern market after dark. Include terracotta roofs, painted shutters, striped awnings, flower boxes, tiled quay walls, stone arches and strings of flags. Put illuminated acceleration rings, gold to refill a manual boost, ramps, blue shield pick-ups and striped penalty buoys on different lines. Make the shield visibly enclose the rider and absorb impacts. Give each rival its own line and pace. Let me win or lose.\n\nRun a demo until I steer or press a control. Use automatic throttle, drag or the arrow keys for carving, Space or a large Boost button for a burst, and R for a new race. Show position, lap, progress, speed and charge without covering the action. End with my place and time and an easy restart. Make it work on phones and desktops, pause when hidden and offer a still start for reduced motion. Use original graphics made in code and deliver one offline HTML file.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Build a water race in Atu",
+    "prompt": "breakwater"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Four helmeted riders leave coloured wakes on a canal lined with awnings and tiled walls.",
+      "caption": "Race three rivals for two laps through a canal. Hit rings for speed and collect gold for Boost.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:c16bb8d679c5b37d8318c61692e79cbfdc9303a3c89bb78cb122e3376f1eedb8"
+}

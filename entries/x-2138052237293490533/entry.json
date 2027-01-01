@@ -1,0 +1,82 @@
+{
+  "id": "x-2138052237293490533",
+  "title": "Downhill longboarding game by the sea",
+  "summary": "Carve along a cliff road, tuck for speed and brake before the next patch of wet asphalt.",
+  "brief": "Put a chase camera behind a longboard on a coastal road. Bank through bends, let wet patches soften the steering and give the rider a tuck for extra speed.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/gleblapkovsky/status/2138052237293490533",
+    "author": "gleblapkovsky",
+    "credit": "via @gleblapkovsky",
+    "publishedAt": "2026-12-29",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138051122422263808/vid/avc1/1280x720/MoKohDM6PU5jA_D2.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "gleblapkovsky",
+        "sourceUrl": "https://x.com/gleblapkovsky/status/2138052237293490533",
+        "excerpt": "About 24.5–28 s of the post video, coastal bend"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "gleblapkovsky",
+        "sourceUrl": "https://x.com/gleblapkovsky/status/2138052237293490533",
+        "excerpt": "Frame at about 27.12 s of the post video, coastal bend"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "A longboarder leans into a coastal bend, crosses a puddle and leaves droplets across the view."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A rider on a red board crouches above a blue bay with spray still in view."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "headland-downhill",
+      "status": "proposed",
+      "text": "Make a playable 3D downhill longboard game for my browser called Headland Downhill.\n\nSet it on a fast, twisting road high above a turquoise bay. Keep the ocean to the left and sunlit grass, rock faces and wind-shaped trees to the right. Paint a broken centre line on worn asphalt. Put flowers, loose stones and tufts of grass close to the wheels. Make tree shadows sweep across the rider. Give the water several shades of blue, distant green headlands and a bright sky with drifting clouds.\n\nMake an original rider with a short copper ponytail under a striped dark teal helmet, a cream shirt with a sunset patch, cropped rust trousers, striped socks, trainers and a turquoise deck with a cream edge. Plant the feet across the board. Bend the knees deeply, send the hips into each carve and move the arms for balance. Let me pull into a compact tuck for speed. Show wind in the hair, clothes, grass and leaves. Let the shoulders follow the hips with a slight delay as the rider compresses into a turn. Bank the chase camera strongly but smoothly. Blur nearby grass and road edges along the direction of travel as speed builds. Keep the rider and the horizon sharp.\n\nLet me steer with left and right, tuck with up and brake with down. Let me hold either side of the screen or drag across it to steer, and hold low to brake. Send cars up the hill. Let me dodge them and traffic cones, catch a speed boost from painted chevrons, or slide through a wet patch that reflects the trees and throws up spray. Show speed and distance. Include a moving demonstration, a short hint, immediate takeover, pause, crashes and restart. Make one offline HTML file for desktop and mobile. Respect reduced motion until I take control.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Build a longboard game in Atu",
+    "prompt": "headland-downhill"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A helmeted rider in rust trousers carves on a turquoise board with the sea to the left and a car ahead.",
+      "caption": "Carve along a cliff road, tuck for speed and brake before the next patch of wet asphalt.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:45986e245b7fc5b5c27ed579c3f407ae5f777aff57eabd91515a35a4a6ab8eed"
+}

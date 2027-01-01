@@ -39,6 +39,9 @@ The following items include a modified copy of Three.js r170 in `page.html`. Eac
 - `entries/x-2123075963965898864/`
 - `entries/x-2122475647293665369/`
 - `entries/x-2122157218875220289/`
+- `entries/x-2138585771682496599/`
+- `entries/x-2138123135891218766/`
+- `entries/x-2138052237293490533/`
 
 Our licences do not cover Three.js. The library remains under its own MIT licence. These copies omit network loading and some unused image and URL functions so that the previews work offline.
 

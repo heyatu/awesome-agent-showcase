@@ -1,0 +1,80 @@
+{
+  "id": "x-2138225861060940043",
+  "title": "Pencil racing game on squared paper",
+  "summary": "Race five pencils for three laps, follow their coloured tracks and throw an eraser to pass.",
+  "brief": "Send six pencils round a paper circuit on a desk. Keep a short trail of each colour behind it and give me a refillable eraser to slow a rival.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/vib3coded/status/2138225861060940043",
+    "author": "vib3coded",
+    "credit": "via @vib3coded",
+    "publishedAt": "2026-12-30",
+    "capturedAt": "2027-01-01",
+    "video": "https://video.twimg.com/amplify_video/2138225180488966144/vid/avc1/1056x720/jq9O26rM7-pDfNpc.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "vib3coded",
+        "sourceUrl": "https://x.com/vib3coded/status/2138225861060940043",
+        "excerpt": "About 2.75–6.25 s of the post video, lower game only"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "vib3coded",
+        "sourceUrl": "https://x.com/vib3coded/status/2138225861060940043",
+        "excerpt": "Frame at about 4.4 s of the post video, lower game only"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Coloured pencils race past notebook drawings, leaving lines across squared paper as they round a bend."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "Several pencils leave coloured lines up a paper slope beside a spiral pad with a town drawing."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "dash-and-scrawl",
+      "status": "proposed",
+      "text": "Make an offline browser racing game called Dash & Scrawl in one HTML file.\n\nPut the camera low behind a yellow pencil. Race five coloured rivals for three laps on a raised ribbon of white squared paper over a wooden desk. Draw every pencil in perspective with a sharpened point, faceted paint, a metal band, a scuffed pink rubber end and a scribbled shadow. Each one must leave a distinct bright, scratchy line along its actual path. Take us past towering spiral pads filled with hand-hatched drawings of little towns, stacked exercise books and pop-up houses. Show a ruler gate, folded edges and margin ticks. Use pencil grain and rough outlines even at speed. Make the chase camera lean through corners and rise over a jump.\n\nAccelerate automatically. Let me drag or use arrows to steer, brake with the keyboard, hit chevron boosts, dodge sliding erasers and fling a rechargeable eraser at the next rival. Scatter coloured chips when I score a hit. Give me live position, lap progress, speed and refill indicators on torn paper slips. Show a playable demo until I touch a control. Include pause, finish standings and a way to race again. Make it silent, smooth on a laptop and easy to play on a phone, with a still demo for reduced motion.\n\nBuild it in a new folder inside the current project folder. When it is done, open it in my browser. Ask me before you install software or download anything from the internet."
+    }
+  ],
+  "action": {
+    "label": "Build a pencil race in Atu",
+    "prompt": "dash-and-scrawl"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A yellow pencil trails five rivals between exercise books and a drawing of a port. A Throw control sits at the lower right.",
+      "caption": "Race five pencils for three laps, follow their coloured tracks and throw an eraser to pass.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:bd269249a13a79cd9995e9245b876c01a7d97f249ff736b36d122a3c0f94a7b4"
+}
