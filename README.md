@@ -920,9 +920,9 @@ Make a river island out of coloured specks. Sweep them into place in bands, let 
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138585771682496599/media/cover-still.webp"><img src="entries/x-2138585771682496599/media/cover.webp" alt="Ocean storm animation with lightning" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138585771682496599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138585771682496599/media/cover-still.webp"><img src="entries/x-2138585771682496599/media/cover.webp" alt="Ocean storm animation with lightning" width="100%"></picture></a>
 
-<p><strong>Ocean storm animation with lightning</strong><br>Tap the horizon to call lightning over a rowing boat, then turn up the rain and swell.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138585771682496599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Ocean storm animation with lightning</a></strong><br>Tap the horizon to call lightning over a rowing boat, then turn up the rain and swell.</p>
 
 <p>via <a href="https://x.com/HunteronAI/status/2138585771682496599">@HunteronAI</a></p>
 
@@ -934,6 +934,8 @@ Animate a lone rower on rough seas at night. Make the hull follow the crests, ca
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2138585771682496599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -1652,9 +1654,9 @@ Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, 
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137580914502684880/media/cover-still.webp"><img src="entries/x-2137580914502684880/media/cover.webp" alt="Water racing game on surfboards" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137580914502684880/media/cover-still.webp"><img src="entries/x-2137580914502684880/media/cover.webp" alt="Water racing game on surfboards" width="100%"></picture></a>
 
-<p><strong>Water racing game on surfboards</strong><br>Race three rivals for two laps through a canal. Hit rings for speed and collect gold for Boost.</p>
+<p><strong><a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Water racing game on surfboards</a></strong><br>Race three rivals for two laps through a canal. Hit rings for speed and collect gold for Boost.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1665,12 +1667,14 @@ Race four surfboard couriers along a canal that winds into a night market. Let m
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138052237293490533/media/cover-still.webp"><img src="entries/x-2138052237293490533/media/cover.webp" alt="Downhill longboarding game by the sea" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138052237293490533?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138052237293490533/media/cover-still.webp"><img src="entries/x-2138052237293490533/media/cover.webp" alt="Downhill longboarding game by the sea" width="100%"></picture></a>
 
-<p><strong>Downhill longboarding game by the sea</strong><br>Carve along a cliff road, tuck for speed and brake before the next patch of wet asphalt.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138052237293490533?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Downhill longboarding game by the sea</a></strong><br>Carve along a cliff road, tuck for speed and brake before the next patch of wet asphalt.</p>
 
 <p>via <a href="https://x.com/gleblapkovsky/status/2138052237293490533">@gleblapkovsky</a></p>
 
@@ -1683,14 +1687,16 @@ Put a chase camera behind a longboard on a coastal road. Bank through bends, let
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138052237293490533?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138123135891218766/media/cover-still.webp"><img src="entries/x-2138123135891218766/media/cover.webp" alt="Jungle runner game with three lanes" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138123135891218766?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138123135891218766/media/cover-still.webp"><img src="entries/x-2138123135891218766/media/cover.webp" alt="Jungle runner game with three lanes" width="100%"></picture></a>
 
-<p><strong>Jungle runner game with three lanes</strong><br>Follow gold coins across flooded ruins. Jump logs, slide under bars and dodge swinging weights.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138123135891218766?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Jungle runner game with three lanes</a></strong><br>Follow gold coins across flooded ruins. Jump logs, slide under bars and dodge swinging weights.</p>
 
 <p>via <a href="https://x.com/lucienapps/status/2138123135891218766">@lucienapps</a></p>
 
@@ -1703,12 +1709,14 @@ Build a three-lane run through a flooded forest. Curve the coin trails over logs
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138123135891218766?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138186150397218833/media/cover-still.webp"><img src="entries/x-2138186150397218833/media/cover.webp" alt="Reading aloud practice in three languages" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138186150397218833?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138186150397218833/media/cover-still.webp"><img src="entries/x-2138186150397218833/media/cover.webp" alt="Reading aloud practice in three languages" width="100%"></picture></a>
 
-<p><strong>Reading aloud practice in three languages</strong><br>Spot a missed word in a Spanish, Italian or Russian example. The preview never listens to you.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138186150397218833?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Reading aloud practice in three languages</a></strong><br>Spot a missed word in a Spanish, Italian or Russian example. The preview never listens to you.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1719,14 +1727,16 @@ Build a reading aid with timed examples in three languages. Highlight a word swa
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138186150397218833?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138225861060940043/media/cover-still.webp"><img src="entries/x-2138225861060940043/media/cover.webp" alt="Pencil racing game on squared paper" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138225861060940043?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138225861060940043/media/cover-still.webp"><img src="entries/x-2138225861060940043/media/cover.webp" alt="Pencil racing game on squared paper" width="100%"></picture></a>
 
-<p><strong>Pencil racing game on squared paper</strong><br>Race five pencils for three laps, follow their coloured tracks and throw an eraser to pass.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138225861060940043?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Pencil racing game on squared paper</a></strong><br>Race five pencils for three laps, follow their coloured tracks and throw an eraser to pass.</p>
 
 <p>via <a href="https://x.com/vib3coded/status/2138225861060940043">@vib3coded</a></p>
 
@@ -1739,12 +1749,14 @@ Send six pencils round a paper circuit on a desk. Keep a short trail of each col
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138225861060940043?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138273906054111303/media/cover-still.webp"><img src="entries/x-2138273906054111303/media/cover.webp" alt="Creature racing game: run, swim and fly" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138273906054111303?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138273906054111303/media/cover-still.webp"><img src="entries/x-2138273906054111303/media/cover.webp" alt="Creature racing game: run, swim and fly" width="100%"></picture></a>
 
-<p><strong>Creature racing game: run, swim and fly</strong><br>Pick one of three creatures and collect four crystals to change form for a burst of speed.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138273906054111303?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Creature racing game: run, swim and fly</a></strong><br>Pick one of three creatures and collect four crystals to change form for a burst of speed.</p>
 
 <details>
 <summary>Brief</summary>
@@ -1755,14 +1767,16 @@ Race six invented creatures from a wet road to a lagoon and into the sky. Give m
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138273906054111303?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138438300885205398/media/cover-still.webp"><img src="entries/x-2138438300885205398/media/cover.webp" alt="Naval combat game on squared paper" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138438300885205398?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138438300885205398/media/cover-still.webp"><img src="entries/x-2138438300885205398/media/cover.webp" alt="Naval combat game on squared paper" width="100%"></picture></a>
 
-<p><strong>Naval combat game on squared paper</strong><br>Aim ahead of a moving ship, fire salvos and dodge return fire in a coloured-pencil duel.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138438300885205398?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Naval combat game on squared paper</a></strong><br>Aim ahead of a moving ship, fire salvos and dodge return fire in a coloured-pencil duel.</p>
 
 <p>via <a href="https://x.com/N1njaCodex/status/2138438300885205398">@N1njaCodex</a></p>
 
@@ -1775,12 +1789,14 @@ Draw a naval duel on a page of graph paper. Give shells and torpedoes different 
 
 </details>
 
+<p><a href="https://heyatu.com/market/x-2138438300885205398?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138642013625147466/media/cover-still.webp"><img src="entries/x-2138642013625147466/media/cover.webp" alt="Island sculptor: grow a cliff village" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138642013625147466?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138642013625147466/media/cover-still.webp"><img src="entries/x-2138642013625147466/media/cover.webp" alt="Island sculptor: grow a cliff village" width="100%"></picture></a>
 
-<p><strong>Island sculptor: grow a cliff village</strong><br>Raise a ridge from the sea, watch houses appear and carve a channel between the cliffs.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138642013625147466?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Island sculptor: grow a cliff village</a></strong><br>Raise a ridge from the sea, watch houses appear and carve a channel between the cliffs.</p>
 
 <p>via <a href="https://x.com/teddyaisi/status/2138642013625147466">@teddyaisi</a></p>
 
@@ -1792,6 +1808,8 @@ Give me a brush that lifts islands from shallow water. Place houses where the ne
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2138642013625147466?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
