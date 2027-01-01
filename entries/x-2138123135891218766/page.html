@@ -130,7 +130,7 @@ function end(){dead=true;demo=true;$('message').textContent='';let label=documen
 $('pause').onclick=()=>{if(!dead)freeze(!paused);$('pause').blur()};
 addEventListener('keydown',e=>{if(e.code==='KeyP'||e.code==='Escape'){e.preventDefault();$('pause').click()}if(e.code==='Enter'&&dead)begin()});
 addEventListener('visibilitychange',()=>{last=0});
-function frame(now){requestAnimationFrame(frame);if(!ready||document.hidden||(paused&&!redraw))return;let dt=last&&!redraw?min(.055,(now-last)*.001):0;last=now;
+function frame(now){requestAnimationFrame(frame);if(!ready&&innerWidth&&innerHeight)resize();if(!ready||document.hidden||(paused&&!redraw))return;let dt=last&&!redraw?min(.055,(now-last)*.001):0;last=now;
 if((reduced.matches&&demo||dead)&&!redraw)return;redraw=false;
 clock+=dt;U.clock.value=clock;update(dt);U.miles.value=distance;draw();if(clock>5)$('hint').classList.add('gone')}
 const foliage=document.createElement('canvas');foliage.width=foliage.height=256;

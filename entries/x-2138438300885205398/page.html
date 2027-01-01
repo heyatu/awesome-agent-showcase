@@ -63,7 +63,7 @@ addEventListener('pointerdown',e=>{screenCanvas.setPointerCapture(e.pointerId);d
 addEventListener('pointermove',e=>{let p=pointer(e);screenCanvas.style.cursor=p.id?'pointer':'crosshair';move(e,p)});
 for(let k of ['pointercancel','pointerup','lostpointercapture'])addEventListener(k,e=>release(e.pointerId));
 function run(){resize();let last=0,dirty=true;addEventListener('resize',()=>dirty=true);document.addEventListener('visibilitychange',()=>{clear();last=0;dirty=true});
- function frame(now){requestAnimationFrame(frame);if(document.hidden||!W)return;let dt=min(.05,(now-(last||now))/1000);last=now;if(slow.matches&&demo){if(!dirty)return;dt=0}dirty=false;if(!paused){time+=dt;elapsed+=dt;update(dt)}regions.length=0;paint();printPage()}
+ function frame(now){requestAnimationFrame(frame);if(!W&&innerWidth&&innerHeight)resize();if(document.hidden||!W)return;let dt=min(.05,(now-(last||now))/1000);last=now;if(slow.matches&&demo){if(!dirty)return;dt=0}dirty=false;if(!paused){time+=dt;elapsed+=dt;update(dt)}regions.length=0;paint();printPage()}
  requestAnimationFrame(frame)}
 const steel='#435870',navy='#263953',ice='#dae2d5',rust='#a93e29',gold='#efb741';
 function vessel(type){return layer(760,212,()=>{

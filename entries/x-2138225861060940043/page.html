@@ -63,7 +63,7 @@ addEventListener('pointerdown',e=>{screenCanvas.setPointerCapture(e.pointerId);d
 addEventListener('pointermove',e=>{let p=pointer(e);screenCanvas.style.cursor=p.id?'pointer':'crosshair';move(e,p)});
 for(let k of ['pointercancel','pointerup','lostpointercapture'])addEventListener(k,e=>release(e.pointerId));
 function run(){resize();let last=0,dirty=true;addEventListener('resize',()=>dirty=true);document.addEventListener('visibilitychange',()=>{clear();last=0;dirty=true});
- function frame(now){requestAnimationFrame(frame);if(document.hidden||!W)return;let dt=min(.05,(now-(last||now))/1000);last=now;if(slow.matches&&demo){if(!dirty)return;dt=0}dirty=false;if(!paused){time+=dt;elapsed+=dt;update(dt)}regions.length=0;paint();printPage()}
+ function frame(now){requestAnimationFrame(frame);if(!W&&innerWidth&&innerHeight)resize();if(document.hidden||!W)return;let dt=min(.05,(now-(last||now))/1000);last=now;if(slow.matches&&demo){if(!dirty)return;dt=0}dirty=false;if(!paused){time+=dt;elapsed+=dt;update(dt)}regions.length=0;paint();printPage()}
  requestAnimationFrame(frame)}
 const graphite='#34313b',blue='#2750b5',yellow='#ffbd09',rose='#ed7483',sheet='#fffdf5',colors=[yellow,'#e83136','#235fea','#12a265','#9432bb','#ff6b10'],names=['You','Ruby','Lapis','Pine','Plum','Tango'];
 function hatch(x,y,w,h,step=6,col='#29203177',lw=1.3,dir=1){c.save();c.beginPath();for(let i=-h;i<w;i+=step){let j=r()*4;c.moveTo(x+(dir===1?i:w-i),y+h+j);c.lineTo(x+(dir===1?i+h:w-i-h),y-j)}c.lineWidth=lw;c.strokeStyle=col;c.stroke();end()}
