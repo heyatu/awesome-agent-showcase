@@ -898,9 +898,9 @@ Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the 
 </td>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137244696971760101/media/cover-still.webp"><img src="entries/x-2137244696971760101/media/cover.webp" alt="Below the Ferns: a rainforest swim" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2137244696971760101?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137244696971760101/media/cover-still.webp"><img src="entries/x-2137244696971760101/media/cover.webp" alt="Below the Ferns: a rainforest swim" width="100%"></picture></a>
 
-<p><strong>Below the Ferns: a rainforest swim</strong><br>Glide under a forest pool, look up at the sunlit leaves and surface beside a waterfall.</p>
+<p><strong><a href="https://heyatu.com/market/x-2137244696971760101?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Below the Ferns: a rainforest swim</a></strong><br>Glide under a forest pool, look up at the sunlit leaves and surface beside a waterfall.</p>
 
 <p>via <a href="https://x.com/konstipaulus/status/2137244696971760101">@konstipaulus</a></p>
 
@@ -912,6 +912,8 @@ Take me on a short swim through a rainforest pool. Dip the camera through the wa
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2137244696971760101?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 </tr>
@@ -960,9 +962,9 @@ Animate a lone rower on rough seas at night. Make the hull follow the crests, ca
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138686546173894884/media/cover-still.webp"><img src="entries/x-2138686546173894884/media/cover.webp" alt="Orbit: space loaders in a terminal" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2138686546173894884?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138686546173894884/media/cover-still.webp"><img src="entries/x-2138686546173894884/media/cover.webp" alt="Orbit: space loaders in a terminal" width="100%"></picture></a>
 
-<p><strong>Orbit: space loaders in a terminal</strong><br>Watch six dot-drawn space scenes load from 10% to done, then drag across them to rewind.</p>
+<p><strong><a href="https://heyatu.com/market/x-2138686546173894884?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Orbit: space loaders in a terminal</a></strong><br>Watch six dot-drawn space scenes load from 10% to done, then drag across them to rewind.</p>
 
 <p>via <a href="https://x.com/benjix/status/2138686546173894884">@benjix</a></p>
 
@@ -974,6 +976,8 @@ Turn six progress indicators into tiny space scenes made of round dots. Show a m
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2138686546173894884?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -1692,9 +1696,9 @@ Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, 
 <tr>
 <td width="50%" valign="top">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132952592451829777/media/cover-still.webp"><img src="entries/x-2132952592451829777/media/cover.webp" alt="Wings of the Sun Basin: eagle flight game" width="100%"></picture>
+<a href="https://heyatu.com/market/x-2132952592451829777?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132952592451829777/media/cover-still.webp"><img src="entries/x-2132952592451829777/media/cover.webp" alt="Wings of the Sun Basin: eagle flight game" width="100%"></picture></a>
 
-<p><strong>Wings of the Sun Basin: eagle flight game</strong><br>Skim a canal market, soar over a stepped pyramid and steer your eagle up to the clouds.</p>
+<p><strong><a href="https://heyatu.com/market/x-2132952592451829777?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Wings of the Sun Basin: eagle flight game</a></strong><br>Skim a canal market, soar over a stepped pyramid and steer your eagle up to the clouds.</p>
 
 <p>via <a href="https://x.com/eminimnim/status/2132952592451829777">@eminimnim</a></p>
 
@@ -1706,6 +1710,8 @@ Put me just behind an eagle that flies itself over an imagined lake city. Start 
 ```
 
 </details>
+
+<p><a href="https://heyatu.com/market/x-2132952592451829777?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
 <td width="50%" valign="top">
