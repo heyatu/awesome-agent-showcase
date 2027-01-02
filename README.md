@@ -202,7 +202,7 @@ Wrap a local image around a preset bottle, can or carton. Give the viewer flat f
 </tr>
 </table>
 
-### Animation and video (35)
+### Animation and video (37)
 
 <table>
 <tr>
@@ -898,6 +898,26 @@ Draw a cabinet of sixty pixel potions. Vary the necks and fill levels, give the 
 </td>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137244696971760101/media/cover-still.webp"><img src="entries/x-2137244696971760101/media/cover.webp" alt="Below the Ferns: a rainforest swim" width="100%"></picture>
+
+<p><strong>Below the Ferns: a rainforest swim</strong><br>Glide under a forest pool, look up at the sunlit leaves and surface beside a waterfall.</p>
+
+<p>via <a href="https://x.com/konstipaulus/status/2137244696971760101">@konstipaulus</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Take me on a short swim through a rainforest pool. Dip the camera through the waterline, look up at the sun in the leaves, then surface in front of a small waterfall.
+```
+
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137832156403818792/media/cover-still.webp"><img src="entries/x-2137832156403818792/media/cover.webp" alt="Point cloud animation of a riverside park" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Point cloud animation of a riverside park</a></strong><br>Watch coloured dots settle into a 3D island, then orbit the trees or print the scene again.</p>
@@ -916,8 +936,6 @@ Make a river island out of coloured specks. Sweep them into place in bands, let 
 <p><a href="https://heyatu.com/market/x-2137832156403818792?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138585771682496599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138585771682496599/media/cover-still.webp"><img src="entries/x-2138585771682496599/media/cover.webp" alt="Ocean storm animation with lightning" width="100%"></picture></a>
@@ -938,13 +956,33 @@ Animate a lone rower on rough seas at night. Make the hull follow the crests, ca
 <p><a href="https://heyatu.com/market/x-2138585771682496599?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138686546173894884/media/cover-still.webp"><img src="entries/x-2138686546173894884/media/cover.webp" alt="Orbit: space loaders in a terminal" width="100%"></picture>
+
+<p><strong>Orbit: space loaders in a terminal</strong><br>Watch six dot-drawn space scenes load from 10% to done, then drag across them to rewind.</p>
+
+<p>via <a href="https://x.com/benjix/status/2138686546173894884">@benjix</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Turn six progress indicators into tiny space scenes made of round dots. Show a moon, an eclipse, a ringed planet, a black hole, a comet and a rocket landing in one terminal window.
+```
+
+</details>
+
+</td>
 <td width="50%" valign="top">
 
 </td>
 </tr>
 </table>
 
-### Coding (42)
+### Coding (43)
 
 <table>
 <tr>
@@ -1654,6 +1692,24 @@ Build a cat with a soft coat, blinking eyes and a striped tail. Let me spin it, 
 <tr>
 <td width="50%" valign="top">
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2132952592451829777/media/cover-still.webp"><img src="entries/x-2132952592451829777/media/cover.webp" alt="Wings of the Sun Basin: eagle flight game" width="100%"></picture>
+
+<p><strong>Wings of the Sun Basin: eagle flight game</strong><br>Skim a canal market, soar over a stepped pyramid and steer your eagle up to the clouds.</p>
+
+<p>via <a href="https://x.com/eminimnim/status/2132952592451829777">@eminimnim</a></p>
+
+<details>
+<summary>Brief</summary>
+
+```text
+Put me just behind an eagle that flies itself over an imagined lake city. Start low on a canal, climb past a great pyramid and let me take the controls at any point.
+```
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2137580914502684880/media/cover-still.webp"><img src="entries/x-2137580914502684880/media/cover.webp" alt="Water racing game on surfboards" width="100%"></picture></a>
 
 <p><strong><a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid">Water racing game on surfboards</a></strong><br>Race three rivals for two laps through a canal. Hit rings for speed and collect gold for Boost.</p>
@@ -1670,6 +1726,8 @@ Race four surfboard couriers along a canal that winds into a night market. Let m
 <p><a href="https://heyatu.com/market/x-2137580914502684880?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138052237293490533?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138052237293490533/media/cover-still.webp"><img src="entries/x-2138052237293490533/media/cover.webp" alt="Downhill longboarding game by the sea" width="100%"></picture></a>
@@ -1690,8 +1748,6 @@ Put a chase camera behind a longboard on a coastal road. Bank through bends, let
 <p><a href="https://heyatu.com/market/x-2138052237293490533?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138123135891218766?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138123135891218766/media/cover-still.webp"><img src="entries/x-2138123135891218766/media/cover.webp" alt="Jungle runner game with three lanes" width="100%"></picture></a>
@@ -1712,6 +1768,8 @@ Build a three-lane run through a flooded forest. Curve the coin trails over logs
 <p><a href="https://heyatu.com/market/x-2138123135891218766?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138186150397218833?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138186150397218833/media/cover-still.webp"><img src="entries/x-2138186150397218833/media/cover.webp" alt="Reading aloud practice in three languages" width="100%"></picture></a>
@@ -1730,8 +1788,6 @@ Build a reading aid with timed examples in three languages. Highlight a word swa
 <p><a href="https://heyatu.com/market/x-2138186150397218833?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138225861060940043?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138225861060940043/media/cover-still.webp"><img src="entries/x-2138225861060940043/media/cover.webp" alt="Pencil racing game on squared paper" width="100%"></picture></a>
@@ -1752,6 +1808,8 @@ Send six pencils round a paper circuit on a desk. Keep a short trail of each col
 <p><a href="https://heyatu.com/market/x-2138225861060940043?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138273906054111303?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138273906054111303/media/cover-still.webp"><img src="entries/x-2138273906054111303/media/cover.webp" alt="Creature racing game: run, swim and fly" width="100%"></picture></a>
@@ -1770,8 +1828,6 @@ Race six invented creatures from a wet road to a lagoon and into the sky. Give m
 <p><a href="https://heyatu.com/market/x-2138273906054111303?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138438300885205398?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138438300885205398/media/cover-still.webp"><img src="entries/x-2138438300885205398/media/cover.webp" alt="Naval combat game on squared paper" width="100%"></picture></a>
@@ -1792,6 +1848,8 @@ Draw a naval duel on a page of graph paper. Give shells and torpedoes different 
 <p><a href="https://heyatu.com/market/x-2138438300885205398?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://heyatu.com/market/x-2138642013625147466?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-grid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="entries/x-2138642013625147466/media/cover-still.webp"><img src="entries/x-2138642013625147466/media/cover.webp" alt="Island sculptor: grow a cliff village" width="100%"></picture></a>
@@ -1810,6 +1868,9 @@ Give me a brush that lifts islands from shallow water. Place houses where the ne
 </details>
 
 <p><a href="https://heyatu.com/market/x-2138642013625147466?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=market-category">Try it in Hey Atu →</a></p>
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>

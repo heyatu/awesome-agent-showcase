@@ -1,0 +1,82 @@
+{
+  "id": "x-2137244696971760101",
+  "title": "Below the Ferns: a rainforest swim",
+  "summary": "Glide under a forest pool, look up at the sunlit leaves and surface beside a waterfall.",
+  "brief": "Take me on a short swim through a rainforest pool. Dip the camera through the waterline, look up at the sun in the leaves, then surface in front of a small waterfall.",
+  "purposes": [
+    "animation-video"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/konstipaulus/status/2137244696971760101",
+    "author": "konstipaulus",
+    "credit": "via @konstipaulus",
+    "publishedAt": "2026-12-27",
+    "capturedAt": "2027-01-02",
+    "video": "https://video.twimg.com/amplify_video/2137242215260782592/vid/avc1/1280x720/nIgKqhwXGlwY-hcS.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "konstipaulus",
+        "sourceUrl": "https://x.com/konstipaulus/status/2137244696971760101",
+        "excerpt": "About 8.6–12.1 s of the post video, surfacing at the waterfall"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "konstipaulus",
+        "sourceUrl": "https://x.com/konstipaulus/status/2137244696971760101",
+        "excerpt": "Frame at about 11.5 s of the post video, waterfall"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "The view rises from blue-green water to a narrow waterfall between walls of wet leaves."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A thin waterfall drops into a dark green pool below ivy and ferns."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "below-the-ferns",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder. Please ask me before installing or loading anything, and open the result when it is done.\n\nMake a silent, full-window swim through a tropical ravine that I can run offline. Start high beside a mossy ledge with little pink flowers. Through hanging vines and overlapping fern fronds I should see a narrow white waterfall across a deep green pool. Light a small crescent of sand on the right, leave the rocks behind it in shade, and let a few amber leaves drift through the broken reflections.\n\nGlide forward and down. At about four seconds, let a thin, wavy waterline pass over the lens. Drift between submerged plants in blue-green haze. Tip the view up slowly until the sun glints through the rippling canopy and shafts of light spread toward me. Level out, surface near ten seconds with a few beads on the lens, and approach the foaming waterfall. Dissolve back to the beginning after about thirteen seconds.\n\nGive nearby plants much faster parallax than the distant trees. Vary leaf shapes, veins, moss, wet stone and dappled light so the banks feel grown rather than tiled. Animate the falling strands, foam, reflections, refraction and light separately. Keep the waterfall in view on a phone as well as a wide screen.\n\nStart automatically unless I prefer reduced motion. Let me drag to look, click or tap or press Space to pause and resume, step through the swim with Left and Right, tilt with Up and Down, and press R to reset. Show a small hint briefly, then leave the scene unobstructed."
+    }
+  ],
+  "action": {
+    "label": "Make a rainforest swim in Atu",
+    "prompt": "below-the-ferns"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "Ferns and vines frame a narrow waterfall. Amber leaves float on a green pool beside a curved strip of sand.",
+      "caption": "Glide under a forest pool, look up at the sunlit leaves and surface beside a waterfall.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:a073aa6346482b53c253a52ede3b4b7d85a6c6b3d7ad0e4afff751b25826a3fe"
+}

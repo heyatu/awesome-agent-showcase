@@ -1,0 +1,82 @@
+{
+  "id": "x-2132952592451829777",
+  "title": "Wings of the Sun Basin: eagle flight game",
+  "summary": "Skim a canal market, soar over a stepped pyramid and steer your eagle up to the clouds.",
+  "brief": "Put me just behind an eagle that flies itself over an imagined lake city. Start low on a canal, climb past a great pyramid and let me take the controls at any point.",
+  "purposes": [
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/eminimnim/status/2132952592451829777",
+    "author": "eminimnim",
+    "credit": "via @eminimnim",
+    "publishedAt": "2026-12-15",
+    "capturedAt": "2027-01-02",
+    "video": "https://video.twimg.com/amplify_video/2132951423625179136/vid/avc1/1280x720/Tmnb0PbqEf3dd5Z1.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "eminimnim",
+        "sourceUrl": "https://x.com/eminimnim/status/2132952592451829777",
+        "excerpt": "About 5.8–9.8 s of the post video, flight to the pyramid"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "eminimnim",
+        "sourceUrl": "https://x.com/eminimnim/status/2132952592451829777",
+        "excerpt": "Frame at about 7.8 s of the post video, eagle and pyramid"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "An eagle flies over a crowded square and beats its wings as a tall white pyramid fills the view."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "An eagle spreads its wings in front of a stepped pyramid with two shrines and bright banners."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "sun-basin",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder. Please ask me before installing or loading anything, and open the result when it is done.\n\nMake a silent, full-window flight game that runs locally in a browser. Follow a golden-naped eagle from just behind its wings over an imagined precolonial lake city. Start in motion, a few feet above a rippling market canal. Pass timber docks, painted clay jars, long canoes and a low footbridge. The low sun should catch the water and filter through trees on the left. Beyond the bridge, climb over a crowded square toward a great stepped stone pyramid with twin shrines, one red and one jade. Give it narrow pale steps, geometric painted trim, smoking fire bowls and fluttering banners.\n\nKeep climbing until the canals read as blue threads between hundreds of small roofs and floating gardens. Bank over the lake to reveal long causeways, wooded islands, cloud wisps and a ring of volcanic mountains. Return smoothly to the canal and repeat. Keep the eagle low in the frame, with overlapping brown feathers, flexible wing tips, a spreading tail and warm light on the nape. Alternate strong beats with long glides. Let the rider see reflections moving beneath the bird.\n\nLet me take over mid-flight with the arrow keys, WASD, or by holding and steering on the screen. Aim high to climb and low to dive. Tap or press Space for speed. Help me clear the rooftops. Give me a small challenge to reach the 800-metre cloud line, then let me keep exploring. P pauses, and R or a two-finger touch restarts the tour. Show a short control hint, then leave the view clear. Support phones and desktops and start with a still view for reduced motion. Keep all art and code in one self-contained HTML file that works offline."
+    }
+  ],
+  "action": {
+    "label": "Build an eagle flight in Atu",
+    "prompt": "sun-basin"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A brown eagle glides towards a pale stepped pyramid. Its twin shrines have red and jade roofs, and small figures fill the square.",
+      "caption": "Skim a canal market, soar over a stepped pyramid and steer your eagle up to the clouds.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [
+    "WebGL 2"
+  ],
+  "revision": "sha256:14d9c746b0b7b18bc98426772c877a235aeb20f66e07b4e7db1c5393a0ad90d9"
+}

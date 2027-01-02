@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit · Space Loaders</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden}
+body{background:radial-gradient(ellipse at 50% 30%,#f4f1eb,#e9e4dc 88%);display:grid;place-items:center;color:#fafafa;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+main{width:min(93vw,64vh);height:min(93vh,176vw);container-type:size;position:relative;border-radius:min(4.6vw,3vh);background:#262626;overflow:hidden;box-shadow:0 2.3vh 5.4vh -1vh #36281642,0 .4vh 1.5vh #34231821,0 0 0 1px #17191635}
+header{position:relative;height:10.5cqw;background:#383e3c;color:#c3c8c6;display:flex;align-items:center;justify-content:center;gap:1.6cqw;padding-left:9cqw;font:600 4.52cqw/1 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;letter-spacing:-.15cqw;border-bottom:1px solid #181a19;box-shadow:inset 0 1px 1px #ffffff38}
+header>svg{width:5.35cqw;height:4.2cqw}
+nav{position:absolute;left:2.8cqw;top:0;bottom:0;display:flex}
+button{border:0;appearance:none;display:grid;place-items:center;width:7.55cqw;background:none;padding:0;cursor:pointer;color:#261c1cb5;touch-action:manipulation}
+button:before,button svg{grid-area:1/1}
+button:before{content:'';width:4.56cqw;aspect-ratio:1;border-radius:50%;background:var(--color);box-shadow:inset 0 0 0 .18cqw #0001,inset 0 .15cqw .18cqw #ffffff45}
+button svg{width:3cqw;height:3cqw;opacity:0}
+button:focus-visible,section:focus-visible{outline:2px solid #a6e6fd;outline-offset:-3px}
+nav:is(:hover,:focus-within) svg,button:active svg{opacity:1}
+button:active:before{filter:brightness(.78)}
+section{position:absolute;inset:10.5cqw 0 0;cursor:pointer;touch-action:none;font:500 3.4cqw/1.18 'SFMono-Medium',Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:-.055cqw}
+.info{position:absolute;left:4.3cqw;top:1.25cqw;line-height:5.48cqw;white-space:nowrap}
+#hint{display:block}
+#caret{display:inline-block;width:1.92cqw;height:3.45cqw;background:#c0c4c3;vertical-align:-.47cqw;margin-left:1.1cqw}
+#rows{position:absolute;inset:12.65cqw 0 2.5cqw 0;display:grid;grid-template-rows:repeat(6,1fr);align-items:center}
+canvas{position:absolute;left:4.3cqw;top:0;width:60cqw;height:100%;pointer-events:none}
+.row{margin-left:70.9cqw;white-space:nowrap}
+.state{display:block;color:#999}
+.complete .state{color:#45fc77}
+@media (max-aspect-ratio: 3/5){section{font-size:3.72cqw}.row{margin-left:69cqw}.info{top:2.6cqw;line-height:6.2cqw}#rows{top:16cqw;bottom:3.5cqw}}
+</style>
+</head>
+<body>
+<main aria-label="Orbit space loaders">
+<header>
+<nav aria-label="Playback">
+<button style="--color:#f15159" aria-label="Restart" title="Restart (R)"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 9a6 6 0 1 1 1.4 5M3 4v6h6"/></svg></button>
+<button style="--color:#fbc035" aria-label="Pause" title="Pause"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="3.4"><path d="M7 4v12M13 4v12"/></svg></button>
+<button style="--color:#33dc49" aria-label="Play" title="Play"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M6 3v14l11-7Z"/></svg></button>
+</nav>
+<svg viewBox="0 0 54 42" aria-hidden="true"><defs><linearGradient id="fold" x2="0" y2="1"><stop stop-color="#a1d6ee"/><stop offset="1" stop-color="#69b6db"/></linearGradient></defs><path fill="#61a8cf" d="M1 35V6Q1 2 5 2H20L26 7H49Q53 7 53 12V35Z"/><rect x="3" y="10" width="48" height="9" rx="2" fill="#c1e1ef"/><rect x="1" y="12" width="52" height="28" rx="3" fill="url(#fold)"/></svg>
+<span>orbit — 84×36</span>
+</header>
+<section tabindex="0" role="group" aria-label="Tap or Space to pause or play. Drag to seek. Left and right arrows step. R restarts.">
+<div class="info"><span id="hint"></span>pilot@relay ~ % orbit --watch<span id="caret"></span></div>
+<div id="rows"><canvas aria-label="Six animated dot-matrix space scenes">This animation needs a browser with 2D canvas.</canvas></div>
+</section>
+</main>
+<script>
+(() => {
+'use strict';
+const $=s=>document.querySelector(s), rows=$('#rows'), screen=$('section'), canvas=$('canvas');
+const ctx=canvas.getContext('2d',{alpha:false});
+if(!ctx){rows.textContent='This animation needs 2D canvas.';return}
+const states=['Moon','Eclipse','Saturn','Black hole','Comet','Touchdown'].map(title=>{
+  const row=document.createElement('div'), value=document.createElement('span');
+  row.className='row'; value.className='state'; row.append(title,value); rows.append(row); return value;
+});
+const {cos,sin,sqrt,abs,floor,round,min,max,PI,hypot}=Math, TAU=PI*2;
+const clamp=(a,l=0,h=1)=>min(h,max(l,a)), ease=x=>clamp(x)**2*(3-2*clamp(x));
+function hash(x,y,z=0){
+  let a=Math.imul(15731,x)^Math.imul(789221,y)^Math.imul(1376312589,z);
+  a=Math.imul(a^(a>>>16),0x7feb352d);a=Math.imul(a^(a>>>15),0x846ca68b);
+  return ((a^(a>>>16))>>>0)/4294967296;
+}
+function ramp(...stops){
+  const colors=Array.from({length:128},(_,i)=>{
+    const f=i/127*(stops.length-1), a=min(floor(f),stops.length-2);
+    return 'rgb('+[16,8,0].map(n=>round(((stops[a]>>n)&255)*(1-f+a)+((stops[a+1]>>n)&255)*(f-a))).join(',')+')';
+  });
+  return x=>colors[round(clamp(x)*127)];
+}
+const star=ramp(0x434348,0x82818c,0xb7b7c6,0xf5f5ff), ivory=ramp(0x999789,0xebe9d7,0xffffef),
+ amber=ramp(0xf5791b,0xffb04d,0xffdda9,0xffffff), sun=ramp(0xffb838,0xffef87),
+ gas=ramp(0x744624,0xb46c32,0xffb664),dust=ramp(0xa49178,0xfae1a4,0xffffff),
+ ember=ramp(0xc3220b,0xe57857,0xffc08e,0xfff4cb),ice=ramp(0x1a58ba,0x549ce8,0xbffaff),
+ fire=ramp(0xff3912,0xff9637,0xffffba);
+// One shared cell buffer lets opaque disks cut through earlier layers.
+const cells=new Array(960), bg='#262626';
+function dot(x,y,c){x=round(x);y=round(y);if(x>=0&&x<60&&y>=0&&y<16)cells[60*y+x]=c}
+const stars=Array.from({length:6},(_,r)=>Array.from({length:[14,10,14,18,13,19][r]},(_,i)=>[
+ floor(hash(i+22,1,r)*60),floor(hash(i+70,2,r)*(r===5?13:16)),hash(i,3,r)*TAU,2+hash(i,4,r)*4]));
+function sky(r,t,p){
+  for(const [x,y,phase,freq] of stars[r]){
+    const b=.34+.29*sin(freq*t+phase);
+    dot(x,y,star(b));
+    if(r===3&&p<.92){
+      const u=(phase*.16+t*freq*.048)%1, a=phase+u*5;
+      dot(29.5+(30-u*24)*cos(a),7.5+(9-u*5)*sin(a),star(.5+.5*cos(phase+t*3.8)));
+    }
+  }
+}
+function moon(t,p){
+  const cx=5.1+45.3*p, cy=9.26-2.9*sin(PI*p), cut=.72*cos(PI*p)+.28*(1-2*p);
+  for(let y=0;y<16;y++)for(let x=floor(cx)-9;x<=cx+9;x++){
+    const u=x-cx,v=y-cy,r=u*u+v*v;
+    if(r<49.2){
+      const pits=.49+.3*sin(u*1.12+v*.48)+.22*cos(v*1.45-u*.73)+.14*sin(u*.33-v*.54);
+      const lit=u>=cut*sqrt(49.2-v*v);
+      dot(x,y,lit?ivory(.205+.44*pits+.545*r/49):'#424351');
+    }else if(p===1&&abs(sqrt(r)-8.6)<.55&&sin(Math.atan2(v,u)*10+t*9)>.13)dot(x,y,'#fffaca');
+  }
+}
+function eclipse(t,p){
+  const cx=29.5, cy=7.5, shade=cx-15*(1-p);
+  if(p<.885){
+    for(let j=0;j<14;j++){
+      const a=j*TAU/14+t*1.53;
+      for(let r=8.65;r<10.5;r+=.52)dot(cx+cos(a)*r,cy+sin(a)*r,sun(.15+.27*sin(a*6)));
+    }
+    for(let y=0;y<16;y++)for(let x=6;x<41;x++){
+      const d=hypot(x-cx,y-cy),s=hypot(x-shade,y-cy);
+      if(d<6.2)dot(x,y,sun(1.18-d*.171));
+      if(s<6.72)dot(x,y,s>5.8?(d<=6.3?'#544a3a':'#5b5a62'):null);
+    }
+  }else{
+    const spread=14+16*ease((p-.885)/.106), tick=floor(t*20);
+    for(let y=0;y<16;y++)for(let x=0;x<60;x++){
+      const u=x-cx,v=y-cy,a=abs(u),d=hypot(u,v);
+      if(d<5.95)dot(x,y,null);
+      else if(d<7.82+.55*sin(5*Math.atan2(v,u)+t*10))dot(x,y,'#fff');
+      else if(a<spread-v*v*.08){
+        const side=u<0?0:20, i=floor(a-tick*(.58+.5*hash(y,side,7)));
+        const knots=hash(floor(i/2),side+y,floor(tick/6))*.47+hash(i,y,side+18)*.53;
+        if(knots<.63-.011*a)
+          dot(x,y,amber(1.17-a*.043+.16*hash(i,y,27)));
+      }
+    }
+  }
+}
+function rings(t,p){
+  for(let y=0;y<16;y++)for(let x=0;x<60;x++){
+    const u=x-29.5,v=y-7.5,d=hypot(u,v), h=v+u*.186;
+    const q=hypot(u/25.4,h/6.65),angle=(Math.atan2(-h/6.65,-u/25.4)/TAU+1)%1;
+    let c=null;
+    if(d<5.98)c=gas(.54-(u-v*.57)*.065+.10*cos(v*3.2+u*.22));
+    const outer=q>.785&&q<1.03, inner=q>.36&&q<.665;
+    const edge=p+.012*sin(TAU*p+.5)*(1-p);
+    if((outer||inner)&&(angle<=edge)&&(d>=5.98||h>0)){
+      const glow=clamp(1-(edge-angle)*22);
+      c=dust((outer ? .035 : .375)+.11*hash(x,y)+glow*.74);
+    }
+    if(c)dot(x,y,c);
+  }
+}
+function hole(t,p){
+  const w=4.6+25*p, tick=floor(t*24);
+  for(let y=0;y<16;y++)for(let x=0;x<60;x++){
+    const u=x-29.5,v=y-7.5,a=abs(u),d=hypot(u,v), n=hash(x,y,tick);
+    let c=null;
+    if(d<6.3)dot(x,y,null);
+    if(d>(v>2?5.24:4.55)&&d<6.25)c=ember(.45-.057*v+.15*cos(t*5+u*.5));
+    const band=abs(v-.55-.55*sin(u*.35+t*4)),z=a/w;
+    if(a<w&&a>5&&band<1.12+2.65*sin(z*PI)){
+      const streak=hash(floor((x+tick*.84)/2),y,3);
+      if(.63*n+.37*streak<.62-.16*z+.08*cos(v*3.2)) c=ember(.81-.87*z+.23*(n-.5));
+    }
+    if(a<7&&v>=1.5&&v<=3.5&&n<.13+.84*ease(p*1.35)+.17*cos((v-2)*2))c=ember(.39+.35*n+.09*sin(t*6+v));
+    if(p===1&&a<1.1&&abs(v)>5.4&&sin(t*4)>0)c='#b2ddff';
+    if(c)dot(x,y,c);
+  }
+}
+function comet(t,p){
+  const cx=2.3+50*p, cy=7.5+1.71*sin(5*p+.15),tick=floor(t*25);
+  for(let y=0;y<16;y++)for(let x=0;x<60;x++){
+    const u=x-cx,v=y-cy,d=hypot(u,v);
+    if(u<0){
+      const a=-u/54, h=abs(y-7.5-1.8*sin(x*.104)-.59*sin(x*.18+t*4));
+      const j=floor(x+tick*(.63+.55*hash(y,37))),n=hash(floor(j/3),y,7);
+      if(h<3.77-1.77*a&&n*.64+hash(j,y,9)*.36<.83-.44*a)
+        dot(x,y,ice(1.09-1.12*sqrt(a)+n*.08));
+    }
+    if(d<3.79)dot(x,y,d<3.34?'#fff':'#b4f2ff');
+    if(p===1){
+      if(abs(u)<1.2&&abs(v)<6||abs(v)<1.1&&abs(u)<7||u<0&&u>-9&&abs(v)<2.6&&hash(x,y,tick)>.29)dot(x,y,'white');
+      if(t<5.52&&abs(d-5.6)<.7&&sin(Math.atan2(v,u)*8+t*6)>.2)dot(x,y,'#ffda69');
+    }
+  }
+}
+function land(t,p){
+  const tick=floor(t*24),cx=49-45*(1-p)**1.68, cy=5.45+4*ease((p-.11)/.8),
+        a=.84*(1-ease((p-.04)/.85)),c=cos(a),s=sin(a),legs=ease((p-.745)/.16);
+  for(let x=0;x<60;x++)if(x>37||x%3!==0)dot(x,15,x>37?(p===1&&(x===38||x===59)?'#ffd967':'#85858d'):'#494951');
+  if(p>=.88&&t<5.62){
+    const k=clamp((t-4.33)/1.3);
+    for(let i=0;i<106;i++){
+      const h=hash(i,tick,6),v=hash(i,tick,21);
+      if(h>k*k)dot(cx+(v-.5)*(13+15*sqrt(k)),15-h*4.1*sin(v*PI)**.44,star(.32+h*.24));
+    }
+  }
+  if(p<.7)for(let i=0;i<7;i++){
+    const lift=hash(i,tick,3),ex=cx-(15-cy)*s/c;
+    dot(ex+(lift-.5)*4,15-(i%2)*hash(i,tick,5)*1.2,fire(.55*lift+.64*p));
+  }
+  for(let y=0;y<16;y++)for(let x=floor(cx)-13;x<cx+8;x++){
+    const u=x-cx,v=y-cy,h=abs(u*c+v*s),b=v*c-u*s;
+    let color;
+    if(b>2.3&&b<3+(1-legs)*(8.6+hash(x,y,tick)*3)&&h<2.08-(b-2)*.136&&p<.8)
+      color=fire(1-(b-2.6)*.14+hash(x,y,tick)*.25);
+    if(legs>0&&b>1.5&&b<=5.75&&h<2.2+(b-1.5)*legs*.89&&(b<3.5||h>(b-2)*legs))color=star(.52+hash(x,y)*.18);
+    if(b>-4.2&&b<=2.5&&h<1.87){
+      if(b<-1.65)color=h<1.95+min(0,b+2.45)?'#ff3944':null;
+      else color=star(.95-.25*cos(u*2+v));
+    }
+    if(color)dot(x,y,color);
+  }
+}
+const scenes=[moon,eclipse,rings,hole,comet,land];
+let time=0, width=0,height=0,ratio=1, previous=-1, lastText='', pending=0, lastTick;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let playing=!reduced.matches;
+if(!playing)time=4;
+function draw(force=false){
+  if(!width||!height)return;
+  const frame=floor(time*30);
+  if(frame===previous&&!force)return;
+  previous=frame;
+  const t=frame/30, p=clamp(.10+.18*t), label=p===1?'✓ done':floor(p*100+.0001)+'%';
+  if(lastText!==label){
+    rows.classList.toggle('complete',p===1);
+    for(const el of states)el.textContent=label;
+    lastText=label;
+  }
+  $('#caret').style.opacity=!playing||floor(t*2)%2===0?1:0;
+  const pitch=width/60, stride=height/6;
+  ctx.fillStyle=bg;ctx.fillRect(0,0,width,height);
+  for(let i=0;i<6;i++){
+    cells.fill(null);sky(i,t,p);scenes[i](t,p);
+    const top=(i+.5)*stride;
+    for(let j=0;j<cells.length;j++){
+      if(!cells[j])continue;
+      ctx.fillStyle=cells[j];ctx.beginPath();ctx.arc((j%60+.5)*pitch,top+(floor(j/60)-7.5)*pitch,pitch*.471,0,TAU);ctx.fill();
+    }
+  }
+}
+function loop(ms){
+  pending=0;
+  if(!playing||document.hidden||!width||!height)return;
+  if(lastTick!==undefined)time=(time+min(.15,(ms-lastTick)*.001))%7.05;
+  lastTick=ms;draw();pending=requestAnimationFrame(loop);
+}
+function sync(){
+  cancelAnimationFrame(pending);lastTick=undefined;
+  if(document.hidden)return;
+  draw(true);if(playing&&width&&height)pending=requestAnimationFrame(loop);
+}
+function size(){
+  const rect=canvas.getBoundingClientRect(), wasEmpty=!width||!height;
+  ratio=min(2,devicePixelRatio||1);width=round(rect.width*ratio);height=round(rect.height*ratio);
+  canvas.width=width;canvas.height=height;sync();
+  if(wasEmpty&&width&&height)hint();
+}
+let timer,drag;
+function hint(msg){
+  clearTimeout(timer);const line=$('#hint');
+  line.textContent=msg||(!playing?'Paused  ·  Tap or Space to play':'Tap/Space: pause · Drag: seek · R: replay');
+  if(playing)timer=setTimeout(()=>line.textContent='Session opened on tty04 at 02:18 UTC',3300);
+}
+function play(on,reset=false){if(reset)time=0;playing=on;sync();hint()}
+const buttons=document.querySelectorAll('button');
+buttons[0].onclick=()=>play(true,true);buttons[1].onclick=()=>play(false);buttons[2].onclick=()=>play(true);
+screen.onpointerdown=e=>{
+  if(e.button!==0||drag)return;
+  screen.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,on:playing,moved:false};play(false);
+};
+screen.onpointermove=e=>{
+  if(!drag||drag.id!==e.pointerId)return;
+  if(!drag.moved&&abs(e.clientX-drag.x)<4)return;
+  drag.moved=true;const r=canvas.getBoundingClientRect();
+  time=clamp((e.clientX-r.left)/r.width)*5.3;draw();hint(drag.on?'Seeking  ·  Release to play':'Seeking  ·  Release to hold');
+};
+screen.onlostpointercapture=e=>{
+  if(drag&&e.pointerId===drag.id){play(drag.moved?drag.on:!drag.on);drag=null}
+};
+window.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||drag)return;
+  const k=e.key;
+  if(k===' '){e.preventDefault();if(!e.repeat)play(!playing)}
+  if(k==='r'||k==='R')play(true,true);
+  if(k==='ArrowLeft'||k==='ArrowRight'){
+    e.preventDefault();time=clamp(time+(k==='ArrowLeft'?-.1:.1),0,7.04);play(false);
+  }
+});
+reduced.addEventListener('change',()=>play(!reduced.matches));
+document.addEventListener('visibilitychange',sync);
+new ResizeObserver(size).observe(canvas);window.addEventListener('resize',size);
+size();hint();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+{
+  "id": "x-2138686546173894884",
+  "title": "Orbit: space loaders in a terminal",
+  "summary": "Watch six dot-drawn space scenes load from 10% to done, then drag across them to rewind.",
+  "brief": "Turn six progress indicators into tiny space scenes made of round dots. Show a moon, an eclipse, a ringed planet, a black hole, a comet and a rocket landing in one terminal window.",
+  "purposes": [
+    "animation-video",
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/benjix/status/2138686546173894884",
+    "author": "benjix",
+    "credit": "via @benjix",
+    "publishedAt": "2026-12-31",
+    "capturedAt": "2027-01-02",
+    "video": "https://video.twimg.com/amplify_video/2138686339973332992/vid/avc1/720x900/rLKTGPj_uVHG4YvU.mp4?tag=29"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/cover.webp",
+        "basis": "quoted",
+        "holder": "benjix",
+        "sourceUrl": "https://x.com/benjix/status/2138686546173894884",
+        "excerpt": "About 3.5–7 s of the post video, three middle rows only"
+      },
+      {
+        "path": "media/cover-still.webp",
+        "basis": "quoted",
+        "holder": "benjix",
+        "sourceUrl": "https://x.com/benjix/status/2138686546173894884",
+        "excerpt": "Frame at about 5.6 s of the post video, three middle rows only"
+      },
+      {
+        "path": "page.html",
+        "basis": "original"
+      },
+      {
+        "path": "media/still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [
+    {
+      "path": "media/cover.webp",
+      "alt": "Dots form an eclipse, a ringed planet and a black hole as their percentages change to green check marks."
+    },
+    {
+      "path": "media/cover-still.webp",
+      "alt": "A white eclipse ring throws out orange dots above a tilted ringed planet and a red black hole."
+    }
+  ],
+  "prompts": [
+    {
+      "choice": "orbit-loaders",
+      "status": "proposed",
+      "text": "Build it in a new folder inside the current project folder. Keep it self-contained and offline, ask me before installing or loading anything, and open the result when it is done.\n\nMake a silent, looping collection of six space-themed progress indicators inside a tall terminal window. Float the whole window on warm off-white with a soft shadow. Use a charcoal interior, a slightly lighter grey-green title bar, a tiny blue folder, three coloured window lights and two lines of crisp monospace text with a blinking cursor. Give it a fictional command, not a real shell.\n\nDraw each animation on its own 60 by 16 grid of almost-touching round dots. Leave dark space and scattered twinkling grey stars between the shapes. Put each short white label above a grey percentage to the right of its animation. All six start at 10%, reach green check marks and “done” together after five seconds, stay alive for two more seconds, then repeat.\n\n- A slate moon crosses the sky, waxing to mottled ivory with a halo of sparks.\n- A shadow covers a gold sun with rotating rays. At totality, a white ring throws orange particles sideways.\n- Two tilted sand-coloured rings draw themselves behind and then across a copper planet.\n- A black hole gathers a rippling red disk with a peach arch and two brief blue jets.\n- A blue comet leaves broken streaks behind a brilliant white head that ends in a starburst.\n- A tiny red-tipped rocket brakes on an orange flame, pivots upright, unfolds its feet and lands in a puff of dust.\n\nStart automatically. Show a short hint, then replace it with a session line. Tap, click or press Space to pause or resume. Drag horizontally to seek, use the arrow keys to step, and press R to replay. Make the red, yellow and green lights restart, pause and play. Keep all six scenes visible on a phone. Start paused for people who prefer reduced motion."
+    }
+  ],
+  "action": {
+    "label": "Make space loaders in Atu",
+    "prompt": "orbit-loaders"
+  },
+  "cover": {
+    "motion": "media/cover.webp",
+    "still": "media/cover-still.webp"
+  },
+  "made": [
+    {
+      "path": "page.html",
+      "kind": "page",
+      "alt": "A dark terminal window on a cream background holds six dotted space scenes, each marked done in green.",
+      "caption": "Watch six dot-drawn space scenes load from 10% to done, then drag across them to rewind.",
+      "still": "media/still.webp"
+    }
+  ],
+  "requirements": [],
+  "revision": "sha256:2f688e7d6e36e2597bfd9959abc745bc4c817a53b5237412d371a058a55469de"
+}
